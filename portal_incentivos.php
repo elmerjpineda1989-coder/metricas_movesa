@@ -323,10 +323,14 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--gris);color:va
 /* Table */
 .filter-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
 .filter-select,.filter-input{background:var(--card-bg);border:1px solid var(--border);color:#fff;padding:7px 13px;border-radius:8px;font-size:13px;cursor:pointer}
+.filter-select option{background:#1A1A2E;color:#fff}
 .filter-input{min-width:200px}.filter-input::placeholder{color:var(--text-muted)}
 .table-wrap{overflow-x:auto}
 table.dt{width:100%;border-collapse:collapse;font-size:13px}
-table.dt th{background:rgba(200,16,46,.16);padding:10px 13px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;color:rgba(255,255,255,.85);border-bottom:1px solid var(--border)}
+table.dt th{background:rgba(200,16,46,.16);padding:10px 13px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;color:rgba(255,255,255,.85);border-bottom:1px solid var(--border);cursor:pointer;user-select:none;transition:background .15s}
+table.dt th:hover{background:rgba(200,16,46,.28)}
+table.dt th.sort-asc::after{content:' ▲';color:var(--amarillo);font-size:9px}
+table.dt th.sort-desc::after{content:' ▼';color:var(--amarillo);font-size:9px}
 table.dt td{padding:9px 13px;border-bottom:1px solid rgba(255,255,255,.04);vertical-align:middle}
 table.dt tr:hover td{background:rgba(255,255,255,.03)}
 .cat-badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700}
@@ -424,12 +428,17 @@ table.dt tr:hover td{background:rgba(255,255,255,.03)}
   <div class="table-wrap">
     <table class="dt" id="jefe-table">
       <thead><tr>
-        <th>Tienda</th><th>Zona</th><th>Cat.</th>
-        <th>Und.<br><small>Real/Meta</small></th>
-        <th>Créd.<br><small>Real/Meta</small></th>
-        <th>HERO<br><small>Real/Meta</small></th>
-        <th>% Und</th><th>✓ Und</th><th>✓ Créd</th><th>✓ HERO</th>
-        <th style="text-align:right">Bono</th>
+        <th onclick="portalSort('jefe','nombre',this)">Tienda</th>
+        <th onclick="portalSort('jefe','zona',this)">Zona</th>
+        <th onclick="portalSort('jefe','cat',this)">Cat.</th>
+        <th onclick="portalSort('jefe','und',this)">Und.<br><small>Real/Meta</small></th>
+        <th onclick="portalSort('jefe','cred',this)">Créd.<br><small>Real/Meta</small></th>
+        <th onclick="portalSort('jefe','hero',this)">HERO<br><small>Real/Meta</small></th>
+        <th onclick="portalSort('jefe','pct',this)">% Und</th>
+        <th onclick="portalSort('jefe','okU',this)">✓ Und</th>
+        <th onclick="portalSort('jefe','okC',this)">✓ Créd</th>
+        <th onclick="portalSort('jefe','okH',this)">✓ HERO</th>
+        <th onclick="portalSort('jefe','bono',this)" style="text-align:right">Bono</th>
       </tr></thead>
       <tbody id="jefe-tbody"><tr><td colspan="11" style="text-align:center;padding:24px;color:var(--text-muted)"><div class="spinner" style="margin:0 auto 8px"></div>Cargando...</td></tr></tbody>
     </table>
@@ -466,11 +475,17 @@ table.dt tr:hover td{background:rgba(255,255,255,.03)}
     </select>
   </div>
   <div class="table-wrap">
-    <table class="dt">
+    <table class="dt" id="as-table">
       <thead><tr>
-        <th>#</th><th>Asesor</th><th>Zona</th><th>Tienda</th><th>Cat.</th>
-        <th>Und.<br><small>Real/Meta</small></th><th>% Und</th><th>HERO/DUAL</th>
-        <th style="text-align:right">Bono</th>
+        <th onclick="portalSort('as','pos',this)">#</th>
+        <th onclick="portalSort('as','nombre',this)">Asesor</th>
+        <th onclick="portalSort('as','zona',this)">Zona</th>
+        <th onclick="portalSort('as','tienda',this)">Tienda</th>
+        <th onclick="portalSort('as','cat',this)">Cat.</th>
+        <th onclick="portalSort('as','und',this)">Und.<br><small>Real/Meta</small></th>
+        <th onclick="portalSort('as','pct',this)">% Und</th>
+        <th onclick="portalSort('as','hero',this)">HERO/DUAL</th>
+        <th onclick="portalSort('as','bono',this)" style="text-align:right">Bono</th>
       </tr></thead>
       <tbody id="as-tbody"><tr><td colspan="9" style="text-align:center;padding:24px;color:var(--text-muted)"><div class="spinner" style="margin:0 auto 8px"></div>Cargando...</td></tr></tbody>
     </table>
@@ -562,21 +577,102 @@ function catDeTienda(nombre){
   return 'B2';
 }
 
-/* Metas jefe de tienda por categoría */
+/* Metas exactas por tienda — Junio 2026 (fuente: Esquema_Incentivo_Junio2026_v2.xlsx) */
+const METAS_JEFE_MAP = [
+  {k:'la ceiba',mu:12,mc:7,mh:3,pu:750,pc:750,ph:750},
+  {k:'roatán',mu:12,mc:7,mh:3,pu:750,pc:750,ph:750},{k:'roatan',mu:12,mc:7,mh:3,pu:750,pc:750,ph:750},
+  {k:'sabá',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'saba',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'olanchito',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'tela',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'san juan',mu:6,mc:3,mh:2,pu:600,pc:600,ph:600},
+  {k:'tocoa',mu:10,mc:6,mh:3,pu:600,pc:600,ph:600},
+  {k:'yoro, yoro',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'yoro yoro',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'peña blanca',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'morazán',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'morazan',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'progreso #2',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},{k:'progreso 2',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'el negrito',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'santa cruz yojoa',mu:6,mc:3,mh:2,pu:600,pc:600,ph:600},
+  {k:'sps acacias',mu:22,mc:12,mh:4,pu:850,pc:850,ph:850},{k:'acacias',mu:22,mc:12,mh:4,pu:850,pc:850,ph:850},
+  {k:'sps principal',mu:22,mc:12,mh:4,pu:850,pc:850,ph:850},
+  {k:'villanueva',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'omoa',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'cuyamel',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'ktm',mu:4,mc:2,mh:0,pu:1000,pc:1000,ph:0},
+  {k:'choloma',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'towncenter',mu:6,mc:3,mh:0,pu:1000,pc:1000,ph:0},{k:'town center',mu:6,mc:3,mh:0,pu:1000,pc:1000,ph:0},
+  {k:'megamall',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'san marcos ocotepeque',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'ocotepeque',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'cucuyagua',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'gracias',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'santa bárbara',mu:5,mc:3,mh:2,pu:600,pc:600,ph:600},{k:'santa barbara',mu:5,mc:3,mh:2,pu:600,pc:600,ph:600},
+  {k:'la entrada',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'santa rosa de copán',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'santa rosa',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'catacamas',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'comayagua #2',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'comayagua 2',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'comayagua',mu:27,mc:15,mh:4,pu:850,pc:850,ph:850},
+  {k:'juticalpa',mu:14,mc:8,mh:3,pu:600,pc:600,ph:600},
+  {k:'la esperanza',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'siguatepeque',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'talanga',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'danli hero',mu:8,mc:4,mh:0,pu:900,pc:900,ph:0},{k:'danlí hero',mu:8,mc:4,mh:0,pu:900,pc:900,ph:0},
+  {k:'danlí',mu:17,mc:9,mh:3,pu:750,pc:750,ph:750},{k:'danli',mu:17,mc:9,mh:3,pu:750,pc:750,ph:750},
+  {k:'el paraíso',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},{k:'el paraiso',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'kennedy',mu:5,mc:3,mh:2,pu:600,pc:600,ph:600},
+  {k:'metromall',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'suyapa',mu:10,mc:6,mh:3,pu:750,pc:750,ph:750},
+  {k:'miramontes',mu:15,mc:8,mh:4,pu:850,pc:850,ph:850},
+  {k:'tgu santa fe',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'santa fe',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'trojes',mu:13,mc:7,mh:3,pu:750,pc:750,ph:750},
+  {k:'choluteca',mu:14,mc:8,mh:3,pu:600,pc:600,ph:600},
+  {k:'el triunfo',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'la paz',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'monjarás',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},{k:'monjaras',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+  {k:'san lorenzo',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'san marcos de colón',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},{k:'san marcos de colon',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'marcala',mu:7,mc:4,mh:2,pu:600,pc:600,ph:600},
+  {k:'progreso',mu:9,mc:5,mh:2,pu:600,pc:600,ph:600},
+];
+
 function metasJefe(nombre){
-  const n=(nombre||'').toLowerCase();
-  const s=(nombre||'');
-  if(n.includes('ktm'))              return {metaUnd:4,metaCred:2,metaHero:0,montoUnd:1000,montoCred:1000,montoHero:0};
-  if(n.includes('town')||n.includes('towncenter')) return {metaUnd:6,metaCred:3,metaHero:0,montoUnd:1000,montoCred:1000,montoHero:0};
-  if(n.includes('danli hero')||n.includes('danlí hero')) return {metaUnd:8,metaCred:4,metaHero:0,montoUnd:900,montoCred:900,montoHero:0};
-  const cat=catDeTienda(s);
-  const montos={A4:850,A3:750,B3:600,B2:600};
-  const m=montos[cat]||600;
-  // Metas base por categoría (proporcional al mes; se muestran como referencia)
-  const metasUnd={A4:5,A3:4,B3:4,B2:4};
-  const metasCred={A4:3,A3:2,B3:2,B2:2};
-  const metasHero={A4:1,A3:1,B3:1,B2:1};
-  return {metaUnd:metasUnd[cat]||4,metaCred:metasCred[cat]||2,metaHero:metasHero[cat]||1,montoUnd:m,montoCred:m,montoHero:m};
+  const n=(nombre||'').toLowerCase().replace(/sucursal\s+movesa\s*/gi,'').replace(/^sucursal\s+/i,'').trim();
+  for(const m of METAS_JEFE_MAP){
+    if(n.includes(m.k)||(nombre||'').toLowerCase().includes(m.k))
+      return{metaUnd:m.mu,metaCred:m.mc,metaHero:m.mh,montoUnd:m.pu,montoCred:m.pc,montoHero:m.ph};
+  }
+  const cat=catDeTienda(nombre),mo={A4:850,A3:750,B3:600,B2:600}[cat]||600;
+  return{metaUnd:{A4:5,A3:4,B3:4,B2:4}[cat]||4,metaCred:2,metaHero:1,montoUnd:mo,montoCred:mo,montoHero:mo};
+}
+
+/* ── Sort de columnas ────────────────────────────────────────── */
+const portalSortState = { jefe:{col:null,dir:1}, as:{col:null,dir:1} };
+
+function portalSort(table, col, th) {
+  const st = portalSortState[table];
+  st.dir = (st.col === col) ? st.dir * -1 : 1;
+  st.col = col;
+  const tEl = document.getElementById(table==='jefe'?'jefe-table':'as-table');
+  tEl.querySelectorAll('th').forEach(h=>h.classList.remove('sort-asc','sort-desc'));
+  th.classList.add(st.dir===1?'sort-asc':'sort-desc');
+  if(table==='jefe') renderJefe(); else renderAsesor();
+}
+
+function portalSortVal(row, col, table) {
+  const zd = z => ZONA_MAP_INV ? (z||'') : (z||'');
+  if(table==='jefe'){
+    const nombre=(row.nombre||row.suc_code||'').trim();
+    const m=metasJefe(nombre);
+    const und=parseInt(row.und_total)||0,cred=parseInt(row.und_credito)||0,hero=parseInt(row.und_hero)||0;
+    const cat=catDeTienda(nombre),p=pct(und,m.metaUnd);
+    const okU=und>=m.metaUnd,okC=okU&&cred>=m.metaCred,okH=okU&&m.metaHero>0&&hero>=m.metaHero;
+    let bono=0;if(okU){bono=m.montoUnd;if(okC)bono+=m.montoCred;if(okH)bono+=m.montoHero;}
+    return {nombre:nombre.toLowerCase(),zona:(row.zona||'').toLowerCase(),cat,und,cred,hero,pct:p,okU:okU?1:0,okC:okC?1:0,okH:okH?1:0,bono}[col]??0;
+  } else {
+    const und=parseInt(row.und_total)||0,hero=parseInt(row.und_hero)||0;
+    const alias=row.suc_alias||row.suc_code||'';
+    const {metaUnd,bonoBase,bonoHero,heroAplica,cat}=asesorInfoCat(alias,catDeTienda(alias));
+    const cumpl=und>=metaUnd,hCumpl=heroAplica&&hero>=1,bono=!cumpl?0:(hCumpl?bonoHero:bonoBase);
+    return {pos:pct(und,metaUnd),nombre:(row.nombre||'').toLowerCase(),zona:(row.zona||'').toLowerCase(),tienda:(alias).toLowerCase(),cat,und,pct:pct(und,metaUnd),hero,bono}[col]??0;
+  }
 }
 
 /* ── Tabs ────────────────────────────────────────────────────── */
@@ -678,8 +774,14 @@ function renderJefe(){
   const tbody=document.getElementById('jefe-tbody');
   tbody.innerHTML='';
   let uOk=0,cOk=0,hOk=0,tB=0,total=0;
+  const st=portalSortState.jefe;
+  const rows=[...(DATA.jefe||[])].sort((a,b)=>{
+    if(!st.col)return 0;
+    const va=portalSortVal(a,st.col,'jefe'),vb=portalSortVal(b,st.col,'jefe');
+    return(typeof va==='string'?va.localeCompare(vb,'es'):(va-vb))*st.dir;
+  });
 
-  (DATA.jefe||[]).forEach(r=>{
+  rows.forEach(r=>{
     const nombre=(r.nombre||r.suc_code||'').trim();
     const nu=nombre.toUpperCase();
     if(nu.includes('DCR')||nu.includes('CORPORATIVO')) return;
@@ -747,7 +849,13 @@ function renderAsesor(){
     return{...r,und,hero,metaUnd:info.meta,cat,bono,metaCumpl,heroCumpl,heroOk:info.heroOk};
   });
 
+  const stAs=portalSortState.as;
   enriched.sort((a,b)=>{
+    if(stAs.col){
+      const va=portalSortVal({...a,und_total:a.und,und_hero:a.hero,suc_alias:a.suc_alias||a.suc_code},stAs.col,'as');
+      const vb=portalSortVal({...b,und_total:b.und,und_hero:b.hero,suc_alias:b.suc_alias||b.suc_code},stAs.col,'as');
+      return(typeof va==='string'?va.localeCompare(vb,'es'):(va-vb))*stAs.dir;
+    }
     if(b.metaCumpl!==a.metaCumpl) return b.metaCumpl-a.metaCumpl;
     return(b.und/b.metaUnd)-(a.und/a.metaUnd);
   });
