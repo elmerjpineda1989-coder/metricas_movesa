@@ -1,0 +1,507 @@
+PLANIFICACIÓN DE DASHBOARD DE VENTAS EN POWER BI
+Canal Directo — Distribuidora de Motos
+Crecimiento vs Histórico · Zonas · Tiendas · Asesores
+Preparado para: Elmer Pineda — Gerente Comercial Canal Directo
+Fecha: 20 de abril de 2026
+Tabla de Contenido
+1. Objetivo del Dashboard
+El objetivo es construir un dashboard ejecutivo en Power BI que permita al Gerente Comercial de Canal Directo y a los Jefes de Zona monitorear en tiempo cercano el desempeño comercial de la red de sucursales, identificar brechas vs histórico y vs meta, y accionar decisiones comerciales (reasignación de inventario, foco en marcas estratégicas como HERO, incentivos a asesores de bajo desempeño, etc.).
+1.1 Alcance funcional acordado
+Comparación de crecimiento: YoY mismo mes, YTD acumulado, MoM y vs Meta presupuestada.
+Niveles de análisis: General (empresa), Zona (7), Tienda (≈54) y Asesor (≈139).
+KPIs principales: Unidades (crédito/contado), Venta USD (crédito/contado), marcas especiales (HERO), segmentación (trabajo, sport, todoterreno, etc.).
+Moneda: USD, venta neta (devoluciones restan).
+Audiencia inicial: Gerente Comercial (tú) y Jefes de Zona / Regional.
+2. Hallazgos en la Data Entregada
+Se revisaron 4 archivos: 2024.xlsx, 2025.xlsx, 2026.xlsx y Metas Tiendas.xlsx. A continuación el resumen cuantitativo y los puntos críticos a resolver antes de modelar.
+2.1 Volumetría del histórico (2024 – 18-abr-2026)
+Métrica
+Valor
+Transacciones
+30,050
+Unidades netas
+29,944
+Ventas Contado (USD)
+$22,948,165
+Ventas Crédito (USD)
+$26,209,138
+Ventas Totales (USD)
+$49,157,303
+Zonas
+7
+Sucursales
+53
+Asesores activos
+139
+Marcas
+7 (ZMOTO, HERO, SHINERAY, KTM, CFMOTO, ATUL, CFLITE)
+Segmentos
+12
+2.2 Mezcla actual por dimensión clave
+Canal: 
+CD 98.4% / TELEVENTAS 1.6% — conviene mantener TELEVENTAS visible como filtro.
+Tipo venta: 
+Crédito 58% / Contado 42% en transacciones; en dinero crédito pesa 53%.
+Marcas: 
+ZMOTO 70%, HERO 12%, SHINERAY 8%, KTM 5%, CFMOTO 5%, resto marginal.
+Zonas top por volumen: 
+CSO2, NORTE2 y CSO1 concentran el 55% de las ventas.
+2.3 Archivo de Metas Tiendas
+Indicador
+Valor
+Tiendas con meta asignada
+52
+Meta Crédito anual (USD)
+$2,221,325
+Meta Contado anual (USD)
+$1,811,529
+Meta TOTAL anual (USD)
+$4,032,854
+Meta unidades anual
+2,286
+Granularidad
+Anual por tienda (no mensual ni por asesor)
+2.4 Problemas detectados — requieren ETL/limpieza
+2.4.1 Inconsistencias de nombres de tienda entre histórico y metas
+Las siguientes tiendas no hacen match directo y deben reconciliarse con una tabla de mapeo:
+Nombre en Metas
+Nombre en Histórico
+Acción recomendada
+Sucursal Movesa SPS Acacias
+Sucursal Movesa SPS Las Acacias
+Unificar a 'SPS Las Acacias'
+Sucursal Movesa TOCOA
+Sucursal Movesa Tocoa
+Normalizar capitalización
+Sucursal Movesa Cuyamel
+Sucursal Movesa Cuyamel Cortes
+Unificar a versión con 'Cortes'
+Sucursal Movesa Omoa
+Sucursal Movesa Omoa Cortes
+Unificar a versión con 'Cortes'
+Sucursal Movesa Kennedy
+Sucursal Movesa Kennedy TGA
+Unificar a versión con 'TGA'
+Sucursal Movesa Towncenter, SPS
+Sucursal Movesa Town Center, SPS
+Normalizar espaciado
+Sucursal DANLI HERO
+Sucursal Movesa Danli HERO
+Normalizar prefijo 'Movesa'
+— (no existe)
+CEDIS
+Excluir (centro de distribución, no venta al público)
+2.4.2 Inconsistencia en nombres de zona
+Histórico usa 'NORTE1/NORTE2/LITORAL/OCCIDENTE' (mayúsculas, sin espacio); Metas usa 'NORTE 1 / NORTE 2 / Litoral / Occidente'. Estandarizar todo a un mismo formato en la dim_zona.
+2.4.3 Campo SEGMENTO mezcla marca con segmento
+'HERO', 'KTM', 'CFMOTO', 'KTM AUSTRIA', 'CFMOTO 2R' aparecen como segmentos pero son marcas. Se recomienda crear un segmento limpio (TRABAJO, SPORT, TODOTERRENO, CUATRIMOTO, AUTOMATICA, MOTOCARGO, MOTOTAXI, OTROS) independiente de la marca. Esto permite cruzar correctamente 'marca × segmento' sin duplicar.
+2.4.4 Devoluciones (cantidades negativas)
+Existen filas con CANTIDAD < 0 y montos negativos. Se acordó trabajar con venta NETA (las devoluciones restan automáticamente en SUM). Aun así se recomienda una medida paralela 'Devoluciones USD' para monitorear.
+2.4.5 Almacén de venta vs almacén físico
+Existen columnas ALMACEN_VENTA/NOMBRE_ALMACEN_VENTA (col 6-7) y CODIGO_ALMACEN/NOMBRE_ALMACEN (col 21-22). No siempre coinciden: el primero parece ser la tienda que realizó la venta y el segundo la tienda origen del inventario. Usaremos NOMBRE_ALMACEN_VENTA como 'tienda comercial' (ventas atribuibles al equipo de esa sucursal).
+3. Modelo de Datos Recomendado (Star Schema)
+Se propone un esquema de estrella clásico con una tabla de hechos de ventas, una tabla de hechos de metas y dimensiones conformadas. Esto permite velocidad en DAX, filtros cruzados correctos y escalabilidad futura.
+3.1 Tabla de hechos: fact_ventas
+Campo
+Tipo
+Origen
+fecha
+Date
+FECHA
+id_zona
+Text
+U_ZONA (normalizado)
+id_tienda
+Text
+ALMACEN_VENTA
+id_asesor
+Text
+VENDEDOR
+canal
+Text
+CANAL
+tipo_venta
+Text
+TIPO_VENTA (CREDITO/CONTADO)
+id_marca
+Text
+MARCA
+id_segmento
+Text
+SEGMENTO (limpio)
+modelo
+Text
+MODELO
+unidades
+Integer
+CANTIDAD
+venta_contado_usd
+Decimal
+TOTAL_CONTADO_USD
+venta_credito_usd
+Decimal
+TOTAL_CREDITO_USD
+venta_total_usd
+Decimal
+calculada = contado + crédito
+docnum
+Text
+DOCNUM (para granularidad transaccional)
+3.2 Tabla de hechos: fact_metas
+Como las metas vienen anuales y a nivel tienda, las prorrateamos mensualmente (por defecto lineal en 12 meses; ajustable por estacionalidad si se provee factor).
+Campo
+Descripción
+anio
+Año de la meta
+mes
+Mes (1-12) tras el prorrateo
+id_tienda
+Clave tienda
+meta_unidades
+Meta de unidades mensual
+meta_contado_usd
+Meta en USD (contado) mensual
+meta_credito_usd
+Meta en USD (crédito) mensual
+meta_total_usd
+Suma crédito + contado
+3.3 Dimensiones
+Dimensión
+Campos
+Observaciones
+dim_calendario
+fecha, anio, mes, nombre_mes, num_semana, trimestre, dia_semana, es_fin_semana
+Tabla marcada como 'Tabla de Fechas' para inteligencia de tiempo
+dim_zona
+id_zona, nombre_zona, jefe_zona
+Jefe de zona es opcional pero útil para vista regional
+dim_tienda
+id_tienda, nombre_tienda, id_zona, ciudad, departamento, estado
+Relacionada con dim_zona (muchos-a-uno)
+dim_asesor
+id_asesor, nombre_asesor, id_tienda_default, fecha_ingreso, activo
+Un asesor puede vender en varias tiendas — guardar solo 'tienda base'
+dim_marca
+id_marca, marca, es_marca_especial (HERO = SI)
+Flag para KPIs de marcas estratégicas
+dim_segmento
+id_segmento, segmento, grupo_segmento
+Reagrupa TRABAJO+MOTOCARGO en 'Productivas', SPORT+TODOTERRENO en 'Recreativas', etc.
+dim_tipo_venta
+tipo_venta (CREDITO/CONTADO)
+Para filtros rápidos
+3.4 Relaciones
+fact_ventas[fecha]  →  dim_calendario[fecha]   (muchos-a-uno, activa)
+fact_ventas[id_tienda]  →  dim_tienda[id_tienda]
+dim_tienda[id_zona]  →  dim_zona[id_zona]
+fact_ventas[id_asesor]  →  dim_asesor[id_asesor]
+fact_ventas[id_marca]  →  dim_marca[id_marca]
+fact_ventas[id_segmento]  →  dim_segmento[id_segmento]
+fact_ventas[tipo_venta]  →  dim_tipo_venta[tipo_venta]
+fact_metas[fecha]  →  dim_calendario[fecha]
+fact_metas[id_tienda]  →  dim_tienda[id_tienda]
+4. KPIs y Medidas DAX
+Se construyen medidas explícitas (no implícitas) para garantizar consistencia. Se recomienda crear una tabla 'Medidas' vacía para agruparlas. Nomenclatura: '_Base' para métricas raíz, el resto para variantes de tiempo.
+4.1 Medidas base
+Unidades Netas = SUM ( fact_ventas[unidades] )
+Venta Total USD = SUM ( fact_ventas[venta_total_usd] )
+Venta Contado USD = SUM ( fact_ventas[venta_contado_usd] )
+Venta Credito USD = SUM ( fact_ventas[venta_credito_usd] )
+Unidades Contado = CALCULATE ( [Unidades Netas], dim_tipo_venta[tipo_venta] = "CONTADO" )
+Unidades Credito = CALCULATE ( [Unidades Netas], dim_tipo_venta[tipo_venta] = "CREDITO" )
+Ticket Promedio USD = DIVIDE ( [Venta Total USD], [Unidades Netas] )
+Devoluciones USD = CALCULATE ( [Venta Total USD], fact_ventas[unidades] < 0 )
+4.2 Inteligencia de tiempo (YoY, YTD, MoM)
+Venta USD YTD = TOTALYTD ( [Venta Total USD], dim_calendario[fecha] )
+Venta USD AA = CALCULATE ( [Venta Total USD], SAMEPERIODLASTYEAR ( dim_calendario[fecha] ) )
+Venta USD YTD AA = CALCULATE ( [Venta USD YTD], SAMEPERIODLASTYEAR ( dim_calendario[fecha] ) )
+Crecimiento YoY % = DIVIDE ( [Venta Total USD] - [Venta USD AA], [Venta USD AA] )
+Crecimiento YTD % = DIVIDE ( [Venta USD YTD] - [Venta USD YTD AA], [Venta USD YTD AA] )
+Venta USD Mes Anterior = CALCULATE ( [Venta Total USD], DATEADD ( dim_calendario[fecha], -1, MONTH ) )
+Crecimiento MoM % = DIVIDE ( [Venta Total USD] - [Venta USD Mes Anterior], [Venta USD Mes Anterior] )
+Aplicar la misma lógica para '[Unidades Netas]' generando: Unidades AA, Unidades YTD, Crecimiento Unidades YoY %, etc.
+4.3 Medidas vs Meta
+Meta USD = SUM ( fact_metas[meta_total_usd] )
+Meta Unidades = SUM ( fact_metas[meta_unidades] )
+Cumplimiento USD % = DIVIDE ( [Venta Total USD], [Meta USD] )
+Cumplimiento Unidades % = DIVIDE ( [Unidades Netas], [Meta Unidades] )
+Brecha USD = [Venta Total USD] - [Meta USD]
+Proyeccion Cierre Mes USD = DIVIDE ( [Venta Total USD] * DAY ( EOMONTH ( MAX(dim_calendario[fecha]), 0 ) ), DAY ( MAX ( dim_calendario[fecha] ) ) )
+4.4 Marca especial HERO y mix por segmento
+Venta HERO USD = CALCULATE ( [Venta Total USD], dim_marca[es_marca_especial] = "SI" )
+% Participacion HERO = DIVIDE ( [Venta HERO USD], [Venta Total USD] )
+Unidades HERO = CALCULATE ( [Unidades Netas], dim_marca[marca] = "HERO" )
+% Mix Segmento = DIVIDE ( [Unidades Netas], CALCULATE ( [Unidades Netas], ALL ( dim_segmento ) ) )
+Venta por Segmento Top = RANKX ( ALL ( dim_segmento[segmento] ), [Venta Total USD],, DESC )
+4.5 Medidas de productividad y ranking
+Asesores Activos = DISTINCTCOUNT ( fact_ventas[id_asesor] )
+Unidades por Asesor = DIVIDE ( [Unidades Netas], [Asesores Activos] )
+Ranking Asesor USD = RANKX ( ALL ( dim_asesor[nombre_asesor] ), [Venta Total USD],, DESC, DENSE )
+Ranking Tienda USD = RANKX ( ALL ( dim_tienda[nombre_tienda] ), [Venta Total USD],, DESC, DENSE )
+Tiendas con Cumplimiento >= 100% = CALCULATE ( DISTINCTCOUNT ( dim_tienda[id_tienda] ), FILTER ( VALUES ( dim_tienda[id_tienda] ), [Cumplimiento USD %] >= 1 ) )
+5. Estructura de Páginas del Dashboard
+Se propone un reporte de 6 páginas con navegación lateral por botones. Cada página hereda filtros sincronizados: Año, Mes, Zona, Tienda, Tipo Venta.
+5.1 Página 1 — Portada / Resumen Ejecutivo
+Banner con logo, nombre del canal y último día cargado.
+6 KPI cards grandes (arriba): Venta USD mes, Unidades mes, Cumplimiento % mes, Crecimiento YoY %, % HERO, Ticket Promedio.
+Gráfico de líneas: Venta USD mensual 2024 vs 2025 vs 2026 YTD (3 series).
+Barras horizontales: Cumplimiento vs Meta por Zona (ordenado).
+Treemap: Mix por Segmento (tamaño=unidades, color=crecimiento YoY).
+Mini-tabla: Top 5 y Bottom 5 Tiendas del mes.
+5.2 Página 2 — Zonas
+Mapa de Honduras con bubble por zona (tamaño = venta, color = cumplimiento).
+Matriz: Zona × Mes con venta USD y formato condicional.
+Barras apiladas: Crédito vs Contado por Zona.
+Waterfall: Variación YoY (USD del año anterior → efecto zona por zona → USD actual).
+5.3 Página 3 — Tiendas
+Tabla principal: Tienda, Zona, Venta USD, Unidades, Meta USD, Cumplimiento %, Crecimiento YoY %, Ranking. Con barras de datos en Cumplimiento y flechas en Crecimiento.
+Scatter plot: Meta vs Real (cada punto una tienda; diagonal = 100%).
+Drill-through a 'Detalle Tienda': evolución mensual, mix marcas, top asesores.
+5.4 Página 4 — Asesores
+Tabla asesor con: nombre, tienda, unidades, venta USD, tickets, ticket promedio, % HERO, ranking zona, ranking global.
+Gráfico Pareto: % acumulado de ventas por asesor (detecta concentración).
+Box plot o violín: distribución del ticket promedio por zona — útil para detectar outliers.
+Bookmark para 'Asesores Nuevos' (primeros 90 días) vs 'Consolidados'.
+5.5 Página 5 — Marcas y Segmentos (foco HERO)
+Panel superior dedicado a HERO: unidades, USD, % participación, YoY, top 5 tiendas HERO.
+Heatmap Marca × Segmento por unidades.
+Barras: Top 15 Modelos por unidades con marca como color.
+Gráfico de líneas: Evolución mensual por segmento (TRABAJO, SPORT, TODOTERRENO, CUATRIMOTO, AUTOMATICA).
+5.6 Página 6 — Crédito vs Contado
+Donut: Mix Crédito/Contado en USD y en unidades (dos donas).
+Líneas: Evolución mensual del % Crédito (detectar riesgo de cartera).
+Tabla: Tipo venta × Zona × Tienda con ticket promedio diferenciado.
+Tarjeta: Ticket promedio Crédito vs Contado.
+5.7 Elementos transversales
+Panel de filtros persistente: Año, Mes, Zona, Tienda, Marca, Tipo Venta, Segmento.
+Botón 'Última actualización' con fecha del refresh.
+Tooltip personalizado (página oculta) para mostrar detalle al pasar el mouse sobre una tienda/asesor.
+Modo oscuro/claro opcional vía bookmark.
+Page 'Ayuda y definiciones' con glosario de KPIs (para consumo de jefes de zona).
+6. ETL y Preparación de Datos
+Se recomienda usar Power Query para consolidar los archivos. El flujo recomendado, en orden:
+Conectar a una carpeta (File → Folder) que contenga 2024.xlsx, 2025.xlsx, 2026.xlsx y futuros años. Power Query consolida automáticamente.
+Tipar FECHA como Fecha; ANIO/MES/DIA como enteros; CANTIDAD como entero; TOTAL_CONTADO_USD / TOTAL_CREDITO_USD como decimal.
+Crear columna calculada 'venta_total_usd' = TOTAL_CONTADO_USD + TOTAL_CREDITO_USD.
+Excluir filas con NOMBRE_ALMACEN_VENTA = 'CEDIS' (no es punto de venta al público).
+Unir contra el archivo 'DICCIONARIO TIENDAS.xlsx' por WHSCODE (campo ALMACEN_VENTA en el histórico) para obtener el nombre canónico de cada tienda. Esto reemplaza la tabla manual de mapeo.
+Normalizar U_ZONA → upper + sin espacios (ej. 'NORTE 1' → 'NORTE1').
+Limpieza de SEGMENTO: mapear valores 'HERO', 'KTM', 'KTM AUSTRIA', 'CFMOTO', 'CFMOTO 2R' al segmento funcional real (STREET/SPORT/TODOTERRENO según modelo) — construir tabla de equivalencias en un Excel auxiliar llamado 'segmento_master.xlsx'.
+Conectar Metas Tiendas.xlsx; quitar filas de cabecera; pivotear/expandir a nivel mensual dividiendo /12 (o aplicar factor de estacionalidad).
+Publicar al servicio de Power BI y programar refresh diario (o cada 6 h si la integración lo permite).
+6.1 Tabla de mapeo de tiendas (semilla)
+Nombre Crudo
+Nombre Limpio
+Sucursal Movesa SPS Acacias
+Sucursal Movesa SPS Las Acacias
+Sucursal Movesa SPS Las Acacias
+Sucursal Movesa SPS Las Acacias
+Sucursal Movesa TOCOA
+Sucursal Movesa Tocoa
+Sucursal Movesa Tocoa
+Sucursal Movesa Tocoa
+Sucursal Movesa Cuyamel
+Sucursal Movesa Cuyamel Cortes
+Sucursal Movesa Cuyamel Cortes
+Sucursal Movesa Cuyamel Cortes
+Sucursal Movesa Omoa
+Sucursal Movesa Omoa Cortes
+Sucursal Movesa Omoa Cortes
+Sucursal Movesa Omoa Cortes
+Sucursal Movesa Kennedy
+Sucursal Movesa Kennedy TGA
+Sucursal Movesa Kennedy TGA
+Sucursal Movesa Kennedy TGA
+Sucursal Movesa Towncenter, SPS
+Sucursal Movesa Town Center, SPS
+Sucursal Movesa Town Center, SPS
+Sucursal Movesa Town Center, SPS
+Sucursal DANLI HERO
+Sucursal Movesa Danli HERO
+Sucursal Movesa Danli HERO
+Sucursal Movesa Danli HERO
+7. Sugerencias basadas en Mejores Prácticas Comerciales
+Más allá del dashboard técnico, estas recomendaciones fortalecen la gestión comercial del canal directo. Todas pueden instrumentarse con las medidas ya definidas.
+7.1 Gestión del desempeño
+Semáforos de cumplimiento: 
+Rojo <85%, Amarillo 85–99%, Verde ≥100%. Aplicar formato condicional en cada nivel (zona, tienda, asesor) para acción inmediata.
+Ranking público sano: 
+Publicar top 10 asesores del mes; motiva competencia y baja rotación.
+Análisis 80/20 (Pareto): 
+Identificar qué % de asesores genera el 80% de las ventas para blindar retención.
+7.2 Mezcla de producto y marca
+Meta de participación HERO: 
+Actualmente HERO representa ~12% del histórico. Si es marca estratégica, fijar meta de 18–20% con incentivo variable a asesores que la superen.
+Anti-canibalización: 
+Monitorear si ZMOTO (70%) está desplazando a marcas de margen superior; agregar medida '% Margen estimado' si se dispone de costo.
+Segmentos con potencial: 
+MOTOCARGO y MOTOTAXI tienen ticket alto y son menos del 10% del mix — proponer campaña B2B enfocada.
+7.3 Gestión de cartera (crédito vs contado)
+Monitorear tendencia del %Crédito mensual: 
+Subidas abruptas en crédito sin crecer contado pueden señalar presión comercial que luego genera mora.
+Ticket promedio por tipo venta: 
+Si Crédito tiene ticket mucho mayor, validar scoring; si Contado es menor, evaluar estrategia de upsell.
+7.4 Rituales operativos (que el dashboard debe soportar)
+Revisión diaria (9 am): cumplimiento del día anterior por tienda — bookmark 'Pulse Diario'.
+Comité semanal regional: vista Zona con foco en brechas vs meta semana.
+Revisión mensual ejecutiva: Portada + Drill-down por tienda que no cumplió.
+Revisión trimestral estratégica: mix de marca, segmento, canal y proyección de cierre de año.
+7.5 Extensiones futuras sugeridas (no bloquean v1)
+Integrar datos de inventario para cruzar disponibilidad vs demanda por tienda (evita venta perdida).
+Agregar CRM / pipeline de prospectos para medir tasa de cierre por asesor.
+Análisis geográfico: mapa por departamento con ventas per cápita vs parque de motos (INE/AHODIMO).
+ABC de clientes: detectar clientes recurrentes para campañas de segunda moto / accesorios.
+Modelo de forecast (Power BI Quick Insights o Azure ML) para proyectar cierre de año.
+Alertas automáticas al correo / Teams cuando una tienda cae >20% YoY dos meses seguidos.
+8. Próximos Pasos y Preguntas Abiertas
+8.1 Próximos pasos propuestos
+Validar contigo este plan (hoy/mañana).
+Aplicar limpieza/ETL y generar un archivo consolidado fact_ventas.xlsx + fact_metas.xlsx como entregables (puedo generarlos aquí mismo).
+Construir el .pbix inicial con modelo, DAX y 1ra página (Portada). Entregar en 2–3 días.
+Iterar páginas 2–6 con tu feedback.
+Publicar en el servicio de Power BI, compartir con jefes de zona, programar refresh automático.
+Capacitación de 1 hora a jefes de zona sobre cómo leer el reporte.
+8.2 Preguntas pendientes — RESPONDIDAS
+Todas las preguntas abiertas fueron resueltas por el Gerente Comercial en abril 2026. Las decisiones quedan formalizadas a continuación:
+#
+Pregunta
+Respuesta / Decisión
+1
+Prorrateo de metas
+LINEAL (/12). Sin estacionalidad por ahora.
+2
+Metas para TELEVENTAS
+No existen. Se excluye TELEVENTAS del modelo.
+3
+Formato de metas
+USD (crédito y contado) y unidades, todo a nivel tienda/año.
+4
+Jefes de zona
+No se modela por jefe. Se usa el nombre de zona (Zona Norte, Zona Sur, etc.).
+5
+Asesor en múltiples tiendas
+No. Un asesor pertenece a una sola tienda (atribución vía CODIGOCD).
+6
+Asesores nuevos
+Omitir. Se usa el código de vendedor como única clave de asesor.
+7
+Margen por modelo
+No aplica en esta fase.
+8
+Integración ERP
+Fase 1: Excel. Fase 2: API.
+9
+Datos del cliente (PII)
+Excluir identidad y teléfonos por protección de datos.
+10
+Consumo del dashboard
+Power BI Desktop (no Teams/SharePoint por ahora).
+8.3 Entregables finales del proyecto
+Archivo .pbix con modelo completo, medidas y 6 páginas.
+Archivo consolidado fact_ventas.xlsx (ya limpio) + tabla de mapeo de tiendas.
+Documento de gobierno de datos (este documento ampliado con el diccionario de medidas DAX final).
+Guía corta de usuario (1-2 páginas) para jefes de zona.
+Plan de refresh y owners (quién publica, quién aprueba, quién recibe alertas).
+9. Diccionario de Tiendas y Atribución de Asesores
+Con el archivo 'DICCIONARIO TIENDAS.xlsx' provisto por el Gerente Comercial, se estandariza la identificación de tiendas y la atribución de cada asesor a su tienda. Este diccionario se convierte en la tabla maestra del modelo.
+9.1 Estructura del diccionario
+Campo
+Descripción
+Ejemplo
+ID
+Correlativo interno
+3
+WHSCODE
+Código canónico de sucursal (clave de tienda en el modelo)
+SUC01
+WHSNAME
+Nombre canónico de la sucursal
+Sucursal Movesa SPS Las Acacias
+CODIGOCD
+Patrón LIKE del código de vendedor que pertenece a esa tienda
+CD010%
+9.2 Lógica de atribución asesor → tienda
+Todo código de vendedor que cumpla con el patrón CODIGOCD pertenece a la tienda correspondiente. Ejemplos:
+CD010% 
+→ Sucursal Movesa SPS Las Acacias (CD0102, CD0103, CD0104, …)
+CD130% 
+→ Sucursal Movesa Choloma (CD1301, CD1302, …)
+CD000% 
+→ Sucursal Movesa SPS Principal (CD0001, CD0002, CD0003, …)
+Se validó con la data real: 186 de 192 vendedores únicos hacen match perfecto con el diccionario; los 6 restantes son códigos CD98xx que corresponden a CEDIS y se excluyen del modelo.
+9.3 Reemplazo de la tabla de mapeo manual
+El diccionario reemplaza la tabla de mapeo manual propuesta en la sección 6.1. La reconciliación de nombres de tienda se resuelve de forma automática vía WHSCODE (no se depende de variaciones ortográficas del nombre). Esto deja preparado el modelo para la transición Fase 1 (Excel) → Fase 2 (API).
+9.4 Normalización final de zonas
+Se adoptan nombres 'friendly' para presentación en el dashboard, manteniendo el código interno como id_zona:
+id_zona
+Nombre en dashboard
+NORTE1
+Zona Norte 1
+NORTE2
+Zona Norte 2
+LITORAL
+Zona Litoral
+OCCIDENTE
+Zona Occidente
+CSO1
+Zona Centro Sur 1
+CSO2
+Zona Centro Sur 2
+SUR
+Zona Sur
+10. Deliverables Generados (20-abr-2026)
+Se adjuntan los siguientes archivos listos para ser conectados a Power BI Desktop. El modelo relacional está normalizado y los campos ya fueron limpiados según las decisiones del Gerente Comercial.
+Archivo
+Contenido
+Filas
+Uso
+fact_ventas.xlsx
+Hechos de venta consolidados 2024-2026, sin TELEVENTAS ni CEDIS, con venta neta, zonas friendly y segmentos limpios.
+29,584
+Tabla de hechos principal
+fact_metas.xlsx
+Metas USD y unidades por tienda, prorrateadas linealmente en 12 meses para 2025 y 2026.
+1,248
+Tabla de hechos de metas
+dimensiones.xlsx
+7 hojas: dim_calendario, dim_zona, dim_tienda (con CODIGOCD), dim_asesor, dim_marca (con flag HERO), dim_segmento, dim_tipo_venta.
+1,400+
+Dimensiones del modelo
+DICCIONARIO TIENDAS.xlsx
+Diccionario original del negocio que alimentó la limpieza.
+52
+Archivo fuente
+Metas Tiendas.xlsx
+Metas anuales originales.
+52
+Archivo fuente
+10.1 Columnas del fact_ventas.xlsx
+Orden de columnas:
+fecha, anio, mes, dia, num_semana, id_zona, zona, id_tienda, tienda, id_asesor, asesor,
+tipo_venta, marca, modelo, color, segmento, familia_segmento, unidades,
+venta_contado_usd, venta_credito_usd, venta_total_usd, docnum, serie
+10.2 Cómo conectar en Power BI Desktop
+Abrir Power BI Desktop → Obtener datos → Excel.
+Cargar los 3 archivos: fact_ventas.xlsx, fact_metas.xlsx, dimensiones.xlsx.
+En Model View, crear relaciones (muchos-a-uno) desde las facts hacia las dims, según la sección 3.4.
+Marcar dim_calendario como 'Tabla de Fechas' en Modeling.
+Ocultar de la vista de reporte las columnas id_* (son claves técnicas).
+Crear una tabla vacía 'Medidas' y copiar las DAX de la sección 4.
+Construir la Portada (página 1) y validar las tarjetas de KPI antes de seguir con el resto.
+10.3 Estado del proyecto
+Etapa
+Estado
+Levantamiento de requerimientos
+Completado
+Diseño de modelo (star schema)
+Completado
+Definición de KPIs y DAX
+Completado
+Limpieza y consolidación de datos
+Completado (deliverables adjuntos)
+Construcción del .pbix
+Pendiente — siguiente paso
+Validación con usuario
+Pendiente
+Publicación y capacitación
+Pendiente

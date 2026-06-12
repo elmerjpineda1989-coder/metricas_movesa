@@ -1,0 +1,4 @@
+armadomotos
+go
+
+select * from diccionario

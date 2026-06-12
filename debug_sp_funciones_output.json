@@ -1,0 +1,233 @@
+{
+    "kpi_tienda_count": 54,
+    "kpi_tienda_cols": [
+        "SUPERVISOR",
+        "SUC_ORDEN",
+        "SUC_CODE",
+        "SUC_DESCRIPCION",
+        "SUC_ZONA",
+        "OFFICE",
+        "CATEGORIA",
+        "META_CREDITO",
+        "MINIMO_CREDITO",
+        "VENTA_CREDITO_USD",
+        "CUMPLIMIENTO_CREDITO",
+        "META_CONTADO",
+        "MINIMO_CONTADO",
+        "VENTA_CONTADO_USD",
+        "CUMPLIMIENTO_CONTADO",
+        "META_UNIDADES",
+        "MINIMO_UNIDADES",
+        "CANTIDAD_UNIDADES_CONTADO",
+        "CANTIDAD_UNIDADES_CREDITO",
+        "VENTA_UNIDADES",
+        "CUMPLIMIENTO_UNIDADES",
+        "MINIMO",
+        "PESO",
+        "PONDERADO",
+        "PONDERADO_LIBERADO"
+    ],
+    "kpi_tienda_sample": [
+        {
+            "SUPERVISOR": null,
+            "SUC_ORDEN": null,
+            "SUC_CODE": "SUC00",
+            "SUC_DESCRIPCION": "CORPORATIVO",
+            "SUC_ZONA": null,
+            "OFFICE": "CORPORATIVO",
+            "CATEGORIA": null,
+            "META_CREDITO": null,
+            "MINIMO_CREDITO": "80",
+            "VENTA_CREDITO_USD": null,
+            "CUMPLIMIENTO_CREDITO": null,
+            "META_CONTADO": null,
+            "MINIMO_CONTADO": "80",
+            "VENTA_CONTADO_USD": null,
+            "CUMPLIMIENTO_CONTADO": null,
+            "META_UNIDADES": null,
+            "MINIMO_UNIDADES": "0",
+            "CANTIDAD_UNIDADES_CONTADO": null,
+            "CANTIDAD_UNIDADES_CREDITO": null,
+            "VENTA_UNIDADES": null,
+            "CUMPLIMIENTO_UNIDADES": ".000000",
+            "MINIMO": "65",
+            "PESO": null,
+            "PONDERADO": ".000000",
+            "PONDERADO_LIBERADO": null
+        },
+        {
+            "SUPERVISOR": "SVM04",
+            "SUC_ORDEN": null,
+            "SUC_CODE": "SUC54",
+            "SUC_DESCRIPCION": "COMAYAGUA2",
+            "SUC_ZONA": "CSO1",
+            "OFFICE": "COMAYAGUA2",
+            "CATEGORIA": "B2",
+            "META_CREDITO": "37400.00",
+            "MINIMO_CREDITO": "80",
+            "VENTA_CREDITO_USD": "5134.13",
+            "CUMPLIMIENTO_CREDITO": "13.727620",
+            "META_CONTADO": "30600.00",
+            "MINIMO_CONTADO": "80",
+            "VENTA_CONTADO_USD": "4367.240000",
+            "CUMPLIMIENTO_CONTADO": "14.272026",
+            "META_UNIDADES": "36",
+            "MINIMO_UNIDADES": "0",
+            "CANTIDAD_UNIDADES_CONTADO": "3.000000",
+            "CANTIDAD_UNIDADES_CREDITO": "4.000000",
+            "VENTA_UNIDADES": "7.000000",
+            "CUMPLIMIENTO_UNIDADES": "19.444444",
+            "MINIMO": "65",
+            "PESO": ".015056",
+            "PONDERADO": ".000000",
+            "PONDERADO_LIBERADO": ".002928"
+        },
+        {
+            "SUPERVISOR": "SVM04",
+            "SUC_ORDEN": "3.00",
+            "SUC_CODE": "SUC02",
+            "SUC_DESCRIPCION": "COMAYAGUA",
+            "SUC_ZONA": "CSO1",
+            "OFFICE": "Comayagua",
+            "CATEGORIA": "A4",
+            "META_CREDITO": "85800.00",
+            "MINIMO_CREDITO": "80",
+            "VENTA_CREDITO_USD": "28384.61",
+            "CUMPLIMIENTO_CREDITO": "33.082296",
+            "META_CONTADO": "70200.00",
+            "MINIMO_CONTADO": "80",
+            "VENTA_CONTADO_USD": "14412.730000",
+            "CUMPLIMIENTO_CONTADO": "20.530954",
+            "META_UNIDADES": "110",
+            "MINIMO_UNIDADES": "0",
+            "CANTIDAD_UNIDADES_CONTADO": "9.000000",
+            "CANTIDAD_UNIDADES_CREDITO": "18.000000",
+            "VENTA_UNIDADES": "27.000000",
+            "CUMPLIMIENTO_UNIDADES": "24.545454",
+            "MINIMO": "65",
+            "PESO": ".046005",
+            "PONDERADO": ".000000",
+            "PONDERADO_LIBERADO": ".011292"
+        }
+    ],
+    "funciones": {
+        "KPI X VENDEDOR": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        },
+        "KPI VENDEDOR": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        },
+        "ASESORES": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        },
+        "KPI X ASESOR": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        },
+        "META VENDEDOR": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        },
+        "META X VENDEDOR": {
+            "error": "SQLSTATE[IMSSP]: The active result for the query contains no fields."
+        }
+    },
+    "ventas_jun26_tiendas_count": 51,
+    "ventas_jun26_tiendas_top5": [
+        {
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "27"
+        },
+        {
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "22"
+        },
+        {
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "14"
+        },
+        {
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "10"
+        },
+        {
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "10"
+        }
+    ],
+    "ventas_jun26_asesores_top10": [
+        {
+            "VENDEDOR": "CD0103",
+            "NOMBRE": "Gethzell Isaac Puerto Mejia",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "10"
+        },
+        {
+            "VENDEDOR": "CD5501",
+            "NOMBRE": "Axell Josue  Soto  Noriega",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "8"
+        },
+        {
+            "VENDEDOR": "CD0201",
+            "NOMBRE": "Bryan Enmanuel Rivera  Carcamo",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "7"
+        },
+        {
+            "VENDEDOR": "CD1901",
+            "NOMBRE": "Yeni Marisol Martinez  Villatoro",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "7"
+        },
+        {
+            "VENDEDOR": "CD4301",
+            "NOMBRE": "Alex Neptali Valladares Tinoco ",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "7"
+        },
+        {
+            "VENDEDOR": "CD0203",
+            "NOMBRE": "Yony Alexander Cruz Bonilla",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "7"
+        },
+        {
+            "VENDEDOR": "CD4202",
+            "NOMBRE": "Cristian Noe Martinez Vega",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "6"
+        },
+        {
+            "VENDEDOR": "CD0202",
+            "NOMBRE": "Walter Alberto Lopez Zepeda",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "6"
+        },
+        {
+            "VENDEDOR": "CD1102",
+            "NOMBRE": "Ilsi Joheny Lanza Urraco",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "5"
+        },
+        {
+            "VENDEDOR": "CD1802",
+            "NOMBRE": "Cristian Alejandro Rodriguez Mejia",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "5"
+        }
+    ]
+}

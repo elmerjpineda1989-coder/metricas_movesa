@@ -1,0 +1,15 @@
+# ── Credenciales / configuración local (NUNCA subir) ──
+app/Core/config.local.php
+usuario y pass sql.txt
+
+# ── Carpetas locales de herramientas / agente ──
+.claude/
+.memory/
+
+# ── Sistema operativo ──
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# ── Logs ──
+*.log

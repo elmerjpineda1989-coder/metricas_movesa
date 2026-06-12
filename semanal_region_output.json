@@ -1,0 +1,1023 @@
+{
+    "db_status": "live",
+    "generado": "2026-06-09 17:01:40",
+    "semanal": [
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "1",
+            "SEMANA_INI": "2026-01-02",
+            "REGION": "CSO",
+            "UNIDADES": "51",
+            "CREDITO": "25",
+            "CONTADO": "26",
+            "USD_TOTAL": "81203.780000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "1",
+            "SEMANA_INI": "2026-01-02",
+            "REGION": "NOL",
+            "UNIDADES": "39",
+            "CREDITO": "17",
+            "CONTADO": "22",
+            "USD_TOTAL": "59083.380000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "2",
+            "SEMANA_INI": "2026-01-05",
+            "REGION": "CSO",
+            "UNIDADES": "127",
+            "CREDITO": "72",
+            "CONTADO": "55",
+            "USD_TOTAL": "197214.210000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "2",
+            "SEMANA_INI": "2026-01-05",
+            "REGION": "NOL",
+            "UNIDADES": "121",
+            "CREDITO": "56",
+            "CONTADO": "65",
+            "USD_TOTAL": "188442.430000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "3",
+            "SEMANA_INI": "2026-01-12",
+            "REGION": "CSO",
+            "UNIDADES": "161",
+            "CREDITO": "96",
+            "CONTADO": "65",
+            "USD_TOTAL": "244037.010000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "3",
+            "SEMANA_INI": "2026-01-12",
+            "REGION": "NOL",
+            "UNIDADES": "137",
+            "CREDITO": "71",
+            "CONTADO": "66",
+            "USD_TOTAL": "215185.440000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "4",
+            "SEMANA_INI": "2026-01-19",
+            "REGION": "CSO",
+            "UNIDADES": "159",
+            "CREDITO": "85",
+            "CONTADO": "74",
+            "USD_TOTAL": "257254.430000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "4",
+            "SEMANA_INI": "2026-01-19",
+            "REGION": "NOL",
+            "UNIDADES": "144",
+            "CREDITO": "65",
+            "CONTADO": "79",
+            "USD_TOTAL": "205798.090000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "5",
+            "SEMANA_INI": "2026-01-26",
+            "REGION": "CSO",
+            "UNIDADES": "163",
+            "CREDITO": "86",
+            "CONTADO": "77",
+            "USD_TOTAL": "245562.390000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SEMANA_ISO": "5",
+            "SEMANA_INI": "2026-01-26",
+            "REGION": "NOL",
+            "UNIDADES": "169",
+            "CREDITO": "85",
+            "CONTADO": "84",
+            "USD_TOTAL": "295940.080000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "6",
+            "SEMANA_INI": "2026-02-02",
+            "REGION": "CSO",
+            "UNIDADES": "142",
+            "CREDITO": "80",
+            "CONTADO": "62",
+            "USD_TOTAL": "204364.560000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "6",
+            "SEMANA_INI": "2026-02-02",
+            "REGION": "NOL",
+            "UNIDADES": "126",
+            "CREDITO": "63",
+            "CONTADO": "63",
+            "USD_TOTAL": "228217.650000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "7",
+            "SEMANA_INI": "2026-02-09",
+            "REGION": "CSO",
+            "UNIDADES": "187",
+            "CREDITO": "105",
+            "CONTADO": "82",
+            "USD_TOTAL": "298438.900000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "7",
+            "SEMANA_INI": "2026-02-09",
+            "REGION": "NOL",
+            "UNIDADES": "173",
+            "CREDITO": "87",
+            "CONTADO": "86",
+            "USD_TOTAL": "285757.440000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "8",
+            "SEMANA_INI": "2026-02-16",
+            "REGION": "CSO",
+            "UNIDADES": "155",
+            "CREDITO": "89",
+            "CONTADO": "66",
+            "USD_TOTAL": "237638.370000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "8",
+            "SEMANA_INI": "2026-02-16",
+            "REGION": "NOL",
+            "UNIDADES": "190",
+            "CREDITO": "103",
+            "CONTADO": "87",
+            "USD_TOTAL": "303484.990000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "9",
+            "SEMANA_INI": "2026-02-23",
+            "REGION": "CSO",
+            "UNIDADES": "171",
+            "CREDITO": "99",
+            "CONTADO": "72",
+            "USD_TOTAL": "261752.770000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SEMANA_ISO": "9",
+            "SEMANA_INI": "2026-02-23",
+            "REGION": "NOL",
+            "UNIDADES": "178",
+            "CREDITO": "92",
+            "CONTADO": "86",
+            "USD_TOTAL": "289361.790000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "10",
+            "SEMANA_INI": "2026-03-02",
+            "REGION": "CSO",
+            "UNIDADES": "176",
+            "CREDITO": "98",
+            "CONTADO": "78",
+            "USD_TOTAL": "305282.580000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "10",
+            "SEMANA_INI": "2026-03-02",
+            "REGION": "NOL",
+            "UNIDADES": "164",
+            "CREDITO": "76",
+            "CONTADO": "88",
+            "USD_TOTAL": "267903.250000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "11",
+            "SEMANA_INI": "2026-03-09",
+            "REGION": "CSO",
+            "UNIDADES": "148",
+            "CREDITO": "80",
+            "CONTADO": "68",
+            "USD_TOTAL": "279633.470000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "11",
+            "SEMANA_INI": "2026-03-09",
+            "REGION": "NOL",
+            "UNIDADES": "163",
+            "CREDITO": "75",
+            "CONTADO": "88",
+            "USD_TOTAL": "287833.310000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "12",
+            "SEMANA_INI": "2026-03-16",
+            "REGION": "CSO",
+            "UNIDADES": "144",
+            "CREDITO": "91",
+            "CONTADO": "53",
+            "USD_TOTAL": "215082.710000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "12",
+            "SEMANA_INI": "2026-03-16",
+            "REGION": "NOL",
+            "UNIDADES": "165",
+            "CREDITO": "82",
+            "CONTADO": "83",
+            "USD_TOTAL": "311825.430000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "13",
+            "SEMANA_INI": "2026-03-23",
+            "REGION": "CSO",
+            "UNIDADES": "135",
+            "CREDITO": "86",
+            "CONTADO": "49",
+            "USD_TOTAL": "219771.150000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "13",
+            "SEMANA_INI": "2026-03-23",
+            "REGION": "NOL",
+            "UNIDADES": "151",
+            "CREDITO": "75",
+            "CONTADO": "76",
+            "USD_TOTAL": "250242.890000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "14",
+            "SEMANA_INI": "2026-03-30",
+            "REGION": "CSO",
+            "UNIDADES": "59",
+            "CREDITO": "36",
+            "CONTADO": "23",
+            "USD_TOTAL": "92757.650000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "14",
+            "SEMANA_INI": "2026-04-01",
+            "REGION": "CSO",
+            "UNIDADES": "12",
+            "CREDITO": "4",
+            "CONTADO": "8",
+            "USD_TOTAL": "21140.720000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SEMANA_ISO": "14",
+            "SEMANA_INI": "2026-03-30",
+            "REGION": "NOL",
+            "UNIDADES": "74",
+            "CREDITO": "30",
+            "CONTADO": "44",
+            "USD_TOTAL": "120392.090000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "14",
+            "SEMANA_INI": "2026-04-01",
+            "REGION": "NOL",
+            "UNIDADES": "26",
+            "CREDITO": "12",
+            "CONTADO": "14",
+            "USD_TOTAL": "47287.640000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "15",
+            "SEMANA_INI": "2026-04-06",
+            "REGION": "CSO",
+            "UNIDADES": "133",
+            "CREDITO": "69",
+            "CONTADO": "64",
+            "USD_TOTAL": "225156.960000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "15",
+            "SEMANA_INI": "2026-04-06",
+            "REGION": "NOL",
+            "UNIDADES": "165",
+            "CREDITO": "73",
+            "CONTADO": "92",
+            "USD_TOTAL": "293476.870000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "16",
+            "SEMANA_INI": "2026-04-13",
+            "REGION": "CSO",
+            "UNIDADES": "129",
+            "CREDITO": "78",
+            "CONTADO": "51",
+            "USD_TOTAL": "200478.620000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "16",
+            "SEMANA_INI": "2026-04-13",
+            "REGION": "NOL",
+            "UNIDADES": "135",
+            "CREDITO": "61",
+            "CONTADO": "74",
+            "USD_TOTAL": "224102.050000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "17",
+            "SEMANA_INI": "2026-04-20",
+            "REGION": "CSO",
+            "UNIDADES": "125",
+            "CREDITO": "59",
+            "CONTADO": "66",
+            "USD_TOTAL": "189642.630000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "17",
+            "SEMANA_INI": "2026-04-20",
+            "REGION": "NOL",
+            "UNIDADES": "162",
+            "CREDITO": "71",
+            "CONTADO": "91",
+            "USD_TOTAL": "240575.590000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "18",
+            "SEMANA_INI": "2026-04-27",
+            "REGION": "CSO",
+            "UNIDADES": "71",
+            "CREDITO": "39",
+            "CONTADO": "32",
+            "USD_TOTAL": "120597.960000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "18",
+            "SEMANA_INI": "2026-05-02",
+            "REGION": "CSO",
+            "UNIDADES": "35",
+            "CREDITO": "16",
+            "CONTADO": "19",
+            "USD_TOTAL": "59210.220000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SEMANA_ISO": "18",
+            "SEMANA_INI": "2026-04-27",
+            "REGION": "NOL",
+            "UNIDADES": "111",
+            "CREDITO": "52",
+            "CONTADO": "59",
+            "USD_TOTAL": "166383.140000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "18",
+            "SEMANA_INI": "2026-05-02",
+            "REGION": "NOL",
+            "UNIDADES": "25",
+            "CREDITO": "14",
+            "CONTADO": "11",
+            "USD_TOTAL": "38280.100000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "19",
+            "SEMANA_INI": "2026-05-04",
+            "REGION": "CSO",
+            "UNIDADES": "124",
+            "CREDITO": "57",
+            "CONTADO": "67",
+            "USD_TOTAL": "209450.460000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "19",
+            "SEMANA_INI": "2026-05-04",
+            "REGION": "NOL",
+            "UNIDADES": "149",
+            "CREDITO": "57",
+            "CONTADO": "92",
+            "USD_TOTAL": "233892.840000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "20",
+            "SEMANA_INI": "2026-05-10",
+            "REGION": "CSO",
+            "UNIDADES": "122",
+            "CREDITO": "65",
+            "CONTADO": "57",
+            "USD_TOTAL": "188000.410000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "20",
+            "SEMANA_INI": "2026-05-11",
+            "REGION": "NOL",
+            "UNIDADES": "147",
+            "CREDITO": "60",
+            "CONTADO": "87",
+            "USD_TOTAL": "234697.290000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "21",
+            "SEMANA_INI": "2026-05-18",
+            "REGION": "CSO",
+            "UNIDADES": "134",
+            "CREDITO": "69",
+            "CONTADO": "65",
+            "USD_TOTAL": "201450.760000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "21",
+            "SEMANA_INI": "2026-05-18",
+            "REGION": "NOL",
+            "UNIDADES": "171",
+            "CREDITO": "81",
+            "CONTADO": "90",
+            "USD_TOTAL": "275389.420000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "22",
+            "SEMANA_INI": "2026-05-25",
+            "REGION": "CSO",
+            "UNIDADES": "167",
+            "CREDITO": "120",
+            "CONTADO": "47",
+            "USD_TOTAL": "254903.010000"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SEMANA_ISO": "22",
+            "SEMANA_INI": "2026-05-25",
+            "REGION": "NOL",
+            "UNIDADES": "210",
+            "CREDITO": "122",
+            "CONTADO": "88",
+            "USD_TOTAL": "300655.880000"
+        }
+    ],
+    "region_mes": [
+        {
+            "MES": "1",
+            "REGION": "CSO",
+            "UNIDADES": "661",
+            "CREDITO": "364",
+            "CONTADO": "297",
+            "USD_TOTAL": "1025271.820000"
+        },
+        {
+            "MES": "1",
+            "REGION": "NOL",
+            "UNIDADES": "610",
+            "CREDITO": "294",
+            "CONTADO": "316",
+            "USD_TOTAL": "964449.420000"
+        },
+        {
+            "MES": "2",
+            "REGION": "CSO",
+            "UNIDADES": "655",
+            "CREDITO": "373",
+            "CONTADO": "282",
+            "USD_TOTAL": "1002194.600000"
+        },
+        {
+            "MES": "2",
+            "REGION": "NOL",
+            "UNIDADES": "667",
+            "CREDITO": "345",
+            "CONTADO": "322",
+            "USD_TOTAL": "1106821.870000"
+        },
+        {
+            "MES": "3",
+            "REGION": "CSO",
+            "UNIDADES": "662",
+            "CREDITO": "391",
+            "CONTADO": "271",
+            "USD_TOTAL": "1112527.560000"
+        },
+        {
+            "MES": "3",
+            "REGION": "NOL",
+            "UNIDADES": "717",
+            "CREDITO": "338",
+            "CONTADO": "379",
+            "USD_TOTAL": "1238196.970000"
+        },
+        {
+            "MES": "4",
+            "REGION": "CSO",
+            "UNIDADES": "470",
+            "CREDITO": "249",
+            "CONTADO": "221",
+            "USD_TOTAL": "757016.890000"
+        },
+        {
+            "MES": "4",
+            "REGION": "NOL",
+            "UNIDADES": "599",
+            "CREDITO": "269",
+            "CONTADO": "330",
+            "USD_TOTAL": "971825.290000"
+        },
+        {
+            "MES": "5",
+            "REGION": "CSO",
+            "UNIDADES": "582",
+            "CREDITO": "327",
+            "CONTADO": "255",
+            "USD_TOTAL": "913014.860000"
+        },
+        {
+            "MES": "5",
+            "REGION": "NOL",
+            "UNIDADES": "702",
+            "CREDITO": "334",
+            "CONTADO": "368",
+            "USD_TOTAL": "1082915.530000"
+        }
+    ],
+    "may25_region": [
+        {
+            "REGION": "CSO",
+            "UNIDADES": "510",
+            "CREDITO": "334",
+            "CONTADO": "176",
+            "USD_TOTAL": "786323.160000"
+        },
+        {
+            "REGION": "NOL",
+            "UNIDADES": "560",
+            "CREDITO": "314",
+            "CONTADO": "246",
+            "USD_TOTAL": "896917.970000"
+        }
+    ],
+    "nol_tiendas": [
+        {
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "U_MAY26": "13",
+            "U_MAY25": "33",
+            "CR_MAY26": "3",
+            "CR_MAY25": "23"
+        },
+        {
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "U_MAY26": "62",
+            "U_MAY25": "75",
+            "CR_MAY26": "36",
+            "CR_MAY25": "50"
+        },
+        {
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "U_MAY26": "72",
+            "U_MAY25": "80",
+            "CR_MAY26": "32",
+            "CR_MAY25": "49"
+        },
+        {
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "U_MAY26": "23",
+            "U_MAY25": "30",
+            "CR_MAY26": "15",
+            "CR_MAY25": "20"
+        },
+        {
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "17",
+            "U_MAY25": "24",
+            "CR_MAY26": "9",
+            "CR_MAY25": "11"
+        },
+        {
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "U_MAY26": "10",
+            "U_MAY25": "13",
+            "CR_MAY26": "3",
+            "CR_MAY25": "7"
+        },
+        {
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "U_MAY26": "6",
+            "U_MAY25": "8",
+            "CR_MAY26": "4",
+            "CR_MAY25": "4"
+        },
+        {
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "U_MAY26": "20",
+            "U_MAY25": "21",
+            "CR_MAY26": "12",
+            "CR_MAY25": "13"
+        },
+        {
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "24",
+            "U_MAY25": "24",
+            "CR_MAY26": "5",
+            "CR_MAY25": "8"
+        },
+        {
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "U_MAY26": "33",
+            "U_MAY25": "33",
+            "CR_MAY26": "18",
+            "CR_MAY25": "9"
+        },
+        {
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "U_MAY26": "26",
+            "U_MAY25": "25",
+            "CR_MAY26": "13",
+            "CR_MAY25": "15"
+        },
+        {
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "U_MAY26": "20",
+            "U_MAY25": "19",
+            "CR_MAY26": "13",
+            "CR_MAY25": "8"
+        },
+        {
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "U_MAY26": "17",
+            "U_MAY25": "13",
+            "CR_MAY26": "7",
+            "CR_MAY25": "8"
+        },
+        {
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "25",
+            "U_MAY25": "21",
+            "CR_MAY26": "12",
+            "CR_MAY25": "6"
+        },
+        {
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "U_MAY26": "23",
+            "U_MAY25": "18",
+            "CR_MAY26": "11",
+            "CR_MAY25": "13"
+        },
+        {
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "27",
+            "U_MAY25": "22",
+            "CR_MAY26": "9",
+            "CR_MAY25": "7"
+        },
+        {
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "U_MAY26": "40",
+            "U_MAY25": "34",
+            "CR_MAY26": "20",
+            "CR_MAY25": "22"
+        },
+        {
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "U_MAY26": "29",
+            "U_MAY25": "23",
+            "CR_MAY26": "20",
+            "CR_MAY25": "20"
+        },
+        {
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "18",
+            "U_MAY25": "10",
+            "CR_MAY26": "4",
+            "CR_MAY25": "3"
+        },
+        {
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "U_MAY26": "25",
+            "U_MAY25": "15",
+            "CR_MAY26": "10",
+            "CR_MAY25": "12"
+        },
+        {
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "U_MAY26": "16",
+            "U_MAY25": "4",
+            "CR_MAY26": "8",
+            "CR_MAY25": "1"
+        },
+        {
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "U_MAY26": "20",
+            "U_MAY25": "8",
+            "CR_MAY26": "7",
+            "CR_MAY25": "2"
+        },
+        {
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "U_MAY26": "23",
+            "U_MAY25": "7",
+            "CR_MAY26": "8",
+            "CR_MAY25": "3"
+        }
+    ],
+    "cso_tiendas": [
+        {
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "U_MAY26": "28",
+            "U_MAY25": "49",
+            "CR_MAY26": "19",
+            "CR_MAY25": "41"
+        },
+        {
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "U_MAY26": "15",
+            "U_MAY25": "27",
+            "CR_MAY26": "8",
+            "CR_MAY25": "21"
+        },
+        {
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "U_MAY26": "72",
+            "U_MAY25": "82",
+            "CR_MAY26": "30",
+            "CR_MAY25": "47"
+        },
+        {
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "U_MAY26": "3",
+            "U_MAY25": "13",
+            "CR_MAY26": "0",
+            "CR_MAY25": "12"
+        },
+        {
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "U_MAY26": "28",
+            "U_MAY25": "35",
+            "CR_MAY26": "19",
+            "CR_MAY25": "22"
+        },
+        {
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "U_MAY26": "15",
+            "U_MAY25": "22",
+            "CR_MAY26": "9",
+            "CR_MAY25": "17"
+        },
+        {
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "U_MAY26": "1",
+            "U_MAY25": "6",
+            "CR_MAY26": "0",
+            "CR_MAY25": "4"
+        },
+        {
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "U_MAY26": "5",
+            "U_MAY25": "9",
+            "CR_MAY26": "2",
+            "CR_MAY25": "7"
+        },
+        {
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "U_MAY26": "42",
+            "U_MAY25": "43",
+            "CR_MAY26": "17",
+            "CR_MAY25": "23"
+        },
+        {
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "U_MAY26": "27",
+            "U_MAY25": "26",
+            "CR_MAY26": "16",
+            "CR_MAY25": "14"
+        },
+        {
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "U_MAY26": "28",
+            "U_MAY25": "24",
+            "CR_MAY26": "9",
+            "CR_MAY25": "12"
+        },
+        {
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "U_MAY26": "10",
+            "U_MAY25": "6",
+            "CR_MAY26": "7",
+            "CR_MAY25": "5"
+        },
+        {
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "U_MAY26": "21",
+            "U_MAY25": "15",
+            "CR_MAY26": "9",
+            "CR_MAY25": "9"
+        },
+        {
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "U_MAY26": "32",
+            "U_MAY25": "26",
+            "CR_MAY26": "18",
+            "CR_MAY25": "19"
+        },
+        {
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "U_MAY26": "32",
+            "U_MAY25": "26",
+            "CR_MAY26": "22",
+            "CR_MAY25": "14"
+        },
+        {
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "U_MAY26": "28",
+            "U_MAY25": "18",
+            "CR_MAY26": "19",
+            "CR_MAY25": "11"
+        },
+        {
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "U_MAY26": "26",
+            "U_MAY25": "15",
+            "CR_MAY26": "20",
+            "CR_MAY25": "13"
+        },
+        {
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "U_MAY26": "23",
+            "U_MAY25": "11",
+            "CR_MAY26": "16",
+            "CR_MAY25": "11"
+        },
+        {
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "U_MAY26": "28",
+            "U_MAY25": "13",
+            "CR_MAY26": "17",
+            "CR_MAY25": "6"
+        },
+        {
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "U_MAY26": "59",
+            "U_MAY25": "44",
+            "CR_MAY26": "40",
+            "CR_MAY25": "26"
+        }
+    ]
+}

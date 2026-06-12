@@ -1,0 +1,3008 @@
+{
+    "db_status": "live",
+    "generado": "2026-06-01 19:07:42",
+    "modelos_db": [
+        {
+            "MODELO": "SX2",
+            "TOTAL": "355"
+        },
+        {
+            "MODELO": "NITRO150S",
+            "TOTAL": "306"
+        },
+        {
+            "MODELO": "MG150-7S 2021",
+            "TOTAL": "259"
+        },
+        {
+            "MODELO": "ZIGO",
+            "TOTAL": "250"
+        },
+        {
+            "MODELO": "NITRO",
+            "TOTAL": "191"
+        },
+        {
+            "MODELO": "MAXX125",
+            "TOTAL": "158"
+        },
+        {
+            "MODELO": "CRX200",
+            "TOTAL": "155"
+        },
+        {
+            "MODELO": "ECO 150",
+            "TOTAL": "133"
+        },
+        {
+            "MODELO": "ECO DELUXE",
+            "TOTAL": "133"
+        },
+        {
+            "MODELO": "ZM150",
+            "TOTAL": "129"
+        },
+        {
+            "MODELO": "RAPID",
+            "TOTAL": "93"
+        },
+        {
+            "MODELO": "CRX300",
+            "TOTAL": "81"
+        },
+        {
+            "MODELO": "AKTIVA",
+            "TOTAL": "7"
+        }
+    ],
+    "semanal": [
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-03",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "787.040000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "CRX200",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "4657.280000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "3280.020000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "ECO 150",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "2131.780000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "3410.600000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "4517.800000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3213.760000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "NITRO",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3686.510000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "1836.520000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-03",
+            "MODELO": "RAPID",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2239.470000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "ZIGO",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1902.140000"
+        },
+        {
+            "SEMANA": "1",
+            "SEMANA_INI": "2026-01-02",
+            "MODELO": "ZM150",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1558.400000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-10",
+            "MODELO": "CRX200",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "1161.800000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-06",
+            "MODELO": "CRX300",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "8415.590000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "ECO 150",
+            "UNIDADES": "7",
+            "CREDITO": "6",
+            "CONTADO": "1",
+            "USD_TOTAL": "7456.840000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3406.830000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-06",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "4521.550000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "8",
+            "CREDITO": "4",
+            "CONTADO": "4",
+            "USD_TOTAL": "6403.810000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "NITRO",
+            "UNIDADES": "8",
+            "CREDITO": "4",
+            "CONTADO": "4",
+            "USD_TOTAL": "7696.850000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "17",
+            "CREDITO": "5",
+            "CONTADO": "12",
+            "USD_TOTAL": "15625.850000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-10",
+            "MODELO": "RAPID",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "703.500000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "6",
+            "CONTADO": "9",
+            "USD_TOTAL": "15236.710000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-06",
+            "MODELO": "ZIGO",
+            "UNIDADES": "10",
+            "CREDITO": "7",
+            "CONTADO": "3",
+            "USD_TOTAL": "9503.930000"
+        },
+        {
+            "SEMANA": "2",
+            "SEMANA_INI": "2026-01-05",
+            "MODELO": "ZM150",
+            "UNIDADES": "7",
+            "CREDITO": "3",
+            "CONTADO": "4",
+            "USD_TOTAL": "5402.010000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-17",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "667.900000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "CRX200",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "6974.070000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "CRX300",
+            "UNIDADES": "6",
+            "CREDITO": "6",
+            "CONTADO": "0",
+            "USD_TOTAL": "9826.820000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "ECO 150",
+            "UNIDADES": "4",
+            "CREDITO": "4",
+            "CONTADO": "0",
+            "USD_TOTAL": "4256.590000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-13",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "5",
+            "CONTADO": "1",
+            "USD_TOTAL": "5099.300000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "MAXX125",
+            "UNIDADES": "10",
+            "CREDITO": "7",
+            "CONTADO": "3",
+            "USD_TOTAL": "7530.950000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "11",
+            "CREDITO": "8",
+            "CONTADO": "3",
+            "USD_TOTAL": "8815.640000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "NITRO",
+            "UNIDADES": "11",
+            "CREDITO": "8",
+            "CONTADO": "3",
+            "USD_TOTAL": "10606.830000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "17",
+            "CREDITO": "11",
+            "CONTADO": "6",
+            "USD_TOTAL": "15566.290000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "RAPID",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "2112.040000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "SX2",
+            "UNIDADES": "18",
+            "CREDITO": "10",
+            "CONTADO": "8",
+            "USD_TOTAL": "18253.670000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "ZIGO",
+            "UNIDADES": "13",
+            "CREDITO": "8",
+            "CONTADO": "5",
+            "USD_TOTAL": "12329.050000"
+        },
+        {
+            "SEMANA": "3",
+            "SEMANA_INI": "2026-01-12",
+            "MODELO": "ZM150",
+            "UNIDADES": "8",
+            "CREDITO": "2",
+            "CONTADO": "6",
+            "USD_TOTAL": "6265.130000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "CRX200",
+            "UNIDADES": "12",
+            "CREDITO": "8",
+            "CONTADO": "4",
+            "USD_TOTAL": "13940.690000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-21",
+            "MODELO": "CRX300",
+            "UNIDADES": "4",
+            "CREDITO": "4",
+            "CONTADO": "0",
+            "USD_TOTAL": "6549.950000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-22",
+            "MODELO": "ECO 150",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "5296.020000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "13",
+            "CREDITO": "10",
+            "CONTADO": "3",
+            "USD_TOTAL": "11063.710000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-20",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "4509.080000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "5",
+            "CONTADO": "8",
+            "USD_TOTAL": "10377.990000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "NITRO",
+            "UNIDADES": "17",
+            "CREDITO": "8",
+            "CONTADO": "9",
+            "USD_TOTAL": "16386.980000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "20",
+            "CREDITO": "10",
+            "CONTADO": "10",
+            "USD_TOTAL": "18282.450000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "4222.470000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "SX2",
+            "UNIDADES": "19",
+            "CREDITO": "9",
+            "CONTADO": "10",
+            "USD_TOTAL": "19263.330000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-19",
+            "MODELO": "ZIGO",
+            "UNIDADES": "10",
+            "CREDITO": "10",
+            "CONTADO": "0",
+            "USD_TOTAL": "9494.450000"
+        },
+        {
+            "SEMANA": "4",
+            "SEMANA_INI": "2026-01-22",
+            "MODELO": "ZM150",
+            "UNIDADES": "4",
+            "CREDITO": "1",
+            "CONTADO": "3",
+            "USD_TOTAL": "3140.620000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "CRX200",
+            "UNIDADES": "10",
+            "CREDITO": "9",
+            "CONTADO": "1",
+            "USD_TOTAL": "11600.580000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-27",
+            "MODELO": "CRX300",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "8177.580000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "8648.110000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-27",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "12808.930000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-27",
+            "MODELO": "MAXX125",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "2256.050000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "10",
+            "CREDITO": "9",
+            "CONTADO": "1",
+            "USD_TOTAL": "8012.190000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "NITRO",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "14453.740000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "14",
+            "CREDITO": "7",
+            "CONTADO": "7",
+            "USD_TOTAL": "12792.160000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-28",
+            "MODELO": "RAPID",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2095.990000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "SX2",
+            "UNIDADES": "12",
+            "CREDITO": "10",
+            "CONTADO": "2",
+            "USD_TOTAL": "12155.820000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-27",
+            "MODELO": "ZIGO",
+            "UNIDADES": "11",
+            "CREDITO": "8",
+            "CONTADO": "3",
+            "USD_TOTAL": "10482.320000"
+        },
+        {
+            "SEMANA": "5",
+            "SEMANA_INI": "2026-01-26",
+            "MODELO": "ZM150",
+            "UNIDADES": "9",
+            "CREDITO": "3",
+            "CONTADO": "6",
+            "USD_TOTAL": "6946.710000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "CRX200",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "4512.630000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "CRX300",
+            "UNIDADES": "4",
+            "CREDITO": "4",
+            "CONTADO": "0",
+            "USD_TOTAL": "6735.530000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "8322.440000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "6",
+            "CONTADO": "0",
+            "USD_TOTAL": "5197.830000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-03",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "1",
+            "CONTADO": "5",
+            "USD_TOTAL": "4548.390000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "9",
+            "CREDITO": "3",
+            "CONTADO": "6",
+            "USD_TOTAL": "7191.240000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "NITRO",
+            "UNIDADES": "13",
+            "CREDITO": "7",
+            "CONTADO": "6",
+            "USD_TOTAL": "12444.210000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "17",
+            "CREDITO": "8",
+            "CONTADO": "9",
+            "USD_TOTAL": "15650.820000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "RAPID",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "2811.340000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "SX2",
+            "UNIDADES": "13",
+            "CREDITO": "13",
+            "CONTADO": "0",
+            "USD_TOTAL": "13176.800000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-02",
+            "MODELO": "ZIGO",
+            "UNIDADES": "14",
+            "CREDITO": "12",
+            "CONTADO": "2",
+            "USD_TOTAL": "13274.150000"
+        },
+        {
+            "SEMANA": "6",
+            "SEMANA_INI": "2026-02-03",
+            "MODELO": "ZM150",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "2354.210000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-10",
+            "MODELO": "CRX200",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "3468.590000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-10",
+            "MODELO": "CRX300",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "5097.340000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-10",
+            "MODELO": "ECO 150",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "6268.270000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "11",
+            "CREDITO": "9",
+            "CONTADO": "2",
+            "USD_TOTAL": "9520.250000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "4563.900000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "8",
+            "CREDITO": "7",
+            "CONTADO": "1",
+            "USD_TOTAL": "6403.320000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "NITRO",
+            "UNIDADES": "11",
+            "CREDITO": "7",
+            "CONTADO": "4",
+            "USD_TOTAL": "10540.260000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "20",
+            "CREDITO": "13",
+            "CONTADO": "7",
+            "USD_TOTAL": "18445.390000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-10",
+            "MODELO": "RAPID",
+            "UNIDADES": "7",
+            "CREDITO": "2",
+            "CONTADO": "5",
+            "USD_TOTAL": "4914.090000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "SX2",
+            "UNIDADES": "22",
+            "CREDITO": "16",
+            "CONTADO": "6",
+            "USD_TOTAL": "22241.650000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-09",
+            "MODELO": "ZIGO",
+            "UNIDADES": "15",
+            "CREDITO": "11",
+            "CONTADO": "4",
+            "USD_TOTAL": "14201.100000"
+        },
+        {
+            "SEMANA": "7",
+            "SEMANA_INI": "2026-02-10",
+            "MODELO": "ZM150",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2336.150000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1595.410000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-18",
+            "MODELO": "CRX200",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "4245.210000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-19",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "3134.770000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "ECO 150",
+            "UNIDADES": "7",
+            "CREDITO": "5",
+            "CONTADO": "2",
+            "USD_TOTAL": "7298.510000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "11",
+            "CREDITO": "4",
+            "CONTADO": "7",
+            "USD_TOTAL": "9492.660000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "MAXX125",
+            "UNIDADES": "10",
+            "CREDITO": "4",
+            "CONTADO": "6",
+            "USD_TOTAL": "7267.190000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "11974.270000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "NITRO",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "7675.710000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "13",
+            "CREDITO": "7",
+            "CONTADO": "6",
+            "USD_TOTAL": "12001.690000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-20",
+            "MODELO": "RAPID",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1403.820000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "SX2",
+            "UNIDADES": "14",
+            "CREDITO": "11",
+            "CONTADO": "3",
+            "USD_TOTAL": "14166.760000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "ZIGO",
+            "UNIDADES": "18",
+            "CREDITO": "14",
+            "CONTADO": "4",
+            "USD_TOTAL": "17009.140000"
+        },
+        {
+            "SEMANA": "8",
+            "SEMANA_INI": "2026-02-16",
+            "MODELO": "ZM150",
+            "UNIDADES": "12",
+            "CREDITO": "6",
+            "CONTADO": "6",
+            "USD_TOTAL": "8848.430000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "CRX200",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "3183.030000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "CRX300",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "12538.140000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "ECO 150",
+            "UNIDADES": "5",
+            "CREDITO": "5",
+            "CONTADO": "0",
+            "USD_TOTAL": "5222.590000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-24",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "5190.230000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "MAXX125",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "10734.640000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "5",
+            "CONTADO": "8",
+            "USD_TOTAL": "10354.740000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "NITRO",
+            "UNIDADES": "10",
+            "CREDITO": "6",
+            "CONTADO": "4",
+            "USD_TOTAL": "9620.320000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "17",
+            "CREDITO": "13",
+            "CONTADO": "4",
+            "USD_TOTAL": "15591.220000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-24",
+            "MODELO": "RAPID",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "3508.680000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "SX2",
+            "UNIDADES": "19",
+            "CREDITO": "16",
+            "CONTADO": "3",
+            "USD_TOTAL": "19189.280000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "ZIGO",
+            "UNIDADES": "12",
+            "CREDITO": "7",
+            "CONTADO": "5",
+            "USD_TOTAL": "11322.200000"
+        },
+        {
+            "SEMANA": "9",
+            "SEMANA_INI": "2026-02-23",
+            "MODELO": "ZM150",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "5874.160000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-04",
+            "MODELO": "CRX200",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "2186.500000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-03",
+            "MODELO": "CRX300",
+            "UNIDADES": "7",
+            "CREDITO": "3",
+            "CONTADO": "4",
+            "USD_TOTAL": "11405.950000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "ECO 150",
+            "UNIDADES": "4",
+            "CREDITO": "4",
+            "CONTADO": "0",
+            "USD_TOTAL": "4079.430000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3524.070000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "MAXX125",
+            "UNIDADES": "11",
+            "CREDITO": "6",
+            "CONTADO": "5",
+            "USD_TOTAL": "7993.900000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-03",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "8",
+            "CREDITO": "2",
+            "CONTADO": "6",
+            "USD_TOTAL": "6119.110000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "NITRO",
+            "UNIDADES": "9",
+            "CREDITO": "7",
+            "CONTADO": "2",
+            "USD_TOTAL": "8645.130000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "15",
+            "CREDITO": "9",
+            "CONTADO": "6",
+            "USD_TOTAL": "13767.560000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-05",
+            "MODELO": "RAPID",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1389.250000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "SX2",
+            "UNIDADES": "26",
+            "CREDITO": "13",
+            "CONTADO": "13",
+            "USD_TOTAL": "26219.770000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-02",
+            "MODELO": "ZIGO",
+            "UNIDADES": "10",
+            "CREDITO": "8",
+            "CONTADO": "2",
+            "USD_TOTAL": "9394.750000"
+        },
+        {
+            "SEMANA": "10",
+            "SEMANA_INI": "2026-03-03",
+            "MODELO": "ZM150",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "4651.540000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-10",
+            "MODELO": "CRX200",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "6547.390000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "CRX300",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "9790.010000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-10",
+            "MODELO": "ECO 150",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "4045.810000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-10",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "2642.800000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "MAXX125",
+            "UNIDADES": "7",
+            "CREDITO": "0",
+            "CONTADO": "7",
+            "USD_TOTAL": "5077.950000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "14",
+            "CREDITO": "4",
+            "CONTADO": "10",
+            "USD_TOTAL": "10669.540000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "NITRO",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "5764.610000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "14",
+            "CREDITO": "9",
+            "CONTADO": "5",
+            "USD_TOTAL": "12900.690000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-12",
+            "MODELO": "RAPID",
+            "UNIDADES": "7",
+            "CREDITO": "5",
+            "CONTADO": "2",
+            "USD_TOTAL": "4908.970000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "8",
+            "CONTADO": "7",
+            "USD_TOTAL": "15152.280000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "ZIGO",
+            "UNIDADES": "11",
+            "CREDITO": "9",
+            "CONTADO": "2",
+            "USD_TOTAL": "10491.430000"
+        },
+        {
+            "SEMANA": "11",
+            "SEMANA_INI": "2026-03-09",
+            "MODELO": "ZM150",
+            "UNIDADES": "9",
+            "CREDITO": "5",
+            "CONTADO": "4",
+            "USD_TOTAL": "7038.160000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "CRX200",
+            "UNIDADES": "10",
+            "CREDITO": "7",
+            "CONTADO": "3",
+            "USD_TOTAL": "10917.800000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "CRX300",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "6491.210000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "8080.100000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-18",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "5275.570000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-17",
+            "MODELO": "MAXX125",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2167.240000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "11",
+            "CREDITO": "8",
+            "CONTADO": "3",
+            "USD_TOTAL": "8432.000000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "NITRO",
+            "UNIDADES": "10",
+            "CREDITO": "5",
+            "CONTADO": "5",
+            "USD_TOTAL": "9617.270000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-17",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "10",
+            "CREDITO": "6",
+            "CONTADO": "4",
+            "USD_TOTAL": "9222.080000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "RAPID",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "3506.180000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "SX2",
+            "UNIDADES": "21",
+            "CREDITO": "9",
+            "CONTADO": "12",
+            "USD_TOTAL": "21186.230000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-16",
+            "MODELO": "ZIGO",
+            "UNIDADES": "14",
+            "CREDITO": "12",
+            "CONTADO": "2",
+            "USD_TOTAL": "13242.910000"
+        },
+        {
+            "SEMANA": "12",
+            "SEMANA_INI": "2026-03-18",
+            "MODELO": "ZM150",
+            "UNIDADES": "5",
+            "CREDITO": "5",
+            "CONTADO": "0",
+            "USD_TOTAL": "3913.650000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-24",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "782.620000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "CRX200",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "2169.090000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-25",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "3258.980000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "6",
+            "CONTADO": "2",
+            "USD_TOTAL": "8138.630000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "1760.540000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "MAXX125",
+            "UNIDADES": "9",
+            "CREDITO": "4",
+            "CONTADO": "5",
+            "USD_TOTAL": "6509.330000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "11",
+            "CREDITO": "6",
+            "CONTADO": "5",
+            "USD_TOTAL": "8409.820000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "NITRO",
+            "UNIDADES": "15",
+            "CREDITO": "11",
+            "CONTADO": "4",
+            "USD_TOTAL": "14406.790000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "12",
+            "CREDITO": "10",
+            "CONTADO": "2",
+            "USD_TOTAL": "11068.620000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-24",
+            "MODELO": "RAPID",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "700.780000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "SX2",
+            "UNIDADES": "18",
+            "CREDITO": "10",
+            "CONTADO": "8",
+            "USD_TOTAL": "18176.870000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-24",
+            "MODELO": "ZIGO",
+            "UNIDADES": "6",
+            "CREDITO": "5",
+            "CONTADO": "1",
+            "USD_TOTAL": "5667.000000"
+        },
+        {
+            "SEMANA": "13",
+            "SEMANA_INI": "2026-03-23",
+            "MODELO": "ZM150",
+            "UNIDADES": "9",
+            "CREDITO": "5",
+            "CONTADO": "4",
+            "USD_TOTAL": "7017.220000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-31",
+            "MODELO": "CRX200",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "3250.790000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-31",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "3274.030000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "ECO 150",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "2019.940000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2",
+            "USD_TOTAL": "1749.950000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "MAXX125",
+            "UNIDADES": "7",
+            "CREDITO": "3",
+            "CONTADO": "4",
+            "USD_TOTAL": "5083.610000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "3061.970000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "NITRO",
+            "UNIDADES": "8",
+            "CREDITO": "6",
+            "CONTADO": "2",
+            "USD_TOTAL": "7667.570000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "6",
+            "CREDITO": "2",
+            "CONTADO": "4",
+            "USD_TOTAL": "5512.080000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-31",
+            "MODELO": "RAPID",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "699.990000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-30",
+            "MODELO": "SX2",
+            "UNIDADES": "7",
+            "CREDITO": "6",
+            "CONTADO": "1",
+            "USD_TOTAL": "7067.800000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-31",
+            "MODELO": "ZIGO",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "5651.010000"
+        },
+        {
+            "SEMANA": "14",
+            "SEMANA_INI": "2026-03-31",
+            "MODELO": "ZM150",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "781.430000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-10",
+            "MODELO": "CRX200",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "1091.090000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-07",
+            "MODELO": "CRX300",
+            "UNIDADES": "7",
+            "CREDITO": "1",
+            "CONTADO": "6",
+            "USD_TOTAL": "11581.070000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "2",
+            "CONTADO": "6",
+            "USD_TOTAL": "8210.770000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-08",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3565.390000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-07",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "4456.440000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "19",
+            "CREDITO": "3",
+            "CONTADO": "16",
+            "USD_TOTAL": "14506.200000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "NITRO",
+            "UNIDADES": "7",
+            "CREDITO": "4",
+            "CONTADO": "3",
+            "USD_TOTAL": "6727.430000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "17",
+            "CREDITO": "12",
+            "CONTADO": "5",
+            "USD_TOTAL": "15814.120000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-08",
+            "MODELO": "RAPID",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "2801.420000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "15118.950000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "ZIGO",
+            "UNIDADES": "5",
+            "CREDITO": "2",
+            "CONTADO": "3",
+            "USD_TOTAL": "4707.850000"
+        },
+        {
+            "SEMANA": "15",
+            "SEMANA_INI": "2026-04-06",
+            "MODELO": "ZM150",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "2359.280000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-14",
+            "MODELO": "CRX200",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "3271.810000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-13",
+            "MODELO": "CRX300",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "4981.840000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-15",
+            "MODELO": "ECO 150",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "5106.390000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-14",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "2685.900000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-14",
+            "MODELO": "MAXX125",
+            "UNIDADES": "3",
+            "CREDITO": "0",
+            "CONTADO": "3",
+            "USD_TOTAL": "2204.400000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-13",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "15",
+            "CREDITO": "5",
+            "CONTADO": "10",
+            "USD_TOTAL": "11597.390000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-14",
+            "MODELO": "NITRO",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "4785.880000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-13",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "15",
+            "CREDITO": "10",
+            "CONTADO": "5",
+            "USD_TOTAL": "13803.090000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-15",
+            "MODELO": "RAPID",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0",
+            "USD_TOTAL": "2099.480000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-13",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "9",
+            "CONTADO": "6",
+            "USD_TOTAL": "15118.900000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-13",
+            "MODELO": "ZIGO",
+            "UNIDADES": "15",
+            "CREDITO": "11",
+            "CONTADO": "4",
+            "USD_TOTAL": "14153.990000"
+        },
+        {
+            "SEMANA": "16",
+            "SEMANA_INI": "2026-04-14",
+            "MODELO": "ZM150",
+            "UNIDADES": "4",
+            "CREDITO": "3",
+            "CONTADO": "1",
+            "USD_TOTAL": "3148.290000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "CRX200",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "5450.620000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-22",
+            "MODELO": "CRX300",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0",
+            "USD_TOTAL": "1659.900000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "ECO 150",
+            "UNIDADES": "8",
+            "CREDITO": "4",
+            "CONTADO": "4",
+            "USD_TOTAL": "8178.960000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "4465.040000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "MAXX125",
+            "UNIDADES": "8",
+            "CREDITO": "2",
+            "CONTADO": "6",
+            "USD_TOTAL": "5926.740000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-20",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "11",
+            "CREDITO": "5",
+            "CONTADO": "6",
+            "USD_TOTAL": "8387.610000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "NITRO",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "3829.930000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "15",
+            "CREDITO": "10",
+            "CONTADO": "5",
+            "USD_TOTAL": "13812.060000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-22",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "1",
+            "CONTADO": "5",
+            "USD_TOTAL": "4195.480000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-21",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "9",
+            "CONTADO": "6",
+            "USD_TOTAL": "15263.650000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-20",
+            "MODELO": "ZIGO",
+            "UNIDADES": "11",
+            "CREDITO": "6",
+            "CONTADO": "5",
+            "USD_TOTAL": "10354.760000"
+        },
+        {
+            "SEMANA": "17",
+            "SEMANA_INI": "2026-04-20",
+            "MODELO": "ZM150",
+            "UNIDADES": "5",
+            "CREDITO": "2",
+            "CONTADO": "3",
+            "USD_TOTAL": "3953.340000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "CRX200",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2",
+            "USD_TOTAL": "4244.340000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-28",
+            "MODELO": "CRX300",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "4976.250000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "ECO 150",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2970.910000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "2682.540000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-28",
+            "MODELO": "MAXX125",
+            "UNIDADES": "10",
+            "CREDITO": "7",
+            "CONTADO": "3",
+            "USD_TOTAL": "7411.540000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "15",
+            "CREDITO": "0",
+            "CONTADO": "15",
+            "USD_TOTAL": "11350.180000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "NITRO",
+            "UNIDADES": "6",
+            "CREDITO": "5",
+            "CONTADO": "1",
+            "USD_TOTAL": "5723.420000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "9",
+            "CREDITO": "5",
+            "CONTADO": "4",
+            "USD_TOTAL": "8352.430000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "RAPID",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "2096.850000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "SX2",
+            "UNIDADES": "7",
+            "CREDITO": "4",
+            "CONTADO": "3",
+            "USD_TOTAL": "7056.830000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-27",
+            "MODELO": "ZIGO",
+            "UNIDADES": "8",
+            "CREDITO": "5",
+            "CONTADO": "3",
+            "USD_TOTAL": "7544.130000"
+        },
+        {
+            "SEMANA": "18",
+            "SEMANA_INI": "2026-04-30",
+            "MODELO": "ZM150",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "3942.890000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-06",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "865.810000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "CRX200",
+            "UNIDADES": "7",
+            "CREDITO": "4",
+            "CONTADO": "3",
+            "USD_TOTAL": "6829.980000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-09",
+            "MODELO": "CRX300",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "1690.160000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-05",
+            "MODELO": "ECO 150",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1",
+            "USD_TOTAL": "3245.090000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-06",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "5363.500000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "4486.200000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "3",
+            "CONTADO": "10",
+            "USD_TOTAL": "9924.160000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-05",
+            "MODELO": "NITRO",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "4860.130000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "7",
+            "CREDITO": "2",
+            "CONTADO": "5",
+            "USD_TOTAL": "6576.350000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-06",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "0",
+            "CONTADO": "6",
+            "USD_TOTAL": "4355.150000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "SX2",
+            "UNIDADES": "14",
+            "CREDITO": "8",
+            "CONTADO": "6",
+            "USD_TOTAL": "14053.500000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "ZIGO",
+            "UNIDADES": "13",
+            "CREDITO": "4",
+            "CONTADO": "9",
+            "USD_TOTAL": "12211.660000"
+        },
+        {
+            "SEMANA": "19",
+            "SEMANA_INI": "2026-05-04",
+            "MODELO": "ZM150",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2369.970000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "CRX200",
+            "UNIDADES": "10",
+            "CREDITO": "4",
+            "CONTADO": "6",
+            "USD_TOTAL": "9737.520000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0",
+            "USD_TOTAL": "3379.560000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "ECO 150",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3",
+            "USD_TOTAL": "6237.300000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1",
+            "USD_TOTAL": "4451.560000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-10",
+            "MODELO": "MAXX125",
+            "UNIDADES": "4",
+            "CREDITO": "1",
+            "CONTADO": "3",
+            "USD_TOTAL": "2974.120000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "6",
+            "CONTADO": "7",
+            "USD_TOTAL": "9892.910000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "NITRO",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2",
+            "USD_TOTAL": "4834.990000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "12",
+            "CREDITO": "7",
+            "CONTADO": "5",
+            "USD_TOTAL": "11248.930000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "RAPID",
+            "UNIDADES": "8",
+            "CREDITO": "0",
+            "CONTADO": "8",
+            "USD_TOTAL": "5643.420000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "SX2",
+            "UNIDADES": "21",
+            "CREDITO": "13",
+            "CONTADO": "8",
+            "USD_TOTAL": "21090.650000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-11",
+            "MODELO": "ZIGO",
+            "UNIDADES": "10",
+            "CREDITO": "6",
+            "CONTADO": "4",
+            "USD_TOTAL": "9411.140000"
+        },
+        {
+            "SEMANA": "20",
+            "SEMANA_INI": "2026-05-12",
+            "MODELO": "ZM150",
+            "UNIDADES": "7",
+            "CREDITO": "3",
+            "CONTADO": "4",
+            "USD_TOTAL": "5526.060000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-19",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1",
+            "USD_TOTAL": "795.780000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "CRX200",
+            "UNIDADES": "16",
+            "CREDITO": "9",
+            "CONTADO": "7",
+            "USD_TOTAL": "15580.170000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-19",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "3353.390000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-19",
+            "MODELO": "ECO 150",
+            "UNIDADES": "5",
+            "CREDITO": "2",
+            "CONTADO": "3",
+            "USD_TOTAL": "5185.650000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2",
+            "USD_TOTAL": "2660.770000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "MAXX125",
+            "UNIDADES": "10",
+            "CREDITO": "2",
+            "CONTADO": "8",
+            "USD_TOTAL": "7431.090000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "5",
+            "CONTADO": "8",
+            "USD_TOTAL": "9870.220000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "NITRO",
+            "UNIDADES": "8",
+            "CREDITO": "7",
+            "CONTADO": "1",
+            "USD_TOTAL": "7768.120000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8",
+            "USD_TOTAL": "14058.840000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "0",
+            "CONTADO": "6",
+            "USD_TOTAL": "4237.200000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "10",
+            "CONTADO": "5",
+            "USD_TOTAL": "15050.120000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "ZIGO",
+            "UNIDADES": "17",
+            "CREDITO": "9",
+            "CONTADO": "8",
+            "USD_TOTAL": "15948.270000"
+        },
+        {
+            "SEMANA": "21",
+            "SEMANA_INI": "2026-05-18",
+            "MODELO": "ZM150",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "4734.690000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "CRX200",
+            "UNIDADES": "39",
+            "CREDITO": "30",
+            "CONTADO": "9",
+            "USD_TOTAL": "37977.100000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-26",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1",
+            "USD_TOTAL": "3374.930000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "ECO 150",
+            "UNIDADES": "17",
+            "CREDITO": "15",
+            "CONTADO": "2",
+            "USD_TOTAL": "17652.560000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-26",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "11",
+            "CREDITO": "11",
+            "CONTADO": "0",
+            "USD_TOTAL": "9815.460000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "4477.920000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "21",
+            "CREDITO": "9",
+            "CONTADO": "12",
+            "USD_TOTAL": "15956.730000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-26",
+            "MODELO": "NITRO",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2",
+            "USD_TOTAL": "5805.840000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "22",
+            "CREDITO": "19",
+            "CONTADO": "3",
+            "USD_TOTAL": "20590.360000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "RAPID",
+            "UNIDADES": "7",
+            "CREDITO": "5",
+            "CONTADO": "2",
+            "USD_TOTAL": "4950.840000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "SX2",
+            "UNIDADES": "34",
+            "CREDITO": "29",
+            "CONTADO": "5",
+            "USD_TOTAL": "34181.050000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "ZIGO",
+            "UNIDADES": "19",
+            "CREDITO": "13",
+            "CONTADO": "6",
+            "USD_TOTAL": "17843.940000"
+        },
+        {
+            "SEMANA": "22",
+            "SEMANA_INI": "2026-05-25",
+            "MODELO": "ZM150",
+            "UNIDADES": "10",
+            "CREDITO": "5",
+            "CONTADO": "5",
+            "USD_TOTAL": "7756.120000"
+        }
+    ],
+    "totales": [
+        {
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "TODOTERRENO",
+            "UNIDADES": "355",
+            "CREDITO": "226",
+            "CONTADO": "129",
+            "USD_TOTAL": "358420.620000"
+        },
+        {
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "TRABAJO",
+            "UNIDADES": "306",
+            "CREDITO": "183",
+            "CONTADO": "123",
+            "USD_TOTAL": "282519.600000"
+        },
+        {
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "TRABAJO",
+            "UNIDADES": "259",
+            "CREDITO": "109",
+            "CONTADO": "150",
+            "USD_TOTAL": "200924.800000"
+        },
+        {
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "AUTOMATICA",
+            "UNIDADES": "250",
+            "CREDITO": "171",
+            "CONTADO": "79",
+            "USD_TOTAL": "236141.320000"
+        },
+        {
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "TRABAJO",
+            "UNIDADES": "191",
+            "CREDITO": "117",
+            "CONTADO": "74",
+            "USD_TOTAL": "183548.520000"
+        },
+        {
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "AUTOMATICA",
+            "UNIDADES": "158",
+            "CREDITO": "71",
+            "CONTADO": "87",
+            "USD_TOTAL": "116650.030000"
+        },
+        {
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "SPORT",
+            "UNIDADES": "155",
+            "CREDITO": "99",
+            "CONTADO": "56",
+            "USD_TOTAL": "162998.080000"
+        },
+        {
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "SEGMENTO": "HERO",
+            "UNIDADES": "133",
+            "CREDITO": "88",
+            "CONTADO": "45",
+            "USD_TOTAL": "138052.690000"
+        },
+        {
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "SEGMENTO": "HERO",
+            "UNIDADES": "133",
+            "CREDITO": "89",
+            "CONTADO": "44",
+            "USD_TOTAL": "115833.430000"
+        },
+        {
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "AUTOMATICA",
+            "UNIDADES": "129",
+            "CREDITO": "66",
+            "CONTADO": "63",
+            "USD_TOTAL": "99918.460000"
+        },
+        {
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "AUTOMATICA",
+            "UNIDADES": "93",
+            "CREDITO": "38",
+            "CONTADO": "55",
+            "USD_TOTAL": "65596.410000"
+        },
+        {
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "SPORT",
+            "UNIDADES": "81",
+            "CREDITO": "55",
+            "CONTADO": "26",
+            "USD_TOTAL": "132973.020000"
+        },
+        {
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "SEGMENTO": "AUTOMATICA",
+            "UNIDADES": "7",
+            "CREDITO": "2",
+            "CONTADO": "5",
+            "USD_TOTAL": "5494.560000"
+        }
+    ],
+    "mayo_semanal": [
+        {
+            "SEMANA": "18",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "MAXX125",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "2",
+            "CREDITO": "0",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "ZM150",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "ZIGO",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "SX2",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "CRX200",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "18",
+            "MODELO": "CRX300",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "SX2",
+            "UNIDADES": "14",
+            "CREDITO": "8",
+            "CONTADO": "6"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "ZIGO",
+            "UNIDADES": "13",
+            "CREDITO": "4",
+            "CONTADO": "9"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "3",
+            "CONTADO": "10"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "7",
+            "CREDITO": "2",
+            "CONTADO": "5"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "CRX200",
+            "UNIDADES": "7",
+            "CREDITO": "4",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "0",
+            "CONTADO": "6"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "NITRO",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "ECO 150",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "ZM150",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "19",
+            "MODELO": "CRX300",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "SX2",
+            "UNIDADES": "21",
+            "CREDITO": "13",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "6",
+            "CONTADO": "7"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "12",
+            "CREDITO": "7",
+            "CONTADO": "5"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "CRX200",
+            "UNIDADES": "10",
+            "CREDITO": "4",
+            "CONTADO": "6"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "ZIGO",
+            "UNIDADES": "10",
+            "CREDITO": "6",
+            "CONTADO": "4"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "RAPID",
+            "UNIDADES": "8",
+            "CREDITO": "0",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "ZM150",
+            "UNIDADES": "7",
+            "CREDITO": "3",
+            "CONTADO": "4"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "ECO 150",
+            "UNIDADES": "6",
+            "CREDITO": "3",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "5",
+            "CREDITO": "4",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "NITRO",
+            "UNIDADES": "5",
+            "CREDITO": "3",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "MAXX125",
+            "UNIDADES": "4",
+            "CREDITO": "1",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "20",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "ZIGO",
+            "UNIDADES": "17",
+            "CREDITO": "9",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "CRX200",
+            "UNIDADES": "16",
+            "CREDITO": "9",
+            "CONTADO": "7"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "15",
+            "CREDITO": "7",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "SX2",
+            "UNIDADES": "15",
+            "CREDITO": "10",
+            "CONTADO": "5"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "13",
+            "CREDITO": "5",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "MAXX125",
+            "UNIDADES": "10",
+            "CREDITO": "2",
+            "CONTADO": "8"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "NITRO",
+            "UNIDADES": "8",
+            "CREDITO": "7",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "RAPID",
+            "UNIDADES": "6",
+            "CREDITO": "0",
+            "CONTADO": "6"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "ZM150",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "ECO 150",
+            "UNIDADES": "5",
+            "CREDITO": "2",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "3",
+            "CREDITO": "1",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "21",
+            "MODELO": "AKTIVA",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "CRX200",
+            "UNIDADES": "39",
+            "CREDITO": "30",
+            "CONTADO": "9"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "SX2",
+            "UNIDADES": "34",
+            "CREDITO": "29",
+            "CONTADO": "5"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "NITRO150S",
+            "UNIDADES": "22",
+            "CREDITO": "19",
+            "CONTADO": "3"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "MG150-7S 2021",
+            "UNIDADES": "21",
+            "CREDITO": "9",
+            "CONTADO": "12"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "ZIGO",
+            "UNIDADES": "19",
+            "CREDITO": "13",
+            "CONTADO": "6"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "ECO 150",
+            "UNIDADES": "17",
+            "CREDITO": "15",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "ECO DELUXE",
+            "UNIDADES": "11",
+            "CREDITO": "11",
+            "CONTADO": "0"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "ZM150",
+            "UNIDADES": "10",
+            "CREDITO": "5",
+            "CONTADO": "5"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "RAPID",
+            "UNIDADES": "7",
+            "CREDITO": "5",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "MAXX125",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "NITRO",
+            "UNIDADES": "6",
+            "CREDITO": "4",
+            "CONTADO": "2"
+        },
+        {
+            "SEMANA": "22",
+            "MODELO": "CRX300",
+            "UNIDADES": "2",
+            "CREDITO": "1",
+            "CONTADO": "1"
+        }
+    ]
+}
