@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUNDIAL NOL · Incentivo Supervisores</title>
+<style>
+  :root{
+    --bg:#0a0e1a; --bg2:#0f1626; --card:#141d30; --card2:#1a2540;
+    --line:#243150; --txt:#e8eefc; --muted:#8a97b5;
+    --gold:#ffd24a; --gold2:#f5a623; --green:#1db954; --green2:#0f8b3c;
+    --red:#ff3b5c; --blue:#3b82f6; --grass:#1f7a3d;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+    background:
+      radial-gradient(1200px 500px at 50% -150px, rgba(245,166,35,.10), transparent 60%),
+      radial-gradient(900px 500px at 90% 0%, rgba(59,130,246,.08), transparent 55%),
+      var(--bg);
+    color:var(--txt); min-height:100vh; padding:18px;
+  }
+  .wrap{max-width:1280px;margin:0 auto}
+
+  /* ===== HEADER ===== */
+  header{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    background:linear-gradient(135deg,#15233f,#0f1830);
+    border:1px solid var(--line);border-radius:18px;padding:18px 22px;
+    position:relative;overflow:hidden;
+  }
+  header::before{
+    content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(90deg,transparent 0 60px,rgba(255,255,255,.015) 60px 120px);
+    pointer-events:none;
+  }
+  .trophy{font-size:42px;filter:drop-shadow(0 4px 10px rgba(245,166,35,.5))}
+  .titleblock h1{
+    margin:0;font-size:30px;letter-spacing:1px;font-weight:800;
+    background:linear-gradient(90deg,#ffe488,var(--gold2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .titleblock .sub{color:var(--muted);font-size:13px;margin-top:3px;font-weight:600}
+  .spacer{flex:1}
+  .live{
+    display:flex;align-items:center;gap:8px;background:rgba(29,185,84,.12);
+    border:1px solid rgba(29,185,84,.4);color:#74e29a;padding:7px 13px;
+    border-radius:999px;font-size:12px;font-weight:700;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(29,185,84,.7);animation:pulse 1.8s infinite}
+  .live.off{background:rgba(255,59,92,.10);border-color:rgba(255,59,92,.4);color:#ff8aa0}
+  .live.off .dot{background:var(--red);animation:none}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(29,185,84,.6)}70%{box-shadow:0 0 0 10px rgba(29,185,84,0)}100%{box-shadow:0 0 0 0 rgba(29,185,84,0)}}
+  .upd{color:var(--muted);font-size:12px;text-align:right}
+  .gear{
+    background:var(--card2);border:1px solid var(--line);color:var(--txt);
+    width:40px;height:40px;border-radius:11px;cursor:pointer;font-size:18px;
+    display:flex;align-items:center;justify-content:center;transition:.15s;
+  }
+  .gear:hover{background:var(--line);transform:rotate(40deg)}
+
+  /* ===== PODIUM ===== */
+  .podium{
+    display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:14px;align-items:end;
+    margin:20px 0 8px;
+  }
+  .pod{
+    background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center;position:relative;
+    transition:transform .2s;
+  }
+  .pod.empty{opacity:.4}
+  .pod .medal{font-size:34px;line-height:1}
+  .pod .pname{font-weight:800;font-size:16px;margin-top:8px}
+  .pod .pzone{color:var(--muted);font-size:12px;font-weight:600;margin-top:2px}
+  .pod .ppct{font-size:30px;font-weight:900;margin-top:8px}
+  .pod .pprize{margin-top:8px;font-size:12px;font-weight:700;color:var(--gold);
+    background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.3);border-radius:9px;padding:6px 8px}
+  .pod .bar{height:7px;border-radius:6px;background:#0c1220;margin-top:12px;overflow:hidden}
+  .pod .bar>span{display:block;height:100%}
+  .pod-1{transform:translateY(-14px);border-color:rgba(255,210,74,.5);box-shadow:0 14px 40px rgba(245,166,35,.18)}
+  .pod-1 .ppct{color:var(--gold)}
+  .pod-1 .medal{font-size:42px}
+  .pod-2 .ppct{color:#cdd6ea}
+  .pod-3 .ppct{color:#e8a87a}
+  .stand-label{font-size:34px;font-weight:900;color:#243150;line-height:1}
+
+  /* ===== STANDINGS ===== */
+  .section-h{display:flex;align-items:center;gap:10px;margin:26px 4px 12px;font-size:14px;font-weight:800;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+  .section-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .cards{display:flex;flex-direction:column;gap:12px}
+  .zcard{
+    display:grid;grid-template-columns:54px 1.4fr 1fr 90px;gap:16px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+    position:relative;overflow:hidden;transition:.15s;
+  }
+  .zcard:hover{border-color:#33446e}
+  .zcard .rk{font-size:26px;font-weight:900;color:var(--muted);text-align:center}
+  .zcard.qual{border-left:4px solid var(--green)}
+  .zcard.qual .rk{color:var(--gold)}
+  .who .zn{font-weight:800;font-size:16px}
+  .who .sup{color:var(--muted);font-size:13px;font-weight:600;margin-top:2px}
+  .who .foco{color:#5c6c92;font-size:11px;margin-top:1px}
+  .prog .pnum{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+  .prog .units{font-weight:800;font-size:15px}
+  .prog .units small{color:var(--muted);font-weight:600;font-size:12px}
+  .prog .pc{font-weight:900;font-size:16px}
+  .track{height:11px;border-radius:7px;background:#0b1120;overflow:hidden;position:relative}
+  .track>span{display:block;height:100%;border-radius:7px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+  .track .goal{position:absolute;top:-3px;bottom:-3px;left:100%;width:2px;background:rgba(255,255,255,.25)}
+  .status{text-align:right;font-size:12px;font-weight:800}
+  .status .tag{display:inline-block;padding:5px 9px;border-radius:8px}
+  .tag.ok{background:rgba(29,185,84,.14);color:#74e29a;border:1px solid rgba(29,185,84,.4)}
+  .tag.no{background:rgba(255,59,92,.10);color:#ff8aa0;border:1px solid rgba(255,59,92,.3)}
+  .status .falta{color:var(--muted);font-weight:700;margin-top:4px;font-size:11px}
+
+  /* ===== INFO PANELS ===== */
+  .panels{display:grid;grid-template-columns:1fr 1.3fr;gap:14px;margin-top:24px}
+  @media(max-width:840px){.panels{grid-template-columns:1fr}.podium{grid-template-columns:1fr}.pod-1{transform:none}.zcard{grid-template-columns:40px 1fr;row-gap:12px}.zcard .prog,.zcard .status{grid-column:1/-1}.zcard .status{text-align:left}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .panel h3{margin:0 0 14px;font-size:15px;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+  .prize-row{display:flex;align-items:center;gap:12px;padding:12px;border-radius:11px;margin-bottom:9px;background:var(--bg2);border:1px solid var(--line)}
+  .prize-row .pm{font-size:24px}
+  .prize-row .pt{font-weight:800;font-size:15px}
+  .prize-row .pd{color:var(--muted);font-size:12px;margin-top:2px}
+  .prize-1{border-color:rgba(255,210,74,.4);background:linear-gradient(90deg,rgba(245,166,35,.10),var(--bg2))}
+  .cond{counter-reset:c;list-style:none;margin:0;padding:0}
+  .cond li{position:relative;padding:10px 10px 10px 40px;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.45}
+  .cond li:last-child{border-bottom:none}
+  .cond li::before{counter-increment:c;content:counter(c);position:absolute;left:8px;top:10px;
+    width:24px;height:24px;border-radius:50%;background:var(--card2);border:1px solid var(--line);
+    color:var(--gold);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+  footer{text-align:center;color:#46557a;font-size:12px;margin:26px 0 8px}
+
+  /* ===== MODAL ===== */
+  .overlay{position:fixed;inset:0;background:rgba(4,7,14,.7);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:50;padding:18px}
+  .overlay.show{display:flex}
+  .modal{background:var(--bg2);border:1px solid var(--line);border-radius:18px;max-width:540px;width:100%;padding:24px;max-height:90vh;overflow:auto}
+  .modal h2{margin:0 0 4px;font-size:20px}
+  .modal p.hint{color:var(--muted);font-size:12.5px;margin:0 0 18px;line-height:1.5}
+  .fld{margin-bottom:16px}
+  .fld label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+  .fld input,.fld select{width:100%;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:11px 12px;font-size:14px}
+  .fld input:focus,.fld select:focus{outline:none;border-color:var(--gold2)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .toggle{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+  .toggle input{width:auto}
+  .manual-grid{display:none;gap:10px;margin-top:6px}
+  .manual-grid.show{display:grid}
+  .mrow{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center}
+  .mrow label{margin:0;text-transform:none;font-size:13px;color:var(--txt)}
+  .btns{display:flex;gap:10px;margin-top:8px}
+  .btn{flex:1;border:none;border-radius:11px;padding:12px;font-weight:800;font-size:14px;cursor:pointer;transition:.15s}
+  .btn.primary{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#1a1200}
+  .btn.primary:hover{filter:brightness(1.08)}
+  .btn.ghost{background:var(--card);color:var(--txt);border:1px solid var(--line)}
+  .btn.ghost:hover{background:var(--line)}
+  .testout{margin-top:12px;font-size:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;max-height:160px;overflow:auto;white-space:pre-wrap;word-break:break-all;display:none;font-family:ui-monospace,monospace}
+  .testout.show{display:block}
+  .err-banner{display:none;background:rgba(255,59,92,.10);border:1px solid rgba(255,59,92,.35);color:#ff9eb0;border-radius:11px;padding:11px 14px;font-size:13px;margin:14px 0;font-weight:600}
+  .err-banner.show{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="trophy">🏆</div>
+    <div class="titleblock">
+      <h1>MUNDIAL NOL</h1>
+      <div class="sub">Incentivo Supervisores de Zona · Semana 25 · 16–20 Jun 2026</div>
+    </div>
+    <div class="spacer"></div>
+    <div id="live" class="live"><span class="dot"></span><span id="liveTxt">EN VIVO</span></div>
+    <div>
+      <div class="upd">Actualizado</div>
+      <div class="upd" id="updTime" style="color:var(--txt);font-weight:700">—</div>
+    </div>
+    <button class="gear" id="gearBtn" title="Configuración">⚙</button>
+  </header>
+
+  <div id="errBanner" class="err-banner"></div>
+
+  <!-- PODIUM -->
+  <div class="section-h">🥇 Podio · Clasificados (≥100%)</div>
+  <div class="podium" id="podium"></div>
+
+  <!-- STANDINGS -->
+  <div class="section-h">📊 Tabla general de cumplimiento</div>
+  <div class="cards" id="cards"></div>
+
+  <!-- INFO -->
+  <div class="panels">
+    <div class="panel">
+      <h3>🎁 Premios</h3>
+      <div class="prize-row prize-1">
+        <div class="pm">🥇</div>
+        <div><div class="pt">1er Lugar — L. 2,000.00</div><div class="pd">+ 1 día libre en Julio (entre el 7 y 9 de Julio)</div></div>
+      </div>
+      <div class="prize-row">
+        <div class="pm">🥈</div>
+        <div><div class="pt">2do Lugar — L. 1,000.00</div></div>
+      </div>
+      <div class="prize-row">
+        <div class="pm">🥉</div>
+        <div><div class="pt">3er Lugar — L. 500.00</div></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>📋 Condiciones</h3>
+      <ol class="cond">
+        <li>Para participar, el supervisor debe alcanzar el <b>100% de la meta</b>.</li>
+        <li>Las posiciones las determina el <b>mejor cumplimiento sobre el 100%</b> de su meta.</li>
+        <li><b>No existen excepciones.</b></li>
+        <li>El Mundial NOL es <b>adicional</b> al incentivo semanal en curso (cumplir la meta del Mundial gana en automático el incentivo semanal de unidades, ya que las unidades cubren esa meta).</li>
+        <li>Mundial totalmente interno, <b>patrocinado por Gerencia Comercial NOL</b>.</li>
+      </ol>
+    </div>
+  </div>
+
+  <footer>MUNDIAL NOL · Gerencia Comercial NOL · Patrocinio interno</footer>
+</div>
+
+<!-- ===== SETTINGS MODAL ===== -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <h2>⚙ Configuración del tablero</h2>
+    <p class="hint">El tablero ya viene conectado al endpoint real de tu app <b>metricas</b> (<code>portal_incentivos.php?action=supervisor</code>). Para ver otra semana cambia <code>&amp;semana=25</code> en la URL. Si la BD no responde, activa el modo manual.</p>
+
+    <div class="fld">
+      <label>URL del endpoint JSON</label>
+      <input id="cfgUrl" type="text" placeholder="http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=25&anio=2026">
+    </div>
+    <div class="row2">
+      <div class="fld">
+        <label>Refresco automático</label>
+        <select id="cfgInterval">
+          <option value="0">Sin auto-refresco</option>
+          <option value="15">Cada 15 segundos</option>
+          <option value="30" selected>Cada 30 segundos</option>
+          <option value="60">Cada 1 minuto</option>
+          <option value="300">Cada 5 minutos</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label>Modo de datos</label>
+        <div class="toggle"><input type="checkbox" id="cfgManual"><label for="cfgManual" style="margin:0">Entrada manual</label></div>
+      </div>
+    </div>
+
+    <div class="manual-grid" id="manualGrid">
+      <label style="text-transform:uppercase;font-size:12px;color:var(--muted);font-weight:700">Unidades actuales por zona</label>
+      <div class="mrow"><label>Norte 1 — Edgardo Lagos</label><input type="number" id="m_Norte1" min="0" value="0"></div>
+      <div class="mrow"><label>Norte 2 — Fanny Mata</label><input type="number" id="m_Norte2" min="0" value="0"></div>
+      <div class="mrow"><label>Occidente — Mauricio Avalos</label><input type="number" id="m_Occidente" min="0" value="0"></div>
+      <div class="mrow"><label>Litoral — German Araujo</label><input type="number" id="m_Litoral" min="0" value="0"></div>
+    </div>
+
+    <div class="btns" style="margin-top:14px">
+      <button class="btn ghost" id="testBtn">Probar conexión</button>
+      <button class="btn primary" id="saveBtn">Guardar y actualizar</button>
+    </div>
+    <div class="testout" id="testOut"></div>
+    <div class="btns" style="margin-top:10px">
+      <button class="btn ghost" id="closeBtn" style="flex:0 0 auto;padding-left:20px;padding-right:20px">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   MUNDIAL NOL — Tablero de incentivo (configurable, auto-refresco)
+   ============================================================ */
+
+// --- Datos fijos del concurso (metas, supervisores, foco) ---
+const ZONAS = [
+  { key:"Norte1",    zona:"Norte 1",   sup:"Edgardo Lagos",   meta:55, foco:"Progreso #2 · Peña Blanca" },
+  { key:"Norte2",    zona:"Norte 2",   sup:"Fanny Mata",      meta:77, foco:"Choloma · Villanueva" },
+  { key:"Occidente", zona:"Occidente", sup:"Mauricio Avalos", meta:41, foco:"Santa Rosa de Copán · Santa Bárbara" },
+  { key:"Litoral",   zona:"Litoral",   sup:"German Araujo",   meta:46, foco:"Roatán · La Ceiba" },
+];
+
+// --- Configuración por defecto (se guarda en localStorage) ---
+const DEFAULTS = {
+  url:"http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=25&anio=2026",
+  interval:30,
+  manual:false,
+  manualData:{ Norte1:0, Norte2:0, Occidente:0, Litoral:0 }
+};
+const LS_KEY = "mundial_nol_cfg";
+let cfg = loadCfg();
+let timer = null;
+
+function loadCfg(){
+  try{ return Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem(LS_KEY)||"{}")); }
+  catch(e){ return Object.assign({}, DEFAULTS); }
+}
+function saveCfg(){ localStorage.setItem(LS_KEY, JSON.stringify(cfg)); }
+
+/* ---------- Parser flexible -----------
+   Acepta varias formas de JSON y extrae unidades por zona.
+   Reconoce nombres de zona: "Norte1","Norte 1","norte_1", etc.
+   Reconoce campos de unidades: unidades, und, total, units, cantidad. */
+function normKey(s){ return String(s||"").toLowerCase().replace(/[^a-z0-9]/g,""); }
+const ZONE_ALIASES = {
+  norte1:"Norte1", norte2:"Norte2", occidente:"Occidente", litoral:"Litoral"
+};
+function matchZone(name){
+  const n = normKey(name);
+  if(ZONE_ALIASES[n]) return ZONE_ALIASES[n];
+  // intentos parciales
+  if(n.includes("norte")&&n.includes("1")) return "Norte1";
+  if(n.includes("norte")&&n.includes("2")) return "Norte2";
+  if(n.includes("occidente")) return "Occidente";
+  if(n.includes("litoral")) return "Litoral";
+  return null;
+}
+function extractUnits(obj){
+  const fields=["undtotal","unidades","und","undtotales","total","totales","units","cantidad","valor"];
+  for(const f of fields){
+    for(const k in obj){
+      if(normKey(k)===f && obj[k]!=null && !isNaN(parseFloat(obj[k]))) return parseFloat(obj[k]);
+    }
+  }
+  // primer número que encuentre
+  for(const k in obj){ if(!isNaN(parseFloat(obj[k]))&&typeof obj[k]!=="boolean") return parseFloat(obj[k]); }
+  return null;
+}
+function parsePayload(data){
+  const out={ Norte1:null, Norte2:null, Occidente:null, Litoral:null };
+  let stamp=null;
+  if(!data) return {out,stamp};
+
+  // fecha de actualización si viene
+  for(const k in data){ if(/fecha|actualiz|updated|timestamp/i.test(k)){ stamp=data[k]; break; } }
+
+  // localizar el arreglo de zonas
+  let arr=null;
+  if(Array.isArray(data)) arr=data;
+  else { for(const k in data){ if(Array.isArray(data[k])){ arr=data[k]; break; } } }
+
+  if(arr){
+    arr.forEach(item=>{
+      if(item==null) return;
+      // buscar el nombre de zona en el item
+      let zk=null;
+      for(const k in item){ const z=matchZone(item[k]); if(z){ zk=z; break; } }
+      if(!zk) zk=matchZone(item.zona||item.nombre||item.name);
+      if(zk){ const u=extractUnits(item); if(u!=null) out[zk]=u; }
+    });
+  } else {
+    // objeto plano { "Norte1":23, ... }
+    for(const k in data){ const z=matchZone(k); if(z && !isNaN(parseFloat(data[k]))) out[z]=parseFloat(data[k]); }
+  }
+  return {out, stamp};
+}
+
+/* ---------- Obtener datos ---------- */
+async function refresh(){
+  if(cfg.manual){
+    render(cfg.manualData, "Entrada manual");
+    setLive(true,"MANUAL");
+    return;
+  }
+  try{
+    const res = await fetch(cfg.url, {cache:"no-store"});
+    if(!res.ok) throw new Error("HTTP "+res.status);
+    const data = await res.json();
+    const {out, stamp} = parsePayload(data);
+    const got = Object.values(out).some(v=>v!=null);
+    if(!got) throw new Error("No se reconocieron zonas en la respuesta.");
+    // completar faltantes con 0
+    ZONAS.forEach(z=>{ if(out[z.key]==null) out[z.key]=0; });
+    render(out, stamp || nowStr());
+    setLive(true,"EN VIVO");
+    showErr("");
+  }catch(e){
+    setLive(false,"SIN CONEXIÓN");
+    showErr("No se pudo leer el endpoint: "+e.message+
+      " — Verifica la URL en ⚙ Configuración, que el servidor esté arriba y que el PHP envíe el header CORS. Mientras tanto puedes usar el modo manual.");
+  }
+}
+
+function nowStr(){
+  const d=new Date();
+  return d.toLocaleString("es-HN",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});
+}
+function setLive(on,txt){
+  const el=document.getElementById("live");
+  el.className="live"+(on?"":" off");
+  document.getElementById("liveTxt").textContent=txt;
+}
+function showErr(msg){
+  const b=document.getElementById("errBanner");
+  if(msg){ b.textContent="⚠ "+msg; b.classList.add("show"); }
+  else b.classList.remove("show");
+}
+
+/* ---------- Render ---------- */
+function buildRows(units){
+  return ZONAS.map(z=>{
+    const u = Number(units[z.key]||0);
+    const pct = z.meta>0 ? (u/z.meta*100) : 0;
+    return {...z, u, pct, qual: pct>=100, falta: Math.max(0, z.meta-u)};
+  }).sort((a,b)=> b.pct - a.pct);
+}
+function barColor(pct){
+  if(pct>=100) return "linear-gradient(90deg,#1db954,#3be37a)";
+  if(pct>=70)  return "linear-gradient(90deg,#f5a623,#ffd24a)";
+  if(pct>=40)  return "linear-gradient(90deg,#f5862a,#ffb14a)";
+  return "linear-gradient(90deg,#ff3b5c,#ff7088)";
+}
+const PRIZES=[
+  {m:"🥇", t:"L. 2,000.00 + día libre Jul 7–9"},
+  {m:"🥈", t:"L. 1,000.00"},
+  {m:"🥉", t:"L. 500.00"},
+];
+
+function render(units, stamp){
+  document.getElementById("updTime").textContent = stamp || nowStr();
+  const rows = buildRows(units);
+  const qualified = rows.filter(r=>r.qual);
+
+  // ---- Podio ----
+  const podOrder=[1,0,2]; // 2do, 1ro, 3ro (visual)
+  const podClass=["pod-2","pod-1","pod-3"];
+  const pod=document.getElementById("podium");
+  pod.innerHTML="";
+  podOrder.forEach((rankIdx,i)=>{
+    const r = qualified[rankIdx];
+    const div=document.createElement("div");
+    div.className="pod "+podClass[i]+(r?"":" empty");
+    if(r){
+      div.innerHTML=`
+        <div class="medal">${PRIZES[rankIdx].m}</div>
+        <div class="pname">${r.sup}</div>
+        <div class="pzone">${r.zona} · ${r.u}/${r.meta} und</div>
+        <div class="ppct">${r.pct.toFixed(0)}%</div>
+        <div class="pprize">${PRIZES[rankIdx].t}</div>
+        <div class="bar"><span style="width:${Math.min(100,r.pct)}%;background:${barColor(r.pct)}"></span></div>`;
+    }else{
+      div.innerHTML=`
+        <div class="medal">${PRIZES[rankIdx].m}</div>
+        <div class="pname" style="color:var(--muted)">Sin clasificar</div>
+        <div class="pzone">Nadie ha alcanzado este puesto</div>
+        <div class="ppct" style="color:var(--line)">—</div>
+        <div class="pprize" style="opacity:.6">${PRIZES[rankIdx].t}</div>`;
+    }
+    pod.appendChild(div);
+  });
+
+  // ---- Tabla ----
+  const cards=document.getElementById("cards");
+  cards.innerHTML="";
+  rows.forEach((r,i)=>{
+    const div=document.createElement("div");
+    div.className="zcard"+(r.qual?" qual":"");
+    div.innerHTML=`
+      <div class="rk">${i+1}</div>
+      <div class="who">
+        <div class="zn">${r.zona}</div>
+        <div class="sup">${r.sup}</div>
+        <div class="foco">Foco: ${r.foco}</div>
+      </div>
+      <div class="prog">
+        <div class="pnum">
+          <div class="units">${r.u} <small>/ ${r.meta} und</small></div>
+          <div class="pc" style="color:${r.qual?'#74e29a':(r.pct>=70?'#ffd24a':'#ff8aa0')}">${r.pct.toFixed(1)}%</div>
+        </div>
+        <div class="track"><span style="width:${Math.min(100,r.pct)}%;background:${barColor(r.pct)}"></span><span class="goal"></span></div>
+      </div>
+      <div class="status">
+        ${r.qual
+          ? `<span class="tag ok">✓ Clasificado</span>`
+          : `<span class="tag no">No clasifica</span><div class="falta">Faltan ${r.falta} und</div>`}
+      </div>`;
+    cards.appendChild(div);
+  });
+}
+
+/* ---------- Auto-refresco ---------- */
+function startTimer(){
+  if(timer) clearInterval(timer);
+  const s=Number(cfg.interval);
+  if(s>0) timer=setInterval(refresh, s*1000);
+}
+
+/* ---------- Modal de configuración ---------- */
+const $=id=>document.getElementById(id);
+function openModal(){
+  $("cfgUrl").value=cfg.url;
+  $("cfgInterval").value=String(cfg.interval);
+  $("cfgManual").checked=cfg.manual;
+  $("manualGrid").classList.toggle("show", cfg.manual);
+  ZONAS.forEach(z=> $("m_"+z.key).value = cfg.manualData[z.key]||0);
+  $("testOut").classList.remove("show");
+  $("overlay").classList.add("show");
+}
+function closeModal(){ $("overlay").classList.remove("show"); }
+
+$("gearBtn").onclick=openModal;
+$("closeBtn").onclick=closeModal;
+$("overlay").onclick=e=>{ if(e.target===$("overlay")) closeModal(); };
+$("cfgManual").onchange=e=> $("manualGrid").classList.toggle("show", e.target.checked);
+
+$("saveBtn").onclick=()=>{
+  cfg.url=$("cfgUrl").value.trim();
+  cfg.interval=Number($("cfgInterval").value);
+  cfg.manual=$("cfgManual").checked;
+  ZONAS.forEach(z=> cfg.manualData[z.key]=Number($("m_"+z.key).value)||0);
+  saveCfg();
+  closeModal();
+  startTimer();
+  refresh();
+};
+
+$("testBtn").onclick=async()=>{
+  const out=$("testOut"); out.classList.add("show"); out.textContent="Probando "+$("cfgUrl").value+" ...";
+  try{
+    const res=await fetch($("cfgUrl").value.trim(),{cache:"no-store"});
+    const txt=await res.text();
+    let parsed; try{ parsed=JSON.parse(txt); }catch(e){ parsed=null; }
+    if(parsed){
+      const {out:o}=parsePayload(parsed);
+      out.textContent="✓ Respuesta recibida (HTTP "+res.status+")\n\nZonas reconocidas:\n"+
+        JSON.stringify(o,null,2)+"\n\nRespuesta cruda:\n"+txt.slice(0,600);
+    }else{
+      out.textContent="⚠ Respondió pero no es JSON válido (HTTP "+res.status+"):\n\n"+txt.slice(0,600);
+    }
+  }catch(e){
+    out.textContent="✗ Error: "+e.message+"\n\nPosibles causas: URL incorrecta, servidor apagado, o falta header CORS (Access-Control-Allow-Origin) en el PHP.";
+  }
+};
+
+/* ---------- Inicio ---------- */
+render({Norte1:0,Norte2:0,Occidente:0,Litoral:0}, "—");
+refresh();
+startTimer();
+</script>
+</body>
+</html>
