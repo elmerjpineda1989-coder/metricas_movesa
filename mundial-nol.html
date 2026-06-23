@@ -168,7 +168,7 @@
     <div class="trophy">🏆</div>
     <div class="titleblock">
       <h1>MUNDIAL NOL</h1>
-      <div class="sub">Incentivo Supervisores de Zona · Semana 25 · 16–20 Jun 2026</div>
+      <div class="sub">Incentivo Supervisores de Zona · Semana 26 · 22–28 Jun 2026</div>
     </div>
     <div class="spacer"></div>
     <div id="live" class="live"><span class="dot"></span><span id="liveTxt">EN VIVO</span></div>
@@ -225,11 +225,11 @@
 <div class="overlay" id="overlay">
   <div class="modal">
     <h2>⚙ Configuración del tablero</h2>
-    <p class="hint">El tablero ya viene conectado al endpoint real de tu app <b>metricas</b> (<code>portal_incentivos.php?action=supervisor</code>). Para ver otra semana cambia <code>&amp;semana=25</code> en la URL. Si la BD no responde, activa el modo manual.</p>
+    <p class="hint">El tablero ya viene conectado al endpoint real de tu app <b>metricas</b> (<code>portal_incentivos.php?action=supervisor</code>). Para ver otra semana cambia <code>&amp;semana=26</code> en la URL. Si la BD no responde, activa el modo manual.</p>
 
     <div class="fld">
       <label>URL del endpoint JSON</label>
-      <input id="cfgUrl" type="text" placeholder="http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=25&anio=2026">
+      <input id="cfgUrl" type="text" placeholder="http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=26&anio=2026">
     </div>
     <div class="row2">
       <div class="fld">
@@ -282,7 +282,7 @@ const ZONAS = [
 
 // --- Configuración por defecto (se guarda en localStorage) ---
 const DEFAULTS = {
-  url:"http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=25&anio=2026",
+  url:"http://localhost/metricas/portal_incentivos.php?format=json&action=supervisor&semana=26&anio=2026",
   interval:30,
   manual:false,
   manualData:{ Norte1:0, Norte2:0, Occidente:0, Litoral:0 }
