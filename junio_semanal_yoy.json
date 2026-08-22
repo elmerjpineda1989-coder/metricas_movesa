@@ -1,0 +1,239 @@
+{
+    "db_status": "live",
+    "generado": "2026-07-01 18:22:34",
+    "nota_semanas": "S1=1-7, S2=8-14, S3=15-21, S4=22-28, S5=29-30 (por dia del mes)",
+    "total": [
+        {
+            "ANIO": "2025",
+            "SEM": "1",
+            "UNIDADES": "225",
+            "CREDITO": "136",
+            "CONTADO": "89"
+        },
+        {
+            "ANIO": "2025",
+            "SEM": "2",
+            "UNIDADES": "252",
+            "CREDITO": "164",
+            "CONTADO": "88"
+        },
+        {
+            "ANIO": "2025",
+            "SEM": "3",
+            "UNIDADES": "304",
+            "CREDITO": "195",
+            "CONTADO": "109"
+        },
+        {
+            "ANIO": "2025",
+            "SEM": "4",
+            "UNIDADES": "287",
+            "CREDITO": "178",
+            "CONTADO": "109"
+        },
+        {
+            "ANIO": "2025",
+            "SEM": "5",
+            "UNIDADES": "62",
+            "CREDITO": "46",
+            "CONTADO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SEM": "1",
+            "UNIDADES": "241",
+            "CREDITO": "125",
+            "CONTADO": "116"
+        },
+        {
+            "ANIO": "2026",
+            "SEM": "2",
+            "UNIDADES": "292",
+            "CREDITO": "144",
+            "CONTADO": "148"
+        },
+        {
+            "ANIO": "2026",
+            "SEM": "3",
+            "UNIDADES": "321",
+            "CREDITO": "176",
+            "CONTADO": "145"
+        },
+        {
+            "ANIO": "2026",
+            "SEM": "4",
+            "UNIDADES": "305",
+            "CREDITO": "163",
+            "CONTADO": "142"
+        },
+        {
+            "ANIO": "2026",
+            "SEM": "5",
+            "UNIDADES": "129",
+            "CREDITO": "70",
+            "CONTADO": "59"
+        }
+    ],
+    "region": [
+        {
+            "ANIO": "2025",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "109",
+            "CREDITO": "70",
+            "CONTADO": "39"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "119",
+            "CREDITO": "87",
+            "CONTADO": "32"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "136",
+            "CREDITO": "102",
+            "CONTADO": "34"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "136",
+            "CREDITO": "87",
+            "CONTADO": "49"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "31",
+            "CREDITO": "24",
+            "CONTADO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "115",
+            "CREDITO": "66",
+            "CONTADO": "49"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "133",
+            "CREDITO": "77",
+            "CONTADO": "56"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "167",
+            "CREDITO": "93",
+            "CONTADO": "74"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "150",
+            "CREDITO": "90",
+            "CONTADO": "60"
+        },
+        {
+            "ANIO": "2025",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "30",
+            "CREDITO": "21",
+            "CONTADO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "119",
+            "CREDITO": "68",
+            "CONTADO": "51"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "126",
+            "CREDITO": "69",
+            "CONTADO": "57"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "136",
+            "CREDITO": "86",
+            "CONTADO": "50"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "145",
+            "CREDITO": "75",
+            "CONTADO": "70"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "48",
+            "CREDITO": "25",
+            "CONTADO": "23"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "122",
+            "CREDITO": "57",
+            "CONTADO": "65"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "166",
+            "CREDITO": "75",
+            "CONTADO": "91"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "185",
+            "CREDITO": "90",
+            "CONTADO": "95"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "160",
+            "CREDITO": "88",
+            "CONTADO": "72"
+        },
+        {
+            "ANIO": "2026",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "81",
+            "CREDITO": "45",
+            "CONTADO": "36"
+        }
+    ]
+}

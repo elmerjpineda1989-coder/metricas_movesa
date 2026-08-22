@@ -1,0 +1,383 @@
+{
+    "db_status": "live",
+    "generado": "2026-08-02 01:29:21",
+    "modelo": "HERO ECO DELUXE",
+    "promo": "SKG 10% prima · 16-31 Julio 2026",
+    "split26": [
+        {
+            "PERIODO": "PRE (1-15)",
+            "UNIDADES": "12",
+            "CREDITO": "9",
+            "CONTADO": "3",
+            "USD": "10669.330000"
+        },
+        {
+            "PERIODO": "PROMO (16-31)",
+            "UNIDADES": "47",
+            "CREDITO": "43",
+            "CONTADO": "4",
+            "USD": "41726.770000"
+        }
+    ],
+    "diario": [
+        {
+            "DIA": "2026-07-01",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-02",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "DIA": "2026-07-04",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-08",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "DIA": "2026-07-09",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-11",
+            "UNIDADES": "2",
+            "CREDITO": "2",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-13",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1"
+        },
+        {
+            "DIA": "2026-07-15",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-16",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "DIA": "2026-07-17",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-18",
+            "UNIDADES": "4",
+            "CREDITO": "4",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-20",
+            "UNIDADES": "3",
+            "CREDITO": "3",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-21",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-22",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-23",
+            "UNIDADES": "4",
+            "CREDITO": "2",
+            "CONTADO": "2"
+        },
+        {
+            "DIA": "2026-07-24",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-27",
+            "UNIDADES": "6",
+            "CREDITO": "6",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-28",
+            "UNIDADES": "8",
+            "CREDITO": "8",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-29",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "DIA": "2026-07-30",
+            "UNIDADES": "6",
+            "CREDITO": "5",
+            "CONTADO": "1"
+        },
+        {
+            "DIA": "2026-07-31",
+            "UNIDADES": "8",
+            "CREDITO": "8",
+            "CONTADO": "0"
+        }
+    ],
+    "semanal": [
+        {
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1"
+        },
+        {
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "6",
+            "CONTADO": "2"
+        },
+        {
+            "SEM": "3",
+            "UNIDADES": "13",
+            "CREDITO": "12",
+            "CONTADO": "1"
+        },
+        {
+            "SEM": "4",
+            "UNIDADES": "20",
+            "CREDITO": "18",
+            "CONTADO": "2"
+        },
+        {
+            "SEM": "5",
+            "UNIDADES": "15",
+            "CREDITO": "14",
+            "CONTADO": "1"
+        }
+    ],
+    "mensual": [
+        {
+            "MES": "1",
+            "UNIDADES": "42",
+            "CREDITO": "27"
+        },
+        {
+            "MES": "2",
+            "UNIDADES": "34",
+            "CREDITO": "23"
+        },
+        {
+            "MES": "3",
+            "UNIDADES": "17",
+            "CREDITO": "10"
+        },
+        {
+            "MES": "4",
+            "UNIDADES": "15",
+            "CREDITO": "9"
+        },
+        {
+            "MES": "5",
+            "UNIDADES": "25",
+            "CREDITO": "20"
+        },
+        {
+            "MES": "6",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "MES": "7",
+            "UNIDADES": "59",
+            "CREDITO": "52"
+        }
+    ],
+    "jul25": [],
+    "zona_promo": [
+        {
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "UNIDADES": "17",
+            "CREDITO": "17"
+        },
+        {
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "UNIDADES": "10",
+            "CREDITO": "10"
+        },
+        {
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        }
+    ],
+    "tiendas_promo": [
+        {
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        }
+    ],
+    "hero_jul": {
+        "HERO_JUL": "163"
+    }
+}

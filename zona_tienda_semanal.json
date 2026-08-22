@@ -1,0 +1,5583 @@
+{
+    "db_status": "live",
+    "generado": "2026-07-01 21:12:06",
+    "nota": "Semanas por dia del mes: S1=1-7 S2=8-14 S3=15-21 S4=22-28 S5=29-30; ZONA=OWHS.U_ZONA",
+    "zona_semanal": [
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO1",
+            "SEM": "1",
+            "UNIDADES": "33",
+            "CREDITO": "21",
+            "CONTADO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO1",
+            "SEM": "2",
+            "UNIDADES": "44",
+            "CREDITO": "31",
+            "CONTADO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO1",
+            "SEM": "3",
+            "UNIDADES": "45",
+            "CREDITO": "25",
+            "CONTADO": "20"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO1",
+            "SEM": "4",
+            "UNIDADES": "54",
+            "CREDITO": "37",
+            "CONTADO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO1",
+            "SEM": "5",
+            "UNIDADES": "12",
+            "CREDITO": "9",
+            "CONTADO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO2",
+            "SEM": "1",
+            "UNIDADES": "52",
+            "CREDITO": "33",
+            "CONTADO": "19"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO2",
+            "SEM": "2",
+            "UNIDADES": "52",
+            "CREDITO": "38",
+            "CONTADO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO2",
+            "SEM": "3",
+            "UNIDADES": "52",
+            "CREDITO": "42",
+            "CONTADO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO2",
+            "SEM": "4",
+            "UNIDADES": "65",
+            "CREDITO": "38",
+            "CONTADO": "27"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "CSO2",
+            "SEM": "5",
+            "UNIDADES": "13",
+            "CREDITO": "9",
+            "CONTADO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "LITORAL",
+            "SEM": "1",
+            "UNIDADES": "24",
+            "CREDITO": "16",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "LITORAL",
+            "SEM": "2",
+            "UNIDADES": "28",
+            "CREDITO": "21",
+            "CONTADO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "LITORAL",
+            "SEM": "3",
+            "UNIDADES": "40",
+            "CREDITO": "28",
+            "CONTADO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "LITORAL",
+            "SEM": "4",
+            "UNIDADES": "34",
+            "CREDITO": "19",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "LITORAL",
+            "SEM": "5",
+            "UNIDADES": "9",
+            "CREDITO": "5",
+            "CONTADO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE1",
+            "SEM": "1",
+            "UNIDADES": "20",
+            "CREDITO": "12",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE1",
+            "SEM": "2",
+            "UNIDADES": "22",
+            "CREDITO": "13",
+            "CONTADO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE1",
+            "SEM": "3",
+            "UNIDADES": "28",
+            "CREDITO": "15",
+            "CONTADO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE1",
+            "SEM": "4",
+            "UNIDADES": "33",
+            "CREDITO": "20",
+            "CONTADO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE1",
+            "SEM": "5",
+            "UNIDADES": "11",
+            "CREDITO": "9",
+            "CONTADO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE2",
+            "SEM": "1",
+            "UNIDADES": "52",
+            "CREDITO": "34",
+            "CONTADO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE2",
+            "SEM": "2",
+            "UNIDADES": "60",
+            "CREDITO": "35",
+            "CONTADO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE2",
+            "SEM": "3",
+            "UNIDADES": "62",
+            "CREDITO": "37",
+            "CONTADO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE2",
+            "SEM": "4",
+            "UNIDADES": "55",
+            "CREDITO": "39",
+            "CONTADO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "NORTE2",
+            "SEM": "5",
+            "UNIDADES": "7",
+            "CREDITO": "5",
+            "CONTADO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "OCCIDENTE",
+            "SEM": "1",
+            "UNIDADES": "19",
+            "CREDITO": "4",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "OCCIDENTE",
+            "SEM": "2",
+            "UNIDADES": "23",
+            "CREDITO": "8",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "OCCIDENTE",
+            "SEM": "3",
+            "UNIDADES": "37",
+            "CREDITO": "13",
+            "CONTADO": "24"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "OCCIDENTE",
+            "SEM": "4",
+            "UNIDADES": "28",
+            "CREDITO": "12",
+            "CONTADO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "OCCIDENTE",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2",
+            "CONTADO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SIN ZONA",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SIN ZONA",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0",
+            "CONTADO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SIN ZONA",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SIN ZONA",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1",
+            "CONTADO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SUR",
+            "SEM": "1",
+            "UNIDADES": "24",
+            "CREDITO": "16",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SUR",
+            "SEM": "2",
+            "UNIDADES": "23",
+            "CREDITO": "18",
+            "CONTADO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SUR",
+            "SEM": "3",
+            "UNIDADES": "39",
+            "CREDITO": "35",
+            "CONTADO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SUR",
+            "SEM": "4",
+            "UNIDADES": "17",
+            "CREDITO": "12",
+            "CONTADO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "ZONA": "SUR",
+            "SEM": "5",
+            "UNIDADES": "6",
+            "CREDITO": "6",
+            "CONTADO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO1",
+            "SEM": "1",
+            "UNIDADES": "68",
+            "CREDITO": "41",
+            "CONTADO": "27"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO1",
+            "SEM": "2",
+            "UNIDADES": "72",
+            "CREDITO": "39",
+            "CONTADO": "33"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO1",
+            "SEM": "3",
+            "UNIDADES": "69",
+            "CREDITO": "40",
+            "CONTADO": "29"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO1",
+            "SEM": "4",
+            "UNIDADES": "72",
+            "CREDITO": "33",
+            "CONTADO": "39"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO1",
+            "SEM": "5",
+            "UNIDADES": "29",
+            "CREDITO": "10",
+            "CONTADO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO2",
+            "SEM": "1",
+            "UNIDADES": "44",
+            "CREDITO": "23",
+            "CONTADO": "21"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO2",
+            "SEM": "2",
+            "UNIDADES": "44",
+            "CREDITO": "23",
+            "CONTADO": "21"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO2",
+            "SEM": "3",
+            "UNIDADES": "45",
+            "CREDITO": "30",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO2",
+            "SEM": "4",
+            "UNIDADES": "45",
+            "CREDITO": "29",
+            "CONTADO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "CSO2",
+            "SEM": "5",
+            "UNIDADES": "9",
+            "CREDITO": "6",
+            "CONTADO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "LITORAL",
+            "SEM": "1",
+            "UNIDADES": "24",
+            "CREDITO": "13",
+            "CONTADO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "LITORAL",
+            "SEM": "2",
+            "UNIDADES": "40",
+            "CREDITO": "20",
+            "CONTADO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "LITORAL",
+            "SEM": "3",
+            "UNIDADES": "36",
+            "CREDITO": "24",
+            "CONTADO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "LITORAL",
+            "SEM": "4",
+            "UNIDADES": "38",
+            "CREDITO": "23",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "LITORAL",
+            "SEM": "5",
+            "UNIDADES": "17",
+            "CREDITO": "9",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE1",
+            "SEM": "1",
+            "UNIDADES": "23",
+            "CREDITO": "12",
+            "CONTADO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE1",
+            "SEM": "2",
+            "UNIDADES": "28",
+            "CREDITO": "14",
+            "CONTADO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE1",
+            "SEM": "3",
+            "UNIDADES": "35",
+            "CREDITO": "14",
+            "CONTADO": "21"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE1",
+            "SEM": "4",
+            "UNIDADES": "27",
+            "CREDITO": "14",
+            "CONTADO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE1",
+            "SEM": "5",
+            "UNIDADES": "15",
+            "CREDITO": "12",
+            "CONTADO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE2",
+            "SEM": "1",
+            "UNIDADES": "42",
+            "CREDITO": "17",
+            "CONTADO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE2",
+            "SEM": "2",
+            "UNIDADES": "60",
+            "CREDITO": "30",
+            "CONTADO": "30"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE2",
+            "SEM": "3",
+            "UNIDADES": "74",
+            "CREDITO": "38",
+            "CONTADO": "36"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE2",
+            "SEM": "4",
+            "UNIDADES": "62",
+            "CREDITO": "39",
+            "CONTADO": "23"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "NORTE2",
+            "SEM": "5",
+            "UNIDADES": "34",
+            "CREDITO": "18",
+            "CONTADO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "OCCIDENTE",
+            "SEM": "1",
+            "UNIDADES": "23",
+            "CREDITO": "10",
+            "CONTADO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "OCCIDENTE",
+            "SEM": "2",
+            "UNIDADES": "30",
+            "CREDITO": "8",
+            "CONTADO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "OCCIDENTE",
+            "SEM": "3",
+            "UNIDADES": "31",
+            "CREDITO": "9",
+            "CONTADO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "OCCIDENTE",
+            "SEM": "4",
+            "UNIDADES": "23",
+            "CREDITO": "8",
+            "CONTADO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "OCCIDENTE",
+            "SEM": "5",
+            "UNIDADES": "13",
+            "CREDITO": "6",
+            "CONTADO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "SUR",
+            "SEM": "1",
+            "UNIDADES": "17",
+            "CREDITO": "9",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "SUR",
+            "SEM": "2",
+            "UNIDADES": "18",
+            "CREDITO": "10",
+            "CONTADO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "SUR",
+            "SEM": "3",
+            "UNIDADES": "31",
+            "CREDITO": "21",
+            "CONTADO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "SUR",
+            "SEM": "4",
+            "UNIDADES": "38",
+            "CREDITO": "17",
+            "CONTADO": "21"
+        },
+        {
+            "ANIO": "2026",
+            "ZONA": "SUR",
+            "SEM": "5",
+            "UNIDADES": "12",
+            "CREDITO": "9",
+            "CONTADO": "3"
+        }
+    ],
+    "tienda_semanal": [
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "11",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "17",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "21",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "19",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "10",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "11",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "14",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "10",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "12",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "15",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "21",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "22",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "23",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "28",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "18",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "22",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "20",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "11",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "11",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "14",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC00",
+            "TIENDA": "SUC00",
+            "ZONA": "SIN ZONA",
+            "REGION": null,
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC00",
+            "TIENDA": "SUC00",
+            "ZONA": "SIN ZONA",
+            "REGION": null,
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC00",
+            "TIENDA": "SUC00",
+            "ZONA": "SIN ZONA",
+            "REGION": null,
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC00",
+            "TIENDA": "SUC00",
+            "ZONA": "SIN ZONA",
+            "REGION": null,
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "21",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "18",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "23",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "10",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "12",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "11",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "9",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "15",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "10",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "11",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "12",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "6",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "15",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "18",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "18",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "15",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "20",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "23",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "11",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "9",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "6",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "5",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "12",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "9",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "11",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "1",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "2",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "3",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "4",
+            "UNIDADES": "9",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "SEM": "5",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        }
+    ],
+    "tienda_mes": [
+        {
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "96",
+            "U25": "75",
+            "CR26": "57",
+            "CR25": "50"
+        },
+        {
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "85",
+            "U25": "93",
+            "CR26": "44",
+            "CR25": "63"
+        },
+        {
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "72",
+            "U25": "81",
+            "CR26": "41",
+            "CR25": "51"
+        },
+        {
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "44",
+            "U25": "42",
+            "CR26": "27",
+            "CR25": "24"
+        },
+        {
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "42",
+            "U25": "27",
+            "CR26": "22",
+            "CR25": "14"
+        },
+        {
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "40",
+            "U25": "31",
+            "CR26": "29",
+            "CR25": "18"
+        },
+        {
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "U26": "37",
+            "U25": "42",
+            "CR26": "16",
+            "CR25": "26"
+        },
+        {
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "36",
+            "U25": "29",
+            "CR26": "17",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "34",
+            "U25": "36",
+            "CR26": "16",
+            "CR25": "25"
+        },
+        {
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "31",
+            "U25": "22",
+            "CR26": "18",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "31",
+            "U25": "0",
+            "CR26": "18",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "30",
+            "U25": "19",
+            "CR26": "11",
+            "CR25": "4"
+        },
+        {
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "U26": "30",
+            "U25": "27",
+            "CR26": "17",
+            "CR25": "20"
+        },
+        {
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "29",
+            "U25": "20",
+            "CR26": "8",
+            "CR25": "10"
+        },
+        {
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "29",
+            "U25": "16",
+            "CR26": "11",
+            "CR25": "8"
+        },
+        {
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "28",
+            "U25": "17",
+            "CR26": "17",
+            "CR25": "9"
+        },
+        {
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "28",
+            "U25": "29",
+            "CR26": "12",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "26",
+            "U25": "29",
+            "CR26": "12",
+            "CR25": "24"
+        },
+        {
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "26",
+            "U25": "9",
+            "CR26": "11",
+            "CR25": "5"
+        },
+        {
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "ZONA": "CSO1",
+            "REGION": "CSO",
+            "U26": "25",
+            "U25": "0",
+            "CR26": "14",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "U26": "24",
+            "U25": "18",
+            "CR26": "11",
+            "CR25": "9"
+        },
+        {
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "24",
+            "U25": "23",
+            "CR26": "9",
+            "CR25": "12"
+        },
+        {
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "U26": "23",
+            "U25": "0",
+            "CR26": "8",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "U26": "23",
+            "U25": "15",
+            "CR26": "13",
+            "CR25": "6"
+        },
+        {
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "22",
+            "U25": "22",
+            "CR26": "15",
+            "CR25": "18"
+        },
+        {
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "22",
+            "U25": "18",
+            "CR26": "15",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "21",
+            "U25": "20",
+            "CR26": "14",
+            "CR25": "15"
+        },
+        {
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "20",
+            "U25": "24",
+            "CR26": "12",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "19",
+            "U25": "0",
+            "CR26": "8",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "19",
+            "U25": "28",
+            "CR26": "10",
+            "CR25": "16"
+        },
+        {
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "18",
+            "U25": "17",
+            "CR26": "11",
+            "CR25": "13"
+        },
+        {
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "18",
+            "U25": "0",
+            "CR26": "9",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "18",
+            "U25": "32",
+            "CR26": "7",
+            "CR25": "25"
+        },
+        {
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "16",
+            "U25": "31",
+            "CR26": "8",
+            "CR25": "23"
+        },
+        {
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "16",
+            "U25": "16",
+            "CR26": "13",
+            "CR25": "13"
+        },
+        {
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "ZONA": "CSO1",
+            "REGION": "NOL",
+            "U26": "16",
+            "U25": "0",
+            "CR26": "9",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "15",
+            "U25": "1",
+            "CR26": "11",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "14",
+            "U25": "26",
+            "CR26": "8",
+            "CR25": "14"
+        },
+        {
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "ZONA": "NORTE1",
+            "REGION": "NOL",
+            "U26": "14",
+            "U25": "12",
+            "CR26": "9",
+            "CR25": "8"
+        },
+        {
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "13",
+            "U25": "17",
+            "CR26": "3",
+            "CR25": "3"
+        },
+        {
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "13",
+            "U25": "5",
+            "CR26": "5",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "12",
+            "U25": "0",
+            "CR26": "6",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "12",
+            "U25": "14",
+            "CR26": "8",
+            "CR25": "14"
+        },
+        {
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "12",
+            "U25": "33",
+            "CR26": "8",
+            "CR25": "30"
+        },
+        {
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "12",
+            "U25": "15",
+            "CR26": "2",
+            "CR25": "4"
+        },
+        {
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "ZONA": "LITORAL",
+            "REGION": "NOL",
+            "U26": "11",
+            "U25": "18",
+            "CR26": "6",
+            "CR25": "14"
+        },
+        {
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "ZONA": "OCCIDENTE",
+            "REGION": "NOL",
+            "U26": "10",
+            "U25": "30",
+            "CR26": "6",
+            "CR25": "13"
+        },
+        {
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "ZONA": "CSO2",
+            "REGION": "CSO",
+            "U26": "9",
+            "U25": "16",
+            "CR26": "4",
+            "CR25": "11"
+        },
+        {
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "8",
+            "U25": "9",
+            "CR26": "6",
+            "CR25": "7"
+        },
+        {
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "8",
+            "U25": "0",
+            "CR26": "3",
+            "CR25": "0"
+        },
+        {
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "ZONA": "NORTE2",
+            "REGION": "NOL",
+            "U26": "4",
+            "U25": "7",
+            "CR26": "1",
+            "CR25": "6"
+        },
+        {
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "ZONA": "SUR",
+            "REGION": "CSO",
+            "U26": "3",
+            "U25": "15",
+            "CR26": "2",
+            "CR25": "12"
+        },
+        {
+            "SUC_CODE": "SUC00",
+            "TIENDA": "SUC00",
+            "ZONA": "SIN ZONA",
+            "REGION": null,
+            "U26": "0",
+            "U25": "4",
+            "CR26": "0",
+            "CR25": "2"
+        }
+    ]
+}

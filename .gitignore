@@ -1,6 +1,7 @@
 # ── Credenciales / configuración local (NUNCA subir) ──
 app/Core/config.local.php
 usuario y pass sql.txt
+extrapiso/config/sqlserver.local.php
 
 # ── Carpetas locales de herramientas / agente ──
 .claude/
