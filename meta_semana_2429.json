@@ -1,0 +1,723 @@
+{
+    "db_status": "live",
+    "generado": "2026-08-24 18:05:00",
+    "sem25": [
+        {
+            "SUC_CODE": "RLCB01",
+            "UND": "9"
+        },
+        {
+            "SUC_CODE": "RSPS01",
+            "UND": "8"
+        },
+        {
+            "SUC_CODE": "SUC01",
+            "UND": "13"
+        },
+        {
+            "SUC_CODE": "SUC02",
+            "UND": "9"
+        },
+        {
+            "SUC_CODE": "SUC04",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC07",
+            "UND": "7"
+        },
+        {
+            "SUC_CODE": "SUC08",
+            "UND": "4"
+        },
+        {
+            "SUC_CODE": "SUC09",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC11",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC12",
+            "UND": "5"
+        },
+        {
+            "SUC_CODE": "SUC13",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC14",
+            "UND": "6"
+        },
+        {
+            "SUC_CODE": "SUC15",
+            "UND": "9"
+        },
+        {
+            "SUC_CODE": "SUC16",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC17",
+            "UND": "5"
+        },
+        {
+            "SUC_CODE": "SUC18",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC19",
+            "UND": "4"
+        },
+        {
+            "SUC_CODE": "SUC20",
+            "UND": "4"
+        },
+        {
+            "SUC_CODE": "SUC21",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC22",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC23",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC24",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC25",
+            "UND": "4"
+        },
+        {
+            "SUC_CODE": "SUC26",
+            "UND": "7"
+        },
+        {
+            "SUC_CODE": "SUC30",
+            "UND": "5"
+        },
+        {
+            "SUC_CODE": "SUC31",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC32",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC33",
+            "UND": "4"
+        },
+        {
+            "SUC_CODE": "SUC35",
+            "UND": "11"
+        },
+        {
+            "SUC_CODE": "SUC36",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC38",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC39",
+            "UND": "6"
+        },
+        {
+            "SUC_CODE": "SUC40",
+            "UND": "7"
+        },
+        {
+            "SUC_CODE": "SUC41",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC42",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC44",
+            "UND": "3"
+        },
+        {
+            "SUC_CODE": "SUC46",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC47",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC48",
+            "UND": "2"
+        },
+        {
+            "SUC_CODE": "SUC51",
+            "UND": "1"
+        },
+        {
+            "SUC_CODE": "SUC53",
+            "UND": "1"
+        }
+    ],
+    "acc": [
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "UND": "29"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "UND": "51"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "UND": "50"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "UND": "50"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "UND": "43"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC16",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC20",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC43",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC47",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC50",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC51",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC57",
+            "UND": "4"
+        }
+    ],
+    "zona_sp": {
+        "SUC54": "CSO1",
+        "SUC57": "CSO1",
+        "SUC02": "CSO1",
+        "SUC32": "CSO1",
+        "SUC19": "CSO1",
+        "SUC11": "CSO1",
+        "SUC25": "CSO1",
+        "SUC30": "CSO1",
+        "SUC44": "CSO2",
+        "SUC40": "CSO2",
+        "SUC15": "CSO2",
+        "SUC04": "CSO2",
+        "SUC37": "CSO2",
+        "SUC12": "CSO2",
+        "SUC38": "CSO2",
+        "SUC39": "CSO2",
+        "SUC43": "CSO2",
+        "SUC31": "LITORAL",
+        "RLCB01": "LITORAL",
+        "SUC09": "LITORAL",
+        "SUC17": "LITORAL",
+        "SUC23": "LITORAL",
+        "SUC24": "LITORAL",
+        "SUC16": "LITORAL",
+        "SUC52": "NORTE1",
+        "SUC53": "NORTE1",
+        "SUC18": "NORTE1",
+        "SUC35": "NORTE1",
+        "SUC42": "NORTE1",
+        "SUC34": "NORTE1",
+        "SUC22": "NORTE1",
+        "ADMON": "NORTE2",
+        "SUC55": "NORTE2",
+        "SUC56": "NORTE2",
+        "SUC50": "NORTE2",
+        "SUC51": "NORTE2",
+        "RSPS01": "NORTE2",
+        "SUC01": "NORTE2",
+        "SUC13": "NORTE2",
+        "SUC26": "NORTE2",
+        "SUC20": "NORTE2",
+        "SUC33": "OCCIDENTE",
+        "SUC10": "OCCIDENTE",
+        "SUC36": "OCCIDENTE",
+        "SUC14": "OCCIDENTE",
+        "SUC41": "OCCIDENTE",
+        "SUC21": "OCCIDENTE",
+        "SUC46": "SUR",
+        "SUC48": "SUR",
+        "SUC49": "SUR",
+        "SUC07": "SUR",
+        "SUC08": "SUR",
+        "SUC47": "SUR",
+        "SUC45": "SUR"
+    }
+}
