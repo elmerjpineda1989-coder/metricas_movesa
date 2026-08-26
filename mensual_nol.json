@@ -1,1 +1,6071 @@
-{"db_status":"failed","error":"SQLSTATE[08001]: [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: Tiempo de espera de la operaci\u00f3n de espera agotado.\r\n"}
+{
+    "db_status": "live",
+    "generado": "2026-08-25 23:55:46",
+    "nota": "MES 8 = Agosto 1-24; meses 1-7 completos",
+    "datos": [
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "68",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "68",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "99",
+            "CREDITO": "58"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "19",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "35",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "9",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "25",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "12",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "26",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "87",
+            "CREDITO": "43"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "21",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "26",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "61",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "16",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "16",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "29",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "10",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "13",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "26",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "15",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "30",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "22",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "17",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "24",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "19",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "17",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "16",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "50",
+            "CREDITO": "42"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "46",
+            "CREDITO": "28"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "16",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "1",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "10",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "32",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "66",
+            "CREDITO": "39"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "58",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "111",
+            "CREDITO": "49"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "15",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "36",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "11",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "19",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "29",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "60",
+            "CREDITO": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "36",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "65",
+            "CREDITO": "33"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "28",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "25",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "25",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "13",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "25",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "50",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "26",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "20",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "26",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "38",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "20",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "58",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "18",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "2",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "16",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "33",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "69",
+            "CREDITO": "33"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "66",
+            "CREDITO": "44"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "121",
+            "CREDITO": "53"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "20",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "48",
+            "CREDITO": "38"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "18",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "22",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "28",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "67",
+            "CREDITO": "37"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "23",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "46",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "53",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "20",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "35",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "22",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "10",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "32",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "18",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "20",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "45",
+            "CREDITO": "35"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "22",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "21",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "14",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "31",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "36",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "17",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "25",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "65",
+            "CREDITO": "52"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "42",
+            "CREDITO": "29"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "11",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "18",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "11",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "3",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "30",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "75",
+            "CREDITO": "47"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "76",
+            "CREDITO": "36"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "66",
+            "CREDITO": "28"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "20",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "27",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "16",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "21",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "25",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "31",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "30",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "37",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "13",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "23",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "18",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "15",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "23",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "21",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "22",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "29",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "30",
+            "CREDITO": "26"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "21",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "21",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "12",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "23",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "32",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "17",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "18",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "39",
+            "CREDITO": "28"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "30",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "12",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "12",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "12",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "4",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "19",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "33",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "80",
+            "CREDITO": "49"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "75",
+            "CREDITO": "50"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "82",
+            "CREDITO": "47"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "27",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "35",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "22",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "15",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "26",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "44",
+            "CREDITO": "26"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "15",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "21",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "43",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "18",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "34",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "26",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "7",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "25",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "19",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "13",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "33",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "24",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "23",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "22",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "49",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "24",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "10",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "21",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "15",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "11",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "6",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "5",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "13",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "27",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "81",
+            "CREDITO": "51"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "93",
+            "CREDITO": "63"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "75",
+            "CREDITO": "50"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "32",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "36",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "18",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "20",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "22",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "31",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "15",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "18",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "42",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "23",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "42",
+            "CREDITO": "26"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "29",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "6",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "18",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "24",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "18",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "29",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "26",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "22",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "28",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "27",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "20",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "16",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "31",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "33",
+            "CREDITO": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "28",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "15",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "15",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "5",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "16",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "14",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "9",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "15",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "6",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "17",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "38",
+            "CREDITO": "26"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "88",
+            "CREDITO": "54"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "102",
+            "CREDITO": "60"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "53",
+            "CREDITO": "31"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "24",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "40",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "30",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "24",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "33",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "36",
+            "CREDITO": "28"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "22",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "25",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "39",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "21",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "33",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "27",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "8",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "21",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "17",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "30",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "27",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "28",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "19",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "22",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "25",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "20",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "10",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "35",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "30",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "12",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "14",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "10",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "28",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "8",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "12",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "7",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "27",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "51",
+            "CREDITO": "32"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "50",
+            "CREDITO": "34"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "43",
+            "CREDITO": "31"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "12",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "24",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "20",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "17",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "16",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "22",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "27",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "15",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "19",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "18",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "14",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "11",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "22",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "21",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "20",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "15",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "18",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "19",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "16",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "11",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "24",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "22",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "4",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "11",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "11",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "24",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "78",
+            "CREDITO": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "99",
+            "CREDITO": "54"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "88",
+            "CREDITO": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "17",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "36",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "15",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "12",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "31",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "68",
+            "CREDITO": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "31",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "36",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "16",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "33",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "42",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "4",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "14",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "14",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "22",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "43",
+            "CREDITO": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "17",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "22",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "19",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "10",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "32",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "27",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "10",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "39",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "61",
+            "CREDITO": "43"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "24",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "22",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "26",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "13",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "19",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "16",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "11",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "10",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "21",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "31",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "73",
+            "CREDITO": "43"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "89",
+            "CREDITO": "57"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "87",
+            "CREDITO": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "33",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "19",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "21",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "26",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "68",
+            "CREDITO": "37"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "36",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "36",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "15",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "36",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "40",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "6",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "24",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "20",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "21",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "28",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "24",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "22",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "30",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "21",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "24",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "33",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "17",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "27",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "51",
+            "CREDITO": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "21",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "17",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "27",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "13",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "7",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "14",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "19",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "14",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "15",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "19",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "20",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "6",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "32",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "65",
+            "CREDITO": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "92",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "79",
+            "CREDITO": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "26",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "34",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "21",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "22",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "37",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "61",
+            "CREDITO": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "12",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "50",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "48",
+            "CREDITO": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "21",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "41",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "46",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "16",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "20",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "19",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "18",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "35",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "16",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "27",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "16",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "36",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "21",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "23",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "34",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "33",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "9",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "31",
+            "CREDITO": "21"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "46",
+            "CREDITO": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "24",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "27",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "23",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "16",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "9",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "10",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "15",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "15",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "10",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "12",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "15",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "23",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "21",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "10",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "29",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "51",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "67",
+            "CREDITO": "29"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "44",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "20",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "28",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "14",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "17",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "18",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "24",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "58",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "24",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "42",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "13",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "39",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "28",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "5",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "20",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "7",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "22",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "24",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "22",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "14",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "27",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "26",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "14",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "15",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "27",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "23",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "23",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "17",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "15",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "17",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "18",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "9",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "12",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "27",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "72",
+            "CREDITO": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "62",
+            "CREDITO": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "72",
+            "CREDITO": "30"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "28",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "15",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "25",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "24",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "27",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "59",
+            "CREDITO": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "13",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "25",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "42",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "16",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "23",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "40",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "32",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "17",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "23",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "26",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "20",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "32",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "10",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "28",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "13",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "21",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "17",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "17",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "29",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "27",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "28",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "28",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "28",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "18",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "20",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "26",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "23",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "10",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "15",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "24",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "14",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "29",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "26",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "19",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "17",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "17",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "8",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "36",
+            "CREDITO": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "72",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "85",
+            "CREDITO": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "96",
+            "CREDITO": "57"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "18",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "34",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "22",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "21",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "13",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "31",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "40",
+            "CREDITO": "29"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "23",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "30",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "44",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "15",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "24",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "37",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "35",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "18",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "24",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "20",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "14",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "29",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "22",
+            "CREDITO": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "28",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "10",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "30",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "29",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "16",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "19",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "12",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "23",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "13",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "16",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "8",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "18",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "19",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "18",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "31",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "12",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "25",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "16",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "23",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "27",
+            "CREDITO": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "68",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "91",
+            "CREDITO": "49"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "70",
+            "CREDITO": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "35",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "23",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "24",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "18",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "33",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "37",
+            "CREDITO": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "22",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "24",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "49",
+            "CREDITO": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "19",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "26",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "39",
+            "CREDITO": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "27",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "22",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "18",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "22",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "14",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "26",
+            "CREDITO": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "10",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "28",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "19",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "18",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "19",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "16",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "20",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "29",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "15",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "15",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "17",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "34",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "16",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "13",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "10",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "20",
+            "CREDITO": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "21",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "13",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "23",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "24",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "20",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "22",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "18",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "UNIDADES": "29",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "UNIDADES": "51",
+            "CREDITO": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "UNIDADES": "52",
+            "CREDITO": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "UNIDADES": "37",
+            "CREDITO": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "UNIDADES": "22",
+            "CREDITO": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "UNIDADES": "9",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "UNIDADES": "8",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "UNIDADES": "12",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "UNIDADES": "19",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "UNIDADES": "19",
+            "CREDITO": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "UNIDADES": "18",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "UNIDADES": "29",
+            "CREDITO": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "UNIDADES": "11",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "UNIDADES": "9",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "UNIDADES": "29",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "UNIDADES": "20",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "UNIDADES": "21",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "UNIDADES": "6",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "UNIDADES": "11",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "UNIDADES": "5",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "UNIDADES": "13",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "UNIDADES": "7",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "UNIDADES": "13",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "UNIDADES": "9",
+            "CREDITO": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "UNIDADES": "14",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "UNIDADES": "20",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "UNIDADES": "26",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "UNIDADES": "11",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "UNIDADES": "12",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "UNIDADES": "14",
+            "CREDITO": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "UNIDADES": "25",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "UNIDADES": "7",
+            "CREDITO": "0"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "UNIDADES": "13",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "UNIDADES": "7",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "UNIDADES": "11",
+            "CREDITO": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "UNIDADES": "6",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "UNIDADES": "7",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "UNIDADES": "5",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "UNIDADES": "11",
+            "CREDITO": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "UNIDADES": "8",
+            "CREDITO": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "UNIDADES": "12",
+            "CREDITO": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "UNIDADES": "8",
+            "CREDITO": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "UNIDADES": "14",
+            "CREDITO": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "UNIDADES": "19",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "UNIDADES": "11",
+            "CREDITO": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "UNIDADES": "9",
+            "CREDITO": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "SUC_CODE": "SUC57",
+            "TIENDA": "Sucursal Movesa Siguatepeque HERO",
+            "UNIDADES": "5",
+            "CREDITO": "2"
+        }
+    ],
+    "zona_sp": {
+        "SUC54": "CSO1",
+        "SUC57": "CSO1",
+        "SUC02": "CSO1",
+        "SUC32": "CSO1",
+        "SUC19": "CSO1",
+        "SUC11": "CSO1",
+        "SUC25": "CSO1",
+        "SUC30": "CSO1",
+        "SUC44": "CSO2",
+        "SUC40": "CSO2",
+        "SUC15": "CSO2",
+        "SUC04": "CSO2",
+        "SUC37": "CSO2",
+        "SUC12": "CSO2",
+        "SUC38": "CSO2",
+        "SUC39": "CSO2",
+        "SUC43": "CSO2",
+        "SUC31": "LITORAL",
+        "RLCB01": "LITORAL",
+        "SUC09": "LITORAL",
+        "SUC17": "LITORAL",
+        "SUC23": "LITORAL",
+        "SUC24": "LITORAL",
+        "SUC16": "LITORAL",
+        "SUC52": "NORTE1",
+        "SUC53": "NORTE1",
+        "SUC18": "NORTE1",
+        "SUC35": "NORTE1",
+        "SUC42": "NORTE1",
+        "SUC34": "NORTE1",
+        "SUC22": "NORTE1",
+        "ADMON": "NORTE2",
+        "SUC55": "NORTE2",
+        "SUC56": "NORTE2",
+        "SUC50": "NORTE2",
+        "SUC51": "NORTE2",
+        "RSPS01": "NORTE2",
+        "SUC01": "NORTE2",
+        "SUC13": "NORTE2",
+        "SUC26": "NORTE2",
+        "SUC20": "NORTE2",
+        "SUC33": "OCCIDENTE",
+        "SUC10": "OCCIDENTE",
+        "SUC36": "OCCIDENTE",
+        "SUC14": "OCCIDENTE",
+        "SUC41": "OCCIDENTE",
+        "SUC21": "OCCIDENTE",
+        "SUC46": "SUR",
+        "SUC48": "SUR",
+        "SUC49": "SUR",
+        "SUC07": "SUR",
+        "SUC08": "SUR",
+        "SUC47": "SUR",
+        "SUC45": "SUR"
+    }
+}

@@ -1,11 +1,17 @@
 <?php
 /**
- * portal_incentivos.php — Portal Incentivos Semanales Junio 2026 · MOVESA
+ * portal_incentivos.php — Portal Incentivos Semanales · MOVESA
+ * Última actualización: agosto 2026 — selector dinámico últimas 4 semanas + histórico
  * Coloca en: localhost/metricas/portal_incentivos.php
  * Sirve HTML normal O JSON (?format=json&action=X&semana=N&anio=2026)
  */
 error_reporting(E_ALL);
 ini_set('display_errors', 0);
+
+// Fuerza al navegador a NO cachear esta página (evita ver S24-S27 después de un update)
+header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+header('Pragma: no-cache');
+header('Expires: 0');
 
 require_once __DIR__ . '/app/Core/Database.php';
 $pdo  = \app\Core\Database::getInstance()->getConnection();
@@ -27,10 +33,25 @@ function excluir(string $s): bool {
 }
 
 // ─── Parámetros ───────────────────────────────────────────────────────────────
-$semana  = max(1, min(53, (int)($_GET['semana'] ?? date('W'))));
-$anio    = (int)($_GET['anio'] ?? 2026);
+$SEM_ACT = (int)date('W');
+$ANIO_ACT= (int)date('o');
+$semana  = max(1, min(53, (int)($_GET['semana'] ?? $SEM_ACT)));
+$anio    = (int)($_GET['anio'] ?? $ANIO_ACT);
 [$ini, $fin] = isoWeekDates($semana, $anio);
 $planilla    = planilla($ini);
+
+// Últimas 4 semanas visibles como botón (incluye la actual)
+$ULTIMAS_4 = [];
+for ($i = 3; $i >= 0; $i--) $ULTIMAS_4[] = $SEM_ACT - $i;
+// Semanas anteriores para el filtro desplegable (desde S15 abril 2026 hasta antes de las últimas 4)
+$SEM_HIST_MIN = 15; // creación del esquema
+$SEMANAS_ANTERIORES = [];
+for ($s = $SEM_ACT - 4; $s >= $SEM_HIST_MIN; $s--) $SEMANAS_ANTERIORES[] = $s;
+
+// Nombre del mes actual para el subtítulo
+$MES_ACT_NOMBRE = mb_convert_case(strftime('%B %Y', strtotime($ini)) ?: date('F Y', strtotime($ini)), MB_CASE_TITLE, 'UTF-8');
+$MESES_ES = ['January'=>'Enero','February'=>'Febrero','March'=>'Marzo','April'=>'Abril','May'=>'Mayo','June'=>'Junio','July'=>'Julio','August'=>'Agosto','September'=>'Septiembre','October'=>'Octubre','November'=>'Noviembre','December'=>'Diciembre'];
+$MES_ACT_NOMBRE = strtr(date('F Y', strtotime($ini)), $MESES_ES);
 
 // ════════════════════════════════════════════════════════════════════════════
 // JSON API — ?format=json&action=supervisor|jefe|asesores
@@ -360,14 +381,27 @@ table.dt tr:hover td{background:rgba(255,255,255,.03)}
 <div class="header">
   <div>
     <div class="logo">MOVE<span>SA</span></div>
-    <div class="header-subtitle">Portal de Incentivos Semanales · Junio 2026</div>
+    <div class="header-subtitle">Portal de Incentivos Semanales · <?= htmlspecialchars($MES_ACT_NOMBRE) ?></div>
   </div>
   <div class="semana-selector">
     <span style="font-size:11px;color:rgba(255,255,255,.6);margin-right:3px">SEMANA:</span>
-    <button class="semana-btn <?= $semana==24?'active':'' ?>" onclick="setSemana(24,this)">S24</button>
-    <button class="semana-btn <?= $semana==25?'active':'' ?>" onclick="setSemana(25,this)">S25</button>
-    <button class="semana-btn <?= $semana==26?'active':'' ?>" onclick="setSemana(26,this)">S26</button>
-    <button class="semana-btn <?= $semana==27?'active':'' ?>" onclick="setSemana(27,this)">S27</button>
+    <?php foreach ($ULTIMAS_4 as $s): ?>
+      <button class="semana-btn <?= $semana==$s?'active':'' ?>" onclick="setSemana(<?= $s ?>,this)">
+        S<?= $s ?><?= $s === $SEM_ACT ? ' •' : '' ?>
+      </button>
+    <?php endforeach; ?>
+    <?php if (!empty($SEMANAS_ANTERIORES)): ?>
+      <select class="semana-btn" id="selSemanasAnt" onchange="if(this.value)setSemana(parseInt(this.value),null)"
+              style="background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.35);padding:6px 12px;cursor:pointer;color:#fff;<?= !in_array($semana,$ULTIMAS_4)?'background:#fff;color:var(--rojo);border-color:#fff;':'' ?>">
+        <option value="" style="background:#1A1A2E;color:#fff">📋 Anteriores…</option>
+        <?php foreach ($SEMANAS_ANTERIORES as $s):
+              [$si,$sf] = isoWeekDates($s, $anio); ?>
+          <option value="<?= $s ?>" <?= $semana==$s?'selected':'' ?> style="background:#1A1A2E;color:#fff">
+            S<?= $s ?> · <?= date('d/m', strtotime($si)) ?>–<?= date('d/m', strtotime($sf)) ?>
+          </option>
+        <?php endforeach; ?>
+      </select>
+    <?php endif; ?>
   </div>
 </div>
 
@@ -539,10 +573,19 @@ const TIENDAS_META = {
   'Danli HERO':900,'Danlí HERO':900,
 };
 
-const SEMANA_LABELS = {
-  24:'Semana 24 · Jun 9–13, 2026',25:'Semana 25 · Jun 16–20, 2026',
-  26:'Semana 26 · Jun 23–27, 2026',27:'Semana 27 · Jun 30 – Jul 4, 2026'
-};
+// Labels dinámicos generados en PHP: incluye últimas 4 + anteriores hasta S<?= $SEM_HIST_MIN ?>
+const SEMANA_LABELS = <?php
+  $lab = [];
+  $mesesCorto = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  for ($s = $SEM_HIST_MIN; $s <= $SEM_ACT + 1; $s++) {
+    [$si,$sf] = isoWeekDates($s, $anio);
+    $mi = $mesesCorto[(int)date('n', strtotime($si))-1];
+    $mf = $mesesCorto[(int)date('n', strtotime($sf))-1];
+    $lab[$s] = "Semana $s · " . date('d', strtotime($si)) . " $mi – " . date('d', strtotime($sf)) . " $mf, $anio";
+  }
+  echo json_encode($lab, JSON_UNESCAPED_UNICODE);
+?>;
+const SEMANA_ACT_JS = <?= $SEM_ACT ?>;
 
 /* ── Helpers ─────────────────────────────────────────────────── */
 const fmt  = n => Number(n).toLocaleString('es-HN');
@@ -684,12 +727,12 @@ function showTab(name,btn){
 }
 
 /* ── Semana ──────────────────────────────────────────────────── */
-async function setSemana(s,btn){
-  currentSemana=s;
-  document.querySelectorAll('.semana-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('semana-label').textContent=SEMANA_LABELS[s]||'Semana '+s;
-  await refreshAll();
+async function setSemana(s, btn){
+  // Recarga la página con la nueva semana en la URL para que PHP
+  // regenere las últimas 4 y el desplegable correctamente.
+  const url = new URL(window.location.href);
+  url.searchParams.set('semana', s);
+  window.location.href = url.toString();
 }
 
 async function refreshAll(){

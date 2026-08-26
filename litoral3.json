@@ -1,0 +1,46 @@
+{
+    "db_status": "live",
+    "generado": "2026-08-26 00:58:48",
+    "OLANCHITO": {
+        "ago25_full": {
+            "UND": "18",
+            "CRED": "9"
+        },
+        "ago25_124": {
+            "UND": "14",
+            "CRED": "5"
+        },
+        "ago26_124": {
+            "UND": "11",
+            "CRED": "5"
+        }
+    },
+    "CEIBA": {
+        "ago25_full": {
+            "UND": "38",
+            "CRED": "11"
+        },
+        "ago25_124": {
+            "UND": "27",
+            "CRED": "2"
+        },
+        "ago26_124": {
+            "UND": "29",
+            "CRED": "10"
+        }
+    },
+    "SANJUAN": {
+        "ago25_full": {
+            "UND": "9",
+            "CRED": "7"
+        },
+        "ago25_124": {
+            "UND": "7",
+            "CRED": "5"
+        },
+        "ago26_124": {
+            "UND": "11",
+            "CRED": "6"
+        }
+    }
+}

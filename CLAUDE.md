@@ -249,3 +249,127 @@ WHERE ROL = 'VENDEDOR' AND ESTADO = 1
 - Formato Planilla en SP_MOTOS_DASHBOARD_GENERAL: `AAAAMM` (ej: `202606`)
 - VALOR × 0.55 = meta crédito USD mensual por vendedor
 - VALOR × 0.45 = meta contado USD mensual por vendedor
+
+---
+
+# Portal Weekly Payment BSC v2 — Agosto 2026 (vigente)
+
+Portal semanal de bonos con histórico persistente, desplaza al esquema escalonado anterior.
+
+## Ruta y comportamiento
+
+**URL:** `portal_weekly_payment.php` (localhost/metricas/portal_weekly_payment.php)
+
+- **Semana actual como MAIN por defecto**: al abrir usa `date('W')` y `date('o')` (ISO) para posicionarse en la semana actual.
+- **Navegación de semanas históricas** desde **S15 2026** (semana de creación del esquema) hasta la semana actual + 1:
+  - Botones ◀ / ▶ para semana anterior/siguiente
+  - Botón central que regresa a la semana actual
+  - Selector desplegable con rango de fechas legible
+- **Pestañas**: 👔 Jefes de Tienda · 🧑‍💼 Asesores · 📊 Histórico
+- **Botón "Guardar en histórico"** que persiste los cálculos en `MOVESAWEB..WEEKLY_PAYMENT_LOG` (upsert por semana+tipo+suc+colaborador)
+
+## Endpoints JSON
+
+```
+?format=json&action=calc&semana=N&anio=YYYY[&persist=1]  → calcula (y opcional persiste) semana
+?format=json&action=historial&anio=YYYY                  → lista semanas ya guardadas
+?format=json&action=log&semana=N&anio=YYYY               → lee histórico guardado
+```
+
+## Archivos creados
+
+- `portal_weekly_payment.php` — vista principal + endpoints JSON (patrón `portal_incentivos.php`)
+- `app/Models/WeeklyPaymentRepository.php` — lógica BSC, queries SQL, persistencia
+- `sql/001_create_weekly_payment_log.sql` — DDL de tablas históricas + catálogo de categorías
+
+## Tablas SQL Server nuevas (ejecutar UNA vez)
+
+**`MOVESAWEB..WEEKLY_PAYMENT_LOG`** — histórico de bonos calculados
+- Clave única: `(anio, semana, tipo, suc_code, cod_colaborador)`
+- Guarda metas, reales, cumplimientos, BSC, variable, bonos y clasificación
+- Índices: `(anio, semana)`, `(tipo)`, `(suc_code)`
+
+**`MOVESAWEB..WEEKLY_TIENDA_CATEGORIA`** — categorías A4/A3/B3/B2 por sucursal + metas semanales
+- Se inserta el catálogo completo (~50 sucursales) al ejecutar el script
+
+## Ponderación BSC v2 (4 indicadores)
+
+| Indicador               | Ponderación |
+|-------------------------|-------------|
+| Ventas $ Crédito        | 35%         |
+| Ventas $ Contado        | 30%         |
+| # unidades vendidas     | 25%         |
+| Ventas HERO (unidades)  | 10%         |
+| **Total**               | **100%**    |
+
+> Cotizaciones e Ingresos NO forman parte del BSC (solo seguimiento en FEDS).
+
+## Variable semanal al 100% BSC
+
+**Jefe de Tienda por categoría de tienda:**
+- A4: L. 5,000.00 · A3: L. 4,500.00 · B3: L. 3,500.00 · B2: L. 3,000.00
+
+**Asesor:** L. 3,500.00 (todos por igual)
+
+## Reglas del variable
+
+- Umbral mínimo: **80% BSC** (por debajo, variable = L. 0)
+- A partir del 80%: pago **proporcional** → `Bono BSC = BSC% × Variable_100%`
+- **Jefe de Tienda:** techo **120%** (BSC mayor a 120% se trunca)
+- **Asesor:** **sin techo** (sobrecumplimiento pagado proporcional sin límite)
+
+Ejemplos:
+- Jefe A4 con 90% BSC → 90% × L.5,000 = L. 4,500
+- Jefe A4 con 130% BSC → 120% × L.5,000 = L. 6,000 (topado)
+- Asesor con 130% BSC → 130% × L.3,500 = L. 4,550 (sin tope)
+- Cualquiera con 75% BSC → L. 0 (no califica)
+
+## Bono CF moto (independiente del BSC)
+
+Se paga siempre por cada unidad CF moto vendida:
+- **Asesor:** L. 1,500 por unidad que vende personalmente
+- **Jefe de Tienda:** L. 1,000 por cada unidad CF moto vendida en su tienda (TODAS las unidades)
+
+Marca detectada por: `UPPER(MARCA) IN ('CFMOTO','CF MOTO','CF-MOTO')` — ajustable en constante `CF_MOTO_MARCAS` del Repository.
+
+## Fórmula general
+
+```
+Total semanal = Bono BSC + Bono CF moto
+
+Bono BSC (Jefe)   = SI(BSC < 80%; 0; MIN(BSC; 120%) × Variable_100%_categoría)
+Bono BSC (Asesor) = SI(BSC < 80%; 0; BSC × Variable_100%_asesor)
+Bono CF moto      = Unidades_CF_moto × (1,500 si Asesor, 1,000 si Jefe)
+```
+
+## Fuente de datos reales
+
+Consulta a `MOVESA..PT_VW_GENERAL_VENTAS_MOTOS` filtrando `CANAL IN ('CD','TELEVENTAS')`:
+- Crédito: `SUM(TOTAL_CREDITO_USD)` donde `TOTAL_CREDITO_USD > 0`
+- Contado: `SUM(TOTAL_CONTADO_USD)` donde `TOTAL_CREDITO_USD = 0`
+- Unidades: `SUM(CONVERT(INT, QUANTITY))`
+- HERO: unidades con `UPPER(MARCA) = 'HERO'`
+- CF moto: unidades con marca en constante
+
+## Fuente de metas semanales
+
+- **Jefe de Tienda:** fijas por categoría desde `WEEKLY_TIENDA_CATEGORIA`
+- **Asesor $:** `METAMOTOXVALOR × 0.55/0.45` mensual ÷ 4; fallback = meta tienda ÷ N asesores
+- **Asesor unidades/HERO:** meta tienda ÷ N asesores (ceil)
+
+## Clasificación operativa
+
+- ⭐ Estrella: ≥ 100% · ● Punto Negro: 80-99.99% · ● Punto Naranja: 60-79.99% · ● Punto Rojo: <60%
+
+## Categorías de tienda vigentes
+
+- **A4** (L.5,000 var): SPS Acacias, SPS Principal, Comayagua, TGU Miramontes
+- **A3** (L.4,500 var): La Ceiba, Roatán, Danlí, Suyapa, Trojes
+- **B3** (L.3,500 var): Tocoa, Juticalpa, Choluteca
+- **B2** (L.3,000 var): resto (~35 sucursales)
+
+## Histórico de esquemas
+
+- **v1 escalonada (abril 2026, obsoleto)**: 6 indicadores BSC. Pago escalonado 50%/75%/100% desde 60% BSC. A4 L.6,500 / Asesor L.5,000. Archivo Excel: `Esquema_Pago_Semanal_BSC.xlsx`.
+- **v2 variable proporcional (abril 2026, vigente)**: 4 indicadores, pago proporcional desde 80% BSC, techo 120% jefe, sin techo asesor. A4 L.5,000 / Asesor L.3,500. Archivo Excel: `Esquema_Pago_Semanal_BSC_v2.xlsx`.
+- **Portal PHP (agosto 2026)**: implementación web del v2 con histórico persistente desde S15/2026. Archivos: `portal_weekly_payment.php`, `WeeklyPaymentRepository.php`, `sql/001_create_weekly_payment_log.sql`.
