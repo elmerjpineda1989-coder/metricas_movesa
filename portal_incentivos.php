@@ -117,21 +117,23 @@ if (isset($_GET['format']) && $_GET['format'] === 'json') {
         }
 
         if ($action === 'supervisor') {
+            // La zona se toma de la TIENDA (OWHS.U_Zona), no del vendedor,
+            // para que el total de zona coincida con la suma de sus tiendas
+            // (incluye ventas de vendedores inactivos, jefes, etc.).
             $st = $pdo->prepare("
                 SELECT
-                    U.ZONA                                                       AS zona,
+                    UPPER(REPLACE(ISNULL(W.U_Zona,''),' ',''))                   AS zona,
                     SUM(CONVERT(INT, V.QUANTITY))                                AS und_total,
                     SUM(CASE WHEN V.TOTAL_CREDITO_USD > 0
                              THEN CONVERT(INT,V.QUANTITY) ELSE 0 END)           AS und_credito,
                     SUM(CASE WHEN UPPER(V.MARCA)='HERO'
                              THEN CONVERT(INT,V.QUANTITY) ELSE 0 END)           AS und_hero
                 FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS V
-                INNER JOIN MOVESA..PT_VW_USUARIOS AS U
-                    ON U.[USER] = V.VENDEDOR COLLATE SQL_Latin1_General_CP850_CI_AS
-                    AND U.ROL = 'VENDEDOR' AND U.ESTADO = 1
+                LEFT JOIN MOVESA..OWHS AS W
+                    ON W.WhsCode = V.SUC_CODE COLLATE SQL_Latin1_General_CP850_CI_AS
                 WHERE V.DOCDATE BETWEEN CONVERT(DATE,:ini,120) AND CONVERT(DATE,:fin,120)
                   AND V.CANAL IN ('CD','TELEVENTAS')
-                GROUP BY U.ZONA
+                GROUP BY W.U_Zona
             ");
             $st->execute([':ini'=>$ini,':fin'=>$fin]);
             $rows = array_filter($st->fetchAll(PDO::FETCH_ASSOC), function($r) { return !excluir($r['zona']??''); });
@@ -211,19 +213,19 @@ $initSupervisor = []; $initJefe = []; $initAsesores = [];
 
 if ($dbOk) {
     try {
-        // SUPERVISOR por zona
+        // SUPERVISOR por zona — la zona se toma de la TIENDA (OWHS.U_Zona) para
+        // que el total de zona coincida con la suma de sus tiendas
         $st = $pdo->prepare("
-            SELECT U.ZONA AS zona,
+            SELECT UPPER(REPLACE(ISNULL(W.U_Zona,''),' ','')) AS zona,
                    SUM(CONVERT(INT,V.QUANTITY)) AS und_total,
                    SUM(CASE WHEN V.TOTAL_CREDITO_USD>0 THEN CONVERT(INT,V.QUANTITY) ELSE 0 END) AS und_credito,
                    SUM(CASE WHEN UPPER(V.MARCA)='HERO' THEN CONVERT(INT,V.QUANTITY) ELSE 0 END) AS und_hero
             FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS V
-            INNER JOIN MOVESA..PT_VW_USUARIOS AS U
-                ON U.[USER]=V.VENDEDOR COLLATE SQL_Latin1_General_CP850_CI_AS
-                AND U.ROL='VENDEDOR' AND U.ESTADO=1
+            LEFT JOIN MOVESA..OWHS AS W
+                ON W.WhsCode = V.SUC_CODE COLLATE SQL_Latin1_General_CP850_CI_AS
             WHERE V.DOCDATE BETWEEN CONVERT(DATE,:ini,120) AND CONVERT(DATE,:fin,120)
               AND V.CANAL IN ('CD','TELEVENTAS')
-            GROUP BY U.ZONA
+            GROUP BY W.U_Zona
         ");
         $st->execute([':ini'=>$ini,':fin'=>$fin]);
         foreach ($st->fetchAll(PDO::FETCH_ASSOC) as $r) {
