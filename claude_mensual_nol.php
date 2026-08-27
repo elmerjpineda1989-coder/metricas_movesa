@@ -1,6 +1,6 @@
 <?php
 /**
- * Mensual por tienda — Ene-Jul (completo) + Agosto 1-24, 2025 y 2026.
+ * Mensual por tienda — Ene-Jul (completo) + Agosto 1-25, 2025 y 2026.
  * Claude mapea SUC->zona SP y arma matriz mes a mes por zona y tienda.
  * Excluye no-tienda. Escribe mensual_nol.json
  * Correr: http://localhost/metricas/claude_mensual_nol.php
@@ -15,7 +15,7 @@ try {
 } catch(Exception $e){ $o=json_encode(['db_status'=>'failed','error'=>$e->getMessage()]); file_put_contents(__DIR__.'/mensual_nol.json',$o); echo $o; exit; }
 function q($pdo,$sql){ return $pdo->query($sql)->fetchAll(); }
 
-$WHERE="((T0.DOCDATE BETWEEN '2025-01-01' AND '2025-08-24') OR (T0.DOCDATE BETWEEN '2026-01-01' AND '2026-08-24'))
+$WHERE="((T0.DOCDATE BETWEEN '2025-01-01' AND '2025-08-25') OR (T0.DOCDATE BETWEEN '2026-01-01' AND '2026-08-25'))
         AND T0.CANAL IN ('CD','TELEVENTAS')
         AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
         AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')";
@@ -36,7 +36,7 @@ try {
     $rr=$st->fetchAll(); if(empty($rr)&&$st->nextRowset()) $rr=$st->fetchAll();
     foreach($rr as $x){ if(!empty($x['SUC_CODE'])&&!empty($x['SUC_ZONA'])) $zona_sp[trim($x['SUC_CODE'])]=trim($x['SUC_ZONA']); }
 } catch(Exception $e){ $zona_sp=['sp_error'=>$e->getMessage()]; }
-$out=['db_status'=>'live','generado'=>date('Y-m-d H:i:s'),'nota'=>'MES 8 = Agosto 1-24; meses 1-7 completos','datos'=>$rows,'zona_sp'=>$zona_sp];
+$out=['db_status'=>'live','generado'=>date('Y-m-d H:i:s'),'nota'=>'MES 8 = Agosto 1-25; meses 1-7 completos','datos'=>$rows,'zona_sp'=>$zona_sp];
 $json=json_encode($out,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE);
 file_put_contents(__DIR__.'/mensual_nol.json',$json);
 echo "<pre>OK. mensual_nol.json (".strlen($json)." bytes). filas=".count($rows)."\nYa puede volver a Claude.</pre>";
