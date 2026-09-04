@@ -14,3 +14,26 @@ Desktop.ini
 
 # ── Logs ──
 *.log
+
+# ── Temporales de Office (locks ~$...) ──
+~$*
+
+# ── Documentos y entregables de trabajo (no versionar) ──
+*.pptx
+*.potx
+*.docx
+*.dotx
+*.xlsx
+*.xlsm
+*.xltx
+*.xls
+*.pdf
+
+# ── Imágenes de trabajo ──
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# ── Salidas JSON generadas / dumps ──
+*_output.json
