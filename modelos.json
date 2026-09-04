@@ -1,0 +1,3918 @@
+{
+    "db_status": "live",
+    "generado": "2026-08-31 19:07:10",
+    "rows": [
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "AKTIVA",
+            "MARCA": "ZMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "37"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "MAXX125",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "RAPID",
+            "MARCA": "ZMOTO",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "60"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "50"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "63"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "59"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "46"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZIGO",
+            "MARCA": "ZMOTO",
+            "UND": "53"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "AUTOMATICA",
+            "MODELO": "ZM150",
+            "MARCA": "ZMOTO",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000SU-E",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000SU-E",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000SZ-3L",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000SZ-3L",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000SZ-3L",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000UU-2",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000UU-2",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000UU-2",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF1000UU-8L",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF400AZ-3S",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AU-9L",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AU-9L",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AU-9L",
+            "MARCA": "CFMOTO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AU-9L",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF500AZ-9S",
+            "MARCA": "CFMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600AU-3SA",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600UU",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600UU",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF600UU",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CF800UU-4",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 450",
+            "MARCA": "CFMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 450",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 520",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 520",
+            "MARCA": "CFMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 520",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO",
+            "MODELO": "CFORCE 520",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "230DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "250 DUAL",
+            "MARCA": "CFMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "450SR",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "45"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-11",
+            "MARCA": "CFMOTO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-13",
+            "MARCA": "CFLITE",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-6",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-6",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-B",
+            "MARCA": "CFMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF250-B",
+            "MARCA": "CFMOTO",
+            "UND": "0"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF300-B",
+            "MARCA": "CFMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-7",
+            "MARCA": "CFMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF400-8",
+            "MARCA": "CFMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF800-11",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF800-11",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF800-11",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CFMOTO 2R",
+            "MODELO": "CF800-11",
+            "MARCA": "CFMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "51"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "TANK",
+            "MARCA": "SHINERAY",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 125",
+            "MARCA": "ZMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "53"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "64"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "43"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 200",
+            "MARCA": "ZMOTO",
+            "UND": "38"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 250",
+            "MARCA": "ZMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra 300",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "58"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "49"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "60"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "51"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "64"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "54"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra180",
+            "MARCA": "ZMOTO",
+            "UND": "56"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra250R",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra250R",
+            "MARCA": "ZMOTO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "Terra250R",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "29"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "CUATRIMOTO",
+            "MODELO": "XY200ST-6",
+            "MARCA": "SHINERAY",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "DASH",
+            "MARCA": "HERO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "DASH",
+            "MARCA": "HERO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "DASH",
+            "MARCA": "HERO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "DASH",
+            "MARCA": "HERO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "DASH",
+            "MARCA": "HERO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO 150",
+            "MARCA": "HERO",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "59"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "ECO DELUXE",
+            "MARCA": "HERO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk 150",
+            "MARCA": "HERO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK 160R",
+            "MARCA": "HERO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "49"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "37"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK125R",
+            "MARCA": "HERO",
+            "UND": "49"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "Hunk150 XTEC",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "HUNK160 4V",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "HERO",
+            "MODELO": "Xpulse200",
+            "MARCA": "HERO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "38"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "27"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "200 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 ADVENTURE GRIS",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "250 DUKE GEN2",
+            "MARCA": "KTM",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 Adventure X",
+            "MARCA": "KTM",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 DUKE",
+            "MARCA": "KTM",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 SMC R",
+            "MARCA": "KTM",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 SMC R",
+            "MARCA": "KTM",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "KTM",
+            "MODELO": "390 SMC R",
+            "MARCA": "KTM",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "KTM AUSTRIA",
+            "MODELO": "250 EXC-F",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "KTM AUSTRIA",
+            "MODELO": "250 EXC-F",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "KTM AUSTRIA",
+            "MODELO": "250 EXC-F",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "KTM AUSTRIA",
+            "MODELO": "300 EXC TPI",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "KTM AUSTRIA",
+            "MODELO": "50 SX MINI",
+            "MARCA": "KTM",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "48"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "48"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga",
+            "MARCA": "ZMOTO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "Runga 320",
+            "MARCA": "ZMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "MOTOCARGO",
+            "MODELO": "ZMAX200",
+            "MARCA": "ZMOTO",
+            "UND": "37"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "MOTOTAXI",
+            "MODELO": "RIK",
+            "MARCA": "ATUL",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CR5 REVO",
+            "MARCA": "ZMOTO",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "69"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "58"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX200",
+            "MARCA": "ZMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "CRX300",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "19"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "Scrambler 250",
+            "MARCA": "ZMOTO",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "SPORT",
+            "MODELO": "SCRAMBLER62",
+            "MARCA": "ZMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "SPORT",
+            "MODELO": "SCRAMBLER62",
+            "MARCA": "ZMOTO",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "SPORT",
+            "MODELO": "SCRAMBLER62",
+            "MARCA": "ZMOTO",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "SPORT",
+            "MODELO": "SCRAMBLER62",
+            "MARCA": "ZMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "SPORT",
+            "MODELO": "SCRAMBLER62",
+            "MARCA": "ZMOTO",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "60"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "54"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "52"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "53"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "46"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "300 PRO",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "51"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "50"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "56"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "63"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "104"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "56"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "91"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX1",
+            "MARCA": "ZMOTO",
+            "UND": "82"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "86"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "67"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "50"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "64"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "82"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "52"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "70"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX2",
+            "MARCA": "ZMOTO",
+            "UND": "61"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "21"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "Sx4",
+            "MARCA": "ZMOTO",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "52"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "SX6",
+            "MARCA": "ZMOTO",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "41"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "36"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "31"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "38"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "29"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TODOTERRENO",
+            "MODELO": "XY200GY-8",
+            "MARCA": "SHINERAY",
+            "UND": "34"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "45"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "45"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "46"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "46"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "61"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "60"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "54"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "43"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "MG150-7S 2021",
+            "MARCA": "ZMOTO",
+            "UND": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "55"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "40"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "42"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO",
+            "MARCA": "ZMOTO",
+            "UND": "47"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "3",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "56"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "2",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "66"
+        },
+        {
+            "ANIO": "2025",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "43"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "1",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "70"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "5",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "59"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "4",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "52"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "7",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "48"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "6",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "44"
+        },
+        {
+            "ANIO": "2026",
+            "MES": "8",
+            "CATEGORIA": "TRABAJO",
+            "MODELO": "NITRO150S",
+            "MARCA": "ZMOTO",
+            "UND": "33"
+        }
+    ]
+}

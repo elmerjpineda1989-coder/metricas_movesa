@@ -1,929 +1,1073 @@
 {
     "db_status": "live",
-    "generado": "2026-08-24 17:41:57",
+    "generado": "2026-09-01 01:43:48",
     "datos": [
         {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "RLCB01",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
             "SUC_CODE": "RSPS01",
-            "UNIDADES": "5",
-            "CREDITO": "4"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC01",
-            "UNIDADES": "5",
-            "CREDITO": "3"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC02",
             "UNIDADES": "4",
-            "CREDITO": "3"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC04",
-            "UNIDADES": "2",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC01",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC02",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC07",
-            "UNIDADES": "2",
-            "CREDITO": "1"
+            "UNIDADES": "3",
+            "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC10",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC11",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC12",
-            "UNIDADES": "2",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC13",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC14",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC15",
             "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC17",
-            "UNIDADES": "2",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC18",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC15",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC16",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC18",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC19",
             "UNIDADES": "1",
-            "CREDITO": "0"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC21",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-17",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC22",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC23",
             "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC26",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC25",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC32",
             "UNIDADES": "2",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC33",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC34",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC36",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC37",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC39",
-            "UNIDADES": "3",
-            "CREDITO": "3"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC42",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC44",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC50",
-            "UNIDADES": "2",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC51",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC53",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC54",
-            "UNIDADES": "0",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-17",
-            "SUC_CODE": "SUC57",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "RLCB01",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC01",
-            "UNIDADES": "4",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC02",
-            "UNIDADES": "4",
-            "CREDITO": "4"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC07",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC11",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC13",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC15",
-            "UNIDADES": "4",
-            "CREDITO": "4"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC16",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC17",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC19",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC30",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC31",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC35",
-            "UNIDADES": "1",
-            "CREDITO": "1"
+            "UNIDADES": "3",
+            "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC36",
-            "UNIDADES": "3",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC39",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC40",
             "UNIDADES": "1",
-            "CREDITO": "0"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC42",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC44",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC47",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC48",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC50",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC49",
             "UNIDADES": "2",
-            "CREDITO": "0"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-18",
+            "DIA": "2026-08-24",
             "SUC_CODE": "SUC51",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-18",
-            "SUC_CODE": "SUC54",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "RLCB01",
-            "UNIDADES": "2",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC52",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC55",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-24",
+            "SUC_CODE": "SUC57",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-25",
             "SUC_CODE": "RSPS01",
-            "UNIDADES": "2",
-            "CREDITO": "1"
+            "UNIDADES": "4",
+            "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC01",
-            "UNIDADES": "3",
-            "CREDITO": "0"
+            "UNIDADES": "4",
+            "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC02",
+            "UNIDADES": "4",
+            "CREDITO": "3"
+        },
+        {
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC04",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC07",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC10",
             "UNIDADES": "2",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC09",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC11",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC11",
-            "UNIDADES": "3",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC14",
+            "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC12",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC15",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC18",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC16",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC17",
             "UNIDADES": "2",
             "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC19",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC21",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC24",
-            "UNIDADES": "1",
+            "UNIDADES": "2",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC25",
-            "UNIDADES": "2",
+            "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC30",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC26",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC32",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC35",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC38",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC39",
             "UNIDADES": "2",
             "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC40",
-            "UNIDADES": "3",
-            "CREDITO": "2"
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC36",
+            "UNIDADES": "2",
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC44",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC37",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC49",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC43",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC48",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC50",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-25",
+            "SUC_CODE": "SUC51",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC52",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC53",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-19",
+            "DIA": "2026-08-25",
             "SUC_CODE": "SUC54",
             "UNIDADES": "2",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-19",
-            "SUC_CODE": "SUC56",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-20",
+            "DIA": "2026-08-26",
             "SUC_CODE": "RLCB01",
-            "UNIDADES": "1",
-            "CREDITO": "0"
+            "UNIDADES": "4",
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-20",
+            "DIA": "2026-08-26",
             "SUC_CODE": "RSPS01",
             "UNIDADES": "2",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC01",
-            "UNIDADES": "5",
-            "CREDITO": "2"
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC02",
+            "UNIDADES": "2",
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC02",
-            "UNIDADES": "3",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC10",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC11",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC12",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC07",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC08",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC14",
-            "UNIDADES": "2",
-            "CREDITO": "1"
+            "UNIDADES": "1",
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC17",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC18",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC19",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC18",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC20",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-20",
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC21",
-            "UNIDADES": "4",
-            "CREDITO": "3"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC25",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC26",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC30",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC34",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC36",
             "UNIDADES": "2",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC40",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC42",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC45",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC47",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC53",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-20",
-            "SUC_CODE": "SUC56",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "RLCB01",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "RSPS01",
-            "UNIDADES": "2",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC02",
-            "UNIDADES": "3",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC07",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC10",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC11",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC12",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC13",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC14",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC15",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC16",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC18",
-            "UNIDADES": "5",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC19",
-            "UNIDADES": "3",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC22",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC23",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC25",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC24",
             "UNIDADES": "1",
-            "CREDITO": "0"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-21",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC25",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC26",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC35",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC30",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC31",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC32",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC33",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC34",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC37",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC39",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC36",
-            "UNIDADES": "2",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC43",
+            "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC39",
+            "DIA": "2026-08-26",
+            "SUC_CODE": "SUC44",
             "UNIDADES": "2",
             "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC40",
-            "UNIDADES": "5",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC44",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
+            "DIA": "2026-08-26",
             "SUC_CODE": "SUC45",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC48",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC52",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC53",
-            "UNIDADES": "1",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC54",
-            "UNIDADES": "3",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-21",
-            "SUC_CODE": "SUC55",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "RLCB01",
-            "UNIDADES": "4",
+            "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "RSPS01",
-            "UNIDADES": "5",
-            "CREDITO": "3"
+            "UNIDADES": "1",
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC01",
             "UNIDADES": "2",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC02",
-            "UNIDADES": "3",
-            "CREDITO": "2"
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC04",
+            "UNIDADES": "1",
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC07",
             "UNIDADES": "2",
-            "CREDITO": "2"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC09",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC10",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC11",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC11",
-            "UNIDADES": "3",
-            "CREDITO": "3"
-        },
-        {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC13",
             "UNIDADES": "1",
-            "CREDITO": "1"
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC14",
-            "UNIDADES": "1",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC16",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC17",
             "UNIDADES": "1",
-            "CREDITO": "0"
+            "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC19",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC18",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC21",
-            "UNIDADES": "2",
-            "CREDITO": "0"
-        },
-        {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC22",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC23",
             "UNIDADES": "2",
             "CREDITO": "2"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC25",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC26",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC30",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC32",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC34",
-            "UNIDADES": "2",
-            "CREDITO": "2"
+            "UNIDADES": "1",
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC35",
-            "UNIDADES": "3",
-            "CREDITO": "2"
-        },
-        {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC36",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC40",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC41",
             "UNIDADES": "1",
             "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC44",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC45",
             "UNIDADES": "1",
-            "CREDITO": "1"
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC49",
-            "UNIDADES": "3",
-            "CREDITO": "3"
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC47",
+            "UNIDADES": "2",
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC50",
             "UNIDADES": "1",
-            "CREDITO": "1"
+            "CREDITO": "0"
         },
         {
-            "DIA": "2026-08-22",
+            "DIA": "2026-08-27",
             "SUC_CODE": "SUC51",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC53",
-            "UNIDADES": "2",
-            "CREDITO": "1"
-        },
-        {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC54",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC52",
             "UNIDADES": "1",
             "CREDITO": "1"
         },
         {
-            "DIA": "2026-08-22",
-            "SUC_CODE": "SUC55",
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC54",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-27",
+            "SUC_CODE": "SUC56",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "RLCB01",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC02",
             "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC09",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC11",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC14",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC15",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC16",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC21",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC23",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC24",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC25",
+            "UNIDADES": "4",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC26",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC31",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC32",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC36",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC40",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC42",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC44",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC46",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC48",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC51",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC52",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC54",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-28",
+            "SUC_CODE": "SUC56",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "RSPS01",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC01",
+            "UNIDADES": "3",
+            "CREDITO": "3"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC02",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC07",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC08",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC10",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC13",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC14",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC15",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC18",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC19",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC21",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC23",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC25",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC26",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC30",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC31",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC32",
+            "UNIDADES": "3",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC33",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC34",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC35",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC36",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC39",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC40",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC42",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC44",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC46",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC48",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC49",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC50",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC51",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC54",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-29",
+            "SUC_CODE": "SUC55",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "RLCB01",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "RSPS01",
+            "UNIDADES": "2",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC02",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC04",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC07",
+            "UNIDADES": "3",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC12",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC14",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC15",
+            "UNIDADES": "4",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC21",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC26",
+            "UNIDADES": "2",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC30",
+            "UNIDADES": "3",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC33",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC34",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC35",
+            "UNIDADES": "2",
+            "CREDITO": "2"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC44",
+            "UNIDADES": "1",
+            "CREDITO": "1"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC53",
+            "UNIDADES": "1",
+            "CREDITO": "0"
+        },
+        {
+            "DIA": "2026-08-31",
+            "SUC_CODE": "SUC54",
+            "UNIDADES": "1",
             "CREDITO": "1"
         }
     ],

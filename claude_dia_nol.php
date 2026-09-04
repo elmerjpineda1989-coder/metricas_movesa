@@ -1,6 +1,6 @@
 <?php
 /**
- * Venta diaria por tienda — semana 24–29 Ago 2026. Claude mapea SUC->zona SP.
+ * Venta diaria por tienda — semana 24–31 Ago 2026. Claude mapea SUC->zona SP.
  * Excluye no-tienda. Escribe dia_nol.json
  * Correr: http://localhost/metricas/claude_dia_nol.php
  */
@@ -17,7 +17,7 @@ $rows=$pdo->query("
         SUM(CONVERT(INT,T0.QUANTITY)) AS UNIDADES,
         SUM(CASE WHEN T0.CARDCODE LIKE 'SK%' THEN CONVERT(INT,T0.QUANTITY) ELSE 0 END) AS CREDITO
     FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS T0
-    WHERE T0.DOCDATE BETWEEN '2026-08-24' AND '2026-08-29' AND T0.CANAL IN ('CD','TELEVENTAS')
+    WHERE T0.DOCDATE BETWEEN '2026-08-24' AND '2026-08-31' AND T0.CANAL IN ('CD','TELEVENTAS')
       AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
       AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
     GROUP BY CONVERT(VARCHAR(10),T0.DOCDATE,120), T0.SUC_CODE ORDER BY DIA")->fetchAll();

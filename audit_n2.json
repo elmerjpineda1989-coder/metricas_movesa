@@ -1,0 +1,769 @@
+{
+    "db_status": "live",
+    "generado": "2026-08-28 20:38:18",
+    "rows": [
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "ADMON",
+            "TIENDA": "ADMON",
+            "OWHS_ZONA": "(null)",
+            "UND": "66"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "38"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RLCB01",
+            "TIENDA": "Sucursal MOVESA La ceiba",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "60"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "RSPS01",
+            "TIENDA": "Sucursal Movesa SPS Principal",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "58"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "70"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC01",
+            "TIENDA": "Sucursal Movesa SPS Las Acacias",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "58"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "OWHS_ZONA": "CSO1",
+            "UND": "54"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC02",
+            "TIENDA": "Sucursal Movesa Comayagua",
+            "OWHS_ZONA": "CSO1",
+            "UND": "43"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "OWHS_ZONA": "CSO2",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC04",
+            "TIENDA": "Sucursal MOVESA TGU Santa FE",
+            "OWHS_ZONA": "CSO2",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "35"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC07",
+            "TIENDA": "Sucursal MOVESA Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "OWHS_ZONA": "SUR",
+            "UND": "24"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC08",
+            "TIENDA": "Sucursal Movesa San Lorenzo",
+            "OWHS_ZONA": "SUR",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC09",
+            "TIENDA": "Sucursal TELA Altantida",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "2"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC10",
+            "TIENDA": "Sucursal MOVESA La Entrada",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "OWHS_ZONA": "CSO1",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC11",
+            "TIENDA": "Sucursal Movesa Juticalpa",
+            "OWHS_ZONA": "CSO1",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "OWHS_ZONA": "CSO2",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC12",
+            "TIENDA": "Sucursal Movesa Danli",
+            "OWHS_ZONA": "CSO2",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC13",
+            "TIENDA": "Sucursal Movesa Choloma",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC14",
+            "TIENDA": "Sucursal Movesa Gracias",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "OWHS_ZONA": "CSO2",
+            "UND": "39"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC15",
+            "TIENDA": "Sucursal MOVESA TGU MIRAMONTES",
+            "OWHS_ZONA": "CSO2",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC16",
+            "TIENDA": "Sucursal Movesa San Juan",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC17",
+            "TIENDA": "Sucursal Movesa Tocoa",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC18",
+            "TIENDA": "Sucursal Movesa Progreso",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "OWHS_ZONA": "CSO1",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC19",
+            "TIENDA": "Sucursal Movesa Siguatepeque",
+            "OWHS_ZONA": "CSO1",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC20",
+            "TIENDA": "Sucursal Movesa KTM",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC21",
+            "TIENDA": "Sucursal Movesa Santa Barbara",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "26"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC22",
+            "TIENDA": "Sucursal Movesa Peña Blanca",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "18"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC23",
+            "TIENDA": "Sucursal Movesa Olanchito",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC24",
+            "TIENDA": "Sucursal Movesa Saba",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "OWHS_ZONA": "CSO1",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC25",
+            "TIENDA": "Sucursal Movesa Catacamas",
+            "OWHS_ZONA": "CSO1",
+            "UND": "17"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "29"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC26",
+            "TIENDA": "Sucursal Movesa Villanueva",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "OWHS_ZONA": "CSO1",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC30",
+            "TIENDA": "Sucursal Movesa Talanga",
+            "OWHS_ZONA": "CSO1",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC31",
+            "TIENDA": "Sucursal Movesa Roatan",
+            "OWHS_ZONA": "LITORAL",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "OWHS_ZONA": "CSO1",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC32",
+            "TIENDA": "Sucursal Movesa La Esperanza",
+            "OWHS_ZONA": "CSO1",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "23"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC33",
+            "TIENDA": "Sucursal Movesa Santa Rosa de Copan",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC34",
+            "TIENDA": "Sucursal Movesa El Negrito",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "33"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC35",
+            "TIENDA": "Sucursal Movesa YORO, YORO",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "20"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC36",
+            "TIENDA": "Sucursal Movesa San Marcos Ocotepeque",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "28"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "OWHS_ZONA": "CSO2",
+            "UND": "5"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC37",
+            "TIENDA": "Sucursal Movesa Metromall",
+            "OWHS_ZONA": "CSO2",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "OWHS_ZONA": "CSO2",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC38",
+            "TIENDA": "Sucursal Movesa El Paraiso, El Paraiso",
+            "OWHS_ZONA": "CSO2",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "OWHS_ZONA": "CSO2",
+            "UND": "32"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC39",
+            "TIENDA": "Sucursal Movesa Trojes, El Paraiso",
+            "OWHS_ZONA": "CSO2",
+            "UND": "15"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "OWHS_ZONA": "CSO2",
+            "UND": "30"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC40",
+            "TIENDA": "Sucursal Movesa Suyapa",
+            "OWHS_ZONA": "CSO2",
+            "UND": "25"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC41",
+            "TIENDA": "Sucursal Movesa Cucuyagua",
+            "OWHS_ZONA": "OCCIDENTE",
+            "UND": "8"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "16"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC42",
+            "TIENDA": "Sucursal Movesa Morazan Yoro",
+            "OWHS_ZONA": "NORTE1",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "OWHS_ZONA": "CSO2",
+            "UND": "1"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC43",
+            "TIENDA": "Sucursal Movesa Kennedy TGA",
+            "OWHS_ZONA": "CSO2",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "OWHS_ZONA": "CSO2",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC44",
+            "TIENDA": "Sucursal Movesa Danli HERO",
+            "OWHS_ZONA": "CSO2",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "4"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC45",
+            "TIENDA": "Sucursal Movesa Monjaras Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC46",
+            "TIENDA": "Sucursal Movesa San Marcos de Colon Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC47",
+            "TIENDA": "Sucursal Movesa El Triunfo Choluteca",
+            "OWHS_ZONA": "SUR",
+            "UND": "9"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "OWHS_ZONA": "SUR",
+            "UND": "13"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC48",
+            "TIENDA": "Sucursal Movesa La Paz, La Paz",
+            "OWHS_ZONA": "SUR",
+            "UND": "6"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC49",
+            "TIENDA": "Sucursal Movesa Marcala",
+            "OWHS_ZONA": "SUR",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "7"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC50",
+            "TIENDA": "Sucursal Movesa Cuyamel Cortes",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "12"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC51",
+            "TIENDA": "Sucursal Movesa Omoa Cortes",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC52",
+            "TIENDA": "Sucursal Movesa Santa Cruz Yojoa",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2025",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "3"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC53",
+            "TIENDA": "Sucursal Movesa Progreso #2",
+            "OWHS_ZONA": "NORTE2",
+            "UND": "14"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC54",
+            "TIENDA": "Sucursal Movesa Comayagua #2",
+            "OWHS_ZONA": "CSO1",
+            "UND": "22"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC55",
+            "TIENDA": "Sucursal Movesa MegaMall, SPS",
+            "OWHS_ZONA": "CSO1",
+            "UND": "11"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC56",
+            "TIENDA": "Sucursal Movesa Town Center, SPS",
+            "OWHS_ZONA": "CSO1",
+            "UND": "10"
+        },
+        {
+            "ANIO": "2026",
+            "SUC_CODE": "SUC57",
+            "TIENDA": "Sucursal Movesa Siguatepeque HERO",
+            "OWHS_ZONA": "CSO1",
+            "UND": "5"
+        }
+    ],
+    "zona_sp": {
+        "SUC54": "CSO1",
+        "SUC57": "CSO1",
+        "SUC02": "CSO1",
+        "SUC32": "CSO1",
+        "SUC19": "CSO1",
+        "SUC11": "CSO1",
+        "SUC25": "CSO1",
+        "SUC30": "CSO1",
+        "SUC44": "CSO2",
+        "SUC40": "CSO2",
+        "SUC15": "CSO2",
+        "SUC04": "CSO2",
+        "SUC37": "CSO2",
+        "SUC12": "CSO2",
+        "SUC38": "CSO2",
+        "SUC39": "CSO2",
+        "SUC43": "CSO2",
+        "SUC31": "LITORAL",
+        "RLCB01": "LITORAL",
+        "SUC09": "LITORAL",
+        "SUC17": "LITORAL",
+        "SUC23": "LITORAL",
+        "SUC24": "LITORAL",
+        "SUC16": "LITORAL",
+        "SUC52": "NORTE1",
+        "SUC53": "NORTE1",
+        "SUC18": "NORTE1",
+        "SUC35": "NORTE1",
+        "SUC42": "NORTE1",
+        "SUC34": "NORTE1",
+        "SUC22": "NORTE1",
+        "ADMON": "NORTE2",
+        "SUC55": "NORTE2",
+        "SUC56": "NORTE2",
+        "SUC50": "NORTE2",
+        "SUC51": "NORTE2",
+        "RSPS01": "NORTE2",
+        "SUC01": "NORTE2",
+        "SUC13": "NORTE2",
+        "SUC26": "NORTE2",
+        "SUC20": "NORTE2",
+        "SUC33": "OCCIDENTE",
+        "SUC10": "OCCIDENTE",
+        "SUC36": "OCCIDENTE",
+        "SUC14": "OCCIDENTE",
+        "SUC41": "OCCIDENTE",
+        "SUC21": "OCCIDENTE",
+        "SUC46": "SUR",
+        "SUC48": "SUR",
+        "SUC49": "SUR",
+        "SUC07": "SUR",
+        "SUC08": "SUR",
+        "SUC47": "SUR",
+        "SUC45": "SUR"
+    }
+}

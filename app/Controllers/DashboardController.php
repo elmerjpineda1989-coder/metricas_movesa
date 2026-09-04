@@ -87,9 +87,13 @@ class DashboardController extends Controller {
 
         // Construir mapa rápido SUC_CODE → metas para reutilizarlo después del loop de ventas.
         $goalsMap = [];
+        // Códigos no-tienda (administrativos / bodegas) que NO deben entrar a las métricas.
+        $excluirNoTienda = ['ADMON', 'SUC00', 'CORPORATIVO', 'CEDIS'];
         foreach ($goalsRaw as $g) {
             $s = trim($g['SUC_CODE'] ?? '');
             if (!$s) continue;
+            $sU = strtoupper($s);
+            if (in_array($sU, $excluirNoTienda, true) || strpos($sU, 'DCR') === 0) continue;
             $goalsMap[$s] = [
                 'zona'          => $g['SUC_ZONA']        ?? '',
                 'nombre'        => $g['SUC_DESCRIPCION'] ?? $s,

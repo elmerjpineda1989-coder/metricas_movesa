@@ -64,6 +64,9 @@ class SalesRepository
                 AND (T0.MODELO = :model OR :model2 = 'TODOS')
                 AND (LTRIM(RTRIM(T0.REGION)) COLLATE SQL_Latin1_General_CP850_CI_AS = :region OR :region2 = 'TODAS')
                 AND T0.CANAL IN ('CD','TELEVENTAS')
+                -- Excluir códigos no-tienda (administrativos / bodegas) de todos los indicadores de venta
+                AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
+                AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
         ";
 
         $stmt = $this->db->prepare($sql);
@@ -107,6 +110,8 @@ class SalesRepository
                 FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS T0
                 LEFT JOIN MOVESA..OWHS AS T7 ON T7.WhsCode = T0.SUC_CODE COLLATE SQL_Latin1_General_CP850_CI_AS
                 WHERE T0.CANAL IN ('CD','TELEVENTAS')
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
                   AND T0.DOCDATE >= DATEADD(MONTH, -24, GETDATE())
                   AND T7.U_ZONA IS NOT NULL
                   AND LTRIM(RTRIM(T7.U_ZONA)) <> ''
@@ -126,6 +131,8 @@ class SalesRepository
                 SELECT DISTINCT T0.MODELO AS MODELO
                 FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS T0
                 WHERE T0.CANAL IN ('CD','TELEVENTAS')
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
                   AND T0.DOCDATE >= DATEADD(MONTH, -24, GETDATE())
                   AND T0.MODELO IS NOT NULL
                   AND LTRIM(RTRIM(T0.MODELO)) <> ''
@@ -146,6 +153,8 @@ class SalesRepository
                 SELECT DISTINCT LTRIM(RTRIM(T0.REGION)) AS REGION
                 FROM MOVESA..PT_VW_GENERAL_VENTAS_MOTOS AS T0
                 WHERE T0.CANAL IN ('CD','TELEVENTAS')
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
+                  AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
                   AND T0.DOCDATE >= DATEADD(MONTH, -24, GETDATE())
                   AND T0.REGION IS NOT NULL
                   AND LTRIM(RTRIM(T0.REGION)) <> ''
@@ -209,6 +218,8 @@ class SalesRepository
             WHERE
                 T0.DOCDATE BETWEEN CONVERT(DATE, :start, 120) AND CONVERT(DATE, :end, 120)
                 AND T0.CANAL IN ('CD','TELEVENTAS')
+                AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT LIKE 'DCR%'
+                AND UPPER(LTRIM(RTRIM(T0.SUC_CODE))) NOT IN ('ADMON','SUC00','CORPORATIVO','CEDIS')
             GROUP BY T0.VENDEDOR, T4.NOMBRE, T0.SUC_CODE
         ";
         try {

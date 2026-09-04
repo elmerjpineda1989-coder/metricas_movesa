@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUERREROS NOL — Batalla Diaria</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --line:#e6e9ef; --line2:#eef1f6;
+  --txt:#1e2530; --muted:#7a8699; --soft:#9aa5b5;
+  --accent:#b91c1c; --accent-soft:#fbe9ea;
+  --win:#e8a300; --win-soft:#fff7e6; --win-line:#f2cf7a;
+  --ok:#16a34a; --ok-soft:#e9f7ee; --no:#dc2626; --no-soft:#fdecec;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--txt);min-height:100vh;
+  background:var(--bg);padding:22px;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:1200px;margin:0 auto}
+
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:20px 24px;box-shadow:0 1px 2px rgba(20,30,50,.03);}
+.crest{width:52px;height:52px;border-radius:14px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:28px}
+.tt h1{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(22px,3.2vw,30px);letter-spacing:-.5px;line-height:1}
+.tt .sub{color:var(--muted);font-size:13px;font-weight:500;margin-top:5px}
+.spacer{flex:1}
+.live{display:flex;align-items:center;gap:8px;background:var(--ok-soft);border:1px solid #cfeeda;
+  color:#12813c;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:700}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:p 1.8s infinite}
+.live.off{background:var(--no-soft);border-color:#f6cccc;color:#b91c1c}
+.live.off .dot{background:var(--no);animation:none}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(22,163,74,.4)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+.upd{color:var(--soft);font-size:11px;text-align:right}
+.upd b{color:var(--txt);font-weight:600}
+.gear{background:var(--card);border:1px solid var(--line);color:var(--muted);width:40px;height:40px;border-radius:11px;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center;transition:.15s}
+.gear:hover{background:var(--bg);color:var(--txt);transform:rotate(35deg)}
+
+.err{display:none;background:var(--no-soft);border:1px solid #f6cccc;color:#b91c1c;border-radius:12px;padding:12px 16px;font-size:13px;margin:16px 0;font-weight:500}
+.err.show{display:block}
+
+.daybar{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0 6px;flex-wrap:wrap}
+.daybtn{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:11px;
+  padding:9px 15px;font-family:'Manrope',sans-serif;font-weight:600;cursor:pointer;font-size:14px;transition:.15s;box-shadow:0 1px 2px rgba(20,30,50,.03)}
+.daybtn:hover{background:var(--accent-soft);border-color:#d7d9fb;color:var(--accent)}
+.daybtn:disabled{opacity:.4;cursor:default;background:var(--card)}
+.daynow{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(16px,2.4vw,21px);color:var(--txt);text-align:center;min-width:240px;letter-spacing:-.3px}
+.dayinput{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:9px 11px;font-size:13px;font-family:inherit}
+
+.frase{text-align:center;font-family:'Manrope',sans-serif;color:var(--accent);font-weight:600;font-size:clamp(14px,1.8vw,17px);margin:14px 0 4px}
+
+.section-h{display:flex;align-items:center;gap:10px;margin:28px 2px 14px;font-family:'Manrope',sans-serif;font-size:14px;font-weight:800;letter-spacing:.2px;color:var(--accent);text-transform:uppercase}
+.section-h::after{content:"";flex:1;height:1px;background:var(--line)}
+
+.champ{display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  background:var(--win-soft);border:1px solid var(--win-line);border-radius:16px;padding:18px 22px;margin-bottom:14px}
+.champ .cr{width:56px;height:56px;border-radius:14px;background:#fff;border:1px solid var(--win-line);display:flex;align-items:center;justify-content:center;font-size:30px}
+.champ .lbl{font-family:'Manrope',sans-serif;font-size:11px;letter-spacing:1.5px;color:#b07d00;text-transform:uppercase;font-weight:700}
+.champ .nm{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(19px,2.6vw,26px);line-height:1.15;letter-spacing:-.4px;margin-top:2px}
+.champ .meta{color:var(--muted);font-size:13px;font-weight:500;margin-top:3px}
+.champ .prize{margin-left:auto;text-align:right}
+.champ .prize .p{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(22px,3.2vw,32px);color:var(--win)}
+.champ .prize .ps{font-family:'Manrope',sans-serif;font-size:10px;letter-spacing:1.5px;color:var(--soft);text-transform:uppercase;font-weight:600}
+.champ.none{background:var(--card);border-color:var(--line)}
+.champ.none .cr{background:var(--bg);border-color:var(--line)}
+.champ.none .lbl{color:var(--soft)}
+.champ.none .nm{color:var(--muted);font-weight:700}
+
+.tablecard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(20,30,50,.03)}
+table{width:100%;border-collapse:collapse}
+thead th{background:var(--accent);color:#fff;font-family:'Manrope',sans-serif;font-weight:700;
+  font-size:11px;letter-spacing:.4px;text-transform:uppercase;padding:12px 16px;text-align:left;border-bottom:1px solid var(--accent)}
+thead th.r{text-align:right}
+tbody td{padding:13px 16px;border-top:1px solid var(--line2);font-size:14px;vertical-align:middle}
+tbody tr:first-child td{border-top:none}
+tbody td.r{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr.win{background:var(--win-soft)}
+tbody tr.win td:first-child{box-shadow:inset 3px 0 0 var(--win)}
+.rk{font-family:'Manrope',sans-serif;font-weight:800;font-size:16px;color:var(--soft);width:40px;text-align:center;display:inline-block}
+.rk.g{color:var(--win)}
+.nm2{font-weight:600}.sub2{color:var(--soft);font-size:12px;margin-top:2px}
+.uds{font-family:'Manrope',sans-serif;font-weight:800;font-size:17px}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;font-family:'Manrope',sans-serif}
+.tag.ok{background:var(--ok-soft);color:#12813c;border:1px solid #cfeeda}
+.tag.no{background:var(--no-soft);color:#b91c1c;border:1px solid #f6cccc}
+.tag.win{background:var(--win);color:#fff}
+.pctv{font-family:'Manrope',sans-serif;font-weight:800;font-size:15px}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:26px;box-shadow:0 1px 2px rgba(20,30,50,.03)}
+.panel h3{font-family:'Manrope',sans-serif;font-size:15px;margin-bottom:14px;font-weight:800;letter-spacing:-.2px}
+.rules{list-style:none;counter-reset:c}
+.rules li{position:relative;padding:10px 8px 10px 40px;border-bottom:1px solid var(--line2);font-size:13.5px;line-height:1.55;color:#3a4453}
+.rules li:last-child{border-bottom:none}
+.rules li b{color:var(--txt)}
+.rules li::before{counter-increment:c;content:counter(c);position:absolute;left:4px;top:10px;width:24px;height:24px;border-radius:8px;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;font-family:'Manrope',sans-serif}
+footer{text-align:center;color:var(--soft);font-size:12px;margin:26px 0 8px}
+
+.overlay{position:fixed;inset:0;background:rgba(30,37,48,.35);backdrop-filter:blur(2px);display:none;align-items:center;justify-content:center;z-index:50;padding:18px}
+.overlay.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:520px;width:100%;padding:26px;box-shadow:0 20px 50px rgba(20,30,50,.18)}
+.modal h2{font-family:'Manrope',sans-serif;font-size:18px;font-weight:800;margin-bottom:4px}
+.modal p.hint{color:var(--muted);font-size:12.5px;margin-bottom:18px;line-height:1.5}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.fld input,.fld select{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:11px 12px;font-size:14px;font-family:inherit}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--accent)}
+.btns{display:flex;gap:10px;margin-top:6px}
+.btn{flex:1;border:none;border-radius:11px;padding:12px;font-weight:700;font-size:14px;cursor:pointer;font-family:'Manrope',sans-serif}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:#4338ca}
+.btn.ghost{background:var(--bg);color:var(--txt);border:1px solid var(--line)}
+@media(max-width:720px){thead th:nth-child(3),tbody td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="crest">⚔️</div>
+    <div class="tt">
+      <h1>Guerreros NOL</h1>
+      <div class="sub">Batalla diaria de ventas · 3 al 19 de Septiembre 2026 · Principal · Acacias · Villanueva · Choloma</div>
+    </div>
+    <div class="spacer"></div>
+    <div id="live" class="live"><span class="dot"></span><span id="liveTxt">Conectando…</span></div>
+    <div><div class="upd">Actualizado</div><div class="upd" id="updTime"><b>—</b></div></div>
+    <button class="gear" id="gearBtn" title="Configuración">⚙</button>
+  </header>
+
+  <div id="errBanner" class="err"></div>
+
+  <div class="daybar">
+    <button class="daybtn" id="prevBtn">◀ Día anterior</button>
+    <div class="daynow" id="dayNow">—</div>
+    <button class="daybtn" id="nextBtn">Día siguiente ▶</button>
+    <input class="dayinput" type="date" id="dayInput" min="2026-09-03" max="2026-09-19">
+    <a class="daybtn" id="xlsBtn" href="guerreros_nol_excel.php" style="text-decoration:none;background:#116e3a;border-color:#0e5e32;color:#fff">⬇ Exportar Excel</a>
+  </div>
+
+  <div class="frase" id="frase"></div>
+
+  <div class="section-h">⚔️ Duelo de asesores · Guerrero del día</div>
+  <div id="champAsesor"></div>
+  <div class="tablecard"><table>
+    <thead><tr>
+      <th style="width:40px;">#</th><th>Guerrero</th><th>Tienda</th>
+      <th class="r">Unidades</th><th class="r">Ingresos ($)</th><th class="r">% s/ meta 2</th><th class="r">Acum. (L.)</th><th>Estado</th>
+    </tr></thead>
+    <tbody id="tbAsesores"></tbody>
+  </table></div>
+
+  <div class="section-h">🛡️ Duelo de jefes de tienda · Comandante del día</div>
+  <div id="champJefe"></div>
+  <div class="tablecard"><table>
+    <thead><tr>
+      <th style="width:40px;">#</th><th>Tienda</th>
+      <th class="r">Unidades</th><th class="r">Meta</th><th class="r">Ingresos ($)</th><th class="r">% Cumpl.</th><th class="r">Acum. (L.)</th><th>Estado</th>
+    </tr></thead>
+    <tbody id="tbJefes"></tbody>
+  </table></div>
+
+  <div class="panel">
+    <h3>📜 Reglas de la batalla</h3>
+    <ol class="rules">
+      <li><b>Asesor guerrero del día:</b> mayor venta del día con un <b>mínimo de 2 unidades</b>. Gana <b>L. 500</b>.</li>
+      <li><b>Jefe comandante del día:</b> mejor <b>% de cumplimiento</b> sobre su meta mínima diaria (Principal 3 · Acacias 3 · Villanueva 2 · Choloma 2). Gana <b>L. 500</b>.</li>
+      <li><b>Desempate:</b> 1) más unidades · 2) mayores ingresos del día · 3) mayor número de cotizaciones del día.</li>
+      <li><b>Vigencia:</b> del <b>3 al 19 de Septiembre 2026</b>. Premio diario · histórico y acumulado desde el 3 de Sep.</li>
+      <li>Cumplimiento medido sobre <b>unidades totales (crédito + contado)</b>, canal CD/TELEVENTAS.</li>
+    </ol>
+    <div style="margin-top:12px;color:var(--muted);font-size:12px;">
+      Nota: el desempate por <b>cotizaciones</b> no está disponible por asesor/día en la fuente de ventas; hoy se desempata por unidades → ingresos. Si tienes una fuente de cotizaciones diarias, se integra.
+    </div>
+  </div>
+
+  <footer>Guerreros NOL · Gerencia Comercial NOL · Batalla diaria · <span id="footUpd">—</span></footer>
+</div>
+
+<!-- SETTINGS -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <h2>Configuración</h2>
+    <p class="hint">El portal ya viene conectado al endpoint <code>guerreros_nol_datos.php</code> de tu app metricas. Ajusta la URL o el refresco si lo necesitas.</p>
+    <div class="fld"><label>URL del endpoint JSON</label><input id="cfgUrl" type="text" placeholder="http://localhost/metricas/guerreros_nol_datos.php"></div>
+    <div class="fld"><label>Refresco automático</label>
+      <select id="cfgInterval">
+        <option value="0">Sin auto-refresco</option>
+        <option value="30">Cada 30 segundos</option>
+        <option value="60">Cada 1 minuto</option>
+        <option value="300" selected>Cada 5 minutos</option>
+      </select>
+    </div>
+    <div class="btns"><button class="btn ghost" id="closeBtn">Cerrar</button><button class="btn primary" id="saveBtn">Guardar</button></div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   GUERREROS NOL — Portal batalla diaria (configurable)
+   ============================================================ */
+const TIENDAS = [
+  { suc:"RSPS01", nombre:"Principal 3ra Ave", meta:3 },
+  { suc:"SUC01",  nombre:"Acacias",           meta:3 },
+  { suc:"SUC26",  nombre:"Villanueva",        meta:2 },
+  { suc:"SUC13",  nombre:"Choloma",           meta:2 },
+];
+const TMAP = Object.fromEntries(TIENDAS.map(t=>[t.suc,t]));
+const META_ASESOR = 2, PREMIO = 500;
+const FECHA_INI = "2026-09-03", FECHA_FIN = "2026-09-19";
+
+const DEFAULTS = { url:"http://localhost/metricas/guerreros_nol_datos.php", interval:300 };
+const LS_KEY = "guerreros_nol_cfg";
+let cfg = (()=>{ try{ return Object.assign({},DEFAULTS,JSON.parse(localStorage.getItem(LS_KEY)||"{}")); }catch(e){ return Object.assign({},DEFAULTS); } })();
+let timer = null;
+
+const DIAS  = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+const MESES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const FRASES = [
+  'Hoy no se vende: hoy se conquista.',
+  'El acero se prueba en la batalla, el guerrero en la venta.',
+  'Cada unidad es un paso hacia la gloria.',
+  'Los débiles esperan la oportunidad; los guerreros la crean.',
+  'La meta es solo el punto de partida del campeón.',
+  'Que tu esfuerzo de hoy sea la leyenda de mañana.',
+  'Sangre, sudor y ventas: así se gana el trono.',
+];
+const $ = id => document.getElementById(id);
+
+function fmt(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function parseISO(iso){ const p=iso.split('-'); return new Date(+p[0],+p[1]-1,+p[2]); }
+function shiftDay(iso,n){ const d=parseISO(iso); d.setDate(d.getDate()+n); return fmt(d); }
+function clampDia(iso){ if(iso<FECHA_INI) return FECHA_INI; if(iso>FECHA_FIN) return FECHA_FIN; return iso; }
+function diaLargo(iso){ const d=parseISO(iso); const p=iso.split('-'); return DIAS[d.getDay()]+' '+p[2]+' de '+MESES[d.getMonth()]; }
+function money(x){ return '$'+Math.round(x||0).toLocaleString('es-HN'); }
+function dayIndex(iso){ const d=parseISO(iso); const start=new Date(d.getFullYear(),0,0); return Math.floor((d-start)/86400000); }
+
+let dia = clampDia(fmt(new Date()));
+
+/* ---------- Datos ---------- */
+async function refresh(){
+  try{
+    const res = await fetch(cfg.url + '?dia=' + encodeURIComponent(dia), {cache:"no-store"});
+    const data = await res.json();
+    if(!data || data.ok === false) throw new Error((data && data.error) || "Respuesta inválida");
+    render(data);
+    setLive(true,"BD en vivo");
+    showErr("");
+  }catch(e){
+    setLive(false,"Sin conexión");
+    render(null);
+    showErr("No se pudo leer el endpoint: "+e.message+" — Revisa la URL en ⚙, que el servidor esté arriba y la BD responda.");
+  }
+}
+function setLive(on,txt){ const el=$("live"); el.className="live"+(on?"":" off"); $("liveTxt").textContent=txt; }
+function showErr(m){ const b=$("errBanner"); if(m){ b.textContent="⚠ "+m; b.classList.add("show"); } else b.classList.remove("show"); }
+
+/* ---------- Render ---------- */
+function render(data){
+  $("dayNow").textContent = diaLargo(dia);
+  $("dayInput").value = dia;
+  $("prevBtn").disabled = (dia <= FECHA_INI);
+  $("nextBtn").disabled = (dia >= FECHA_FIN);
+  $("frase").textContent = "“" + FRASES[dayIndex(dia) % FRASES.length] + "”";
+  const stamp = data ? data.actualizado : "—";
+  $("updTime").innerHTML = "<b>"+stamp+"</b>"; $("footUpd").textContent = "Actualizado " + stamp;
+
+  // ----- Asesores -----
+  let asesores = (data && data.asesores) ? data.asesores.slice() : [];
+  asesores.forEach(a=>{ a.uds=+a.uds||0; a.ingresos=+a.ingresos||0; a.acumulado=+a.acumulado||0;
+    a.tienda = (TMAP[a.suc]?TMAP[a.suc].nombre:a.suc); a.pct = Math.round(a.uds/META_ASESOR*100); a.ok = a.uds>=META_ASESOR; });
+  asesores.sort((x,y)=> (y.uds-x.uds) || (y.ingresos-x.ingresos));
+  const winA = (asesores.length && asesores[0].ok) ? asesores[0] : null;
+
+  $("champAsesor").innerHTML = winA
+    ? `<div class="champ"><div class="cr">👑</div><div>
+         <div class="lbl">Guerrero del día</div><div class="nm">${esc(winA.nombre)}</div>
+         <div class="meta">${esc(winA.tienda)} · ${esc(winA.cod)} · ${winA.uds} unidades · ${money(winA.ingresos)}</div></div>
+         <div class="prize"><div class="p">L. ${PREMIO.toLocaleString('es-HN')}</div><div class="ps">Premio del día</div></div></div>`
+    : `<div class="champ none"><div class="cr">🛡️</div><div><div class="lbl">Guerrero del día</div>
+         <div class="nm">Aún sin ganador — se requieren mínimo ${META_ASESOR} unidades</div></div></div>`;
+
+  const tbA = $("tbAsesores"); tbA.innerHTML="";
+  if(!asesores.length){
+    tbA.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:34px;">Sin asesores registrados</td></tr>`;
+  } else asesores.forEach((a,i)=>{
+    const w = (i===0 && a.ok);
+    const est = w ? `<span class="tag win">👑 L.${PREMIO}</span>`
+                  : (a.ok ? `<span class="tag ok">✓ Habilitado</span>` : `<span class="tag no">Falta ${Math.max(0,META_ASESOR-a.uds)} und</span>`);
+    tbA.insertAdjacentHTML('beforeend', `<tr class="${w?'win':''}">
+      <td><span class="rk ${w?'g':''}">${i+1}</span></td>
+      <td><div class="nm2">${w?'👑 ':''}${esc(a.nombre)}</div><div class="sub2">${esc(a.cod)}</div></td>
+      <td>${esc(a.tienda)}</td>
+      <td class="r"><span class="uds">${a.uds}</span></td>
+      <td class="r">${money(a.ingresos)}</td>
+      <td class="r"><span class="pctv" style="color:${a.ok?'#16a34a':'#dc2626'}">${a.pct}%</span></td>
+      <td class="r"><b>L. ${(a.acumulado||0).toLocaleString('es-HN')}</b></td>
+      <td>${est}</td></tr>`);
+  });
+
+  // ----- Jefes / Tiendas -----
+  const vmap = {};
+  if(data && data.tiendas) data.tiendas.forEach(t=> vmap[t.suc]={uds:+t.uds||0, ingresos:+t.ingresos||0});
+  const acmap = {};
+  if(data && data.tiendas) data.tiendas.forEach(t=> acmap[t.suc]=+t.acumulado||0);
+  let jefes = TIENDAS.map(t=>{ const v=vmap[t.suc]||{uds:0,ingresos:0};
+    return {suc:t.suc, nombre:t.nombre, meta:t.meta, uds:v.uds, ingresos:v.ingresos, acumulado:acmap[t.suc]||0,
+            pct:Math.round(v.uds/t.meta*100), ok:v.uds>=t.meta}; });
+  jefes.sort((x,y)=> (y.pct-x.pct) || (y.uds-x.uds) || (y.ingresos-x.ingresos));
+  const winJ = (jefes.length && jefes[0].ok) ? jefes[0] : null;
+
+  $("champJefe").innerHTML = winJ
+    ? `<div class="champ"><div class="cr">🏆</div><div>
+         <div class="lbl">Comandante del día</div><div class="nm">${esc(winJ.nombre)}</div>
+         <div class="meta">${winJ.uds}/${winJ.meta} unidades · ${winJ.pct}% · ${money(winJ.ingresos)}</div></div>
+         <div class="prize"><div class="p">L. ${PREMIO.toLocaleString('es-HN')}</div><div class="ps">Premio del día</div></div></div>`
+    : `<div class="champ none"><div class="cr">🛡️</div><div><div class="lbl">Comandante del día</div>
+         <div class="nm">Aún sin ganador — ninguna tienda alcanzó su meta mínima</div></div></div>`;
+
+  const tbJ = $("tbJefes"); tbJ.innerHTML="";
+  jefes.forEach((t,i)=>{
+    const w = (i===0 && t.ok);
+    const est = w ? `<span class="tag win">🏆 L.${PREMIO}</span>`
+                  : (t.ok ? `<span class="tag ok">✓ Meta cumplida</span>` : `<span class="tag no">Falta ${Math.max(0,t.meta-t.uds)} und</span>`);
+    tbJ.insertAdjacentHTML('beforeend', `<tr class="${w?'win':''}">
+      <td><span class="rk ${w?'g':''}">${i+1}</span></td>
+      <td><div class="nm2">${w?'🏆 ':''}${esc(t.nombre)}</div><div class="sub2">${esc(t.suc)}</div></td>
+      <td class="r"><span class="uds">${t.uds}</span></td>
+      <td class="r">${t.meta}</td>
+      <td class="r">${money(t.ingresos)}</td>
+      <td class="r"><span class="pctv" style="color:${t.ok?'#16a34a':'#dc2626'}">${t.pct}%</span></td>
+      <td class="r"><b>L. ${(t.acumulado||0).toLocaleString('es-HN')}</b></td>
+      <td>${est}</td></tr>`);
+  });
+}
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+/* ---------- Navegación de día ---------- */
+function setDia(d){ dia = clampDia(d); refresh(); }
+$("prevBtn").onclick = ()=> setDia(shiftDay(dia,-1));
+$("nextBtn").onclick = ()=> setDia(shiftDay(dia, 1));
+$("dayInput").onchange = e => setDia(e.target.value);
+
+/* ---------- Auto-refresco ---------- */
+function startTimer(){ if(timer) clearInterval(timer); const s=+cfg.interval; if(s>0) timer=setInterval(refresh, s*1000); }
+
+/* ---------- Settings ---------- */
+$("gearBtn").onclick = ()=>{ $("cfgUrl").value=cfg.url; $("cfgInterval").value=String(cfg.interval); $("overlay").classList.add("show"); };
+$("closeBtn").onclick = ()=> $("overlay").classList.remove("show");
+$("overlay").onclick = e=>{ if(e.target===$("overlay")) $("overlay").classList.remove("show"); };
+$("saveBtn").onclick = ()=>{ cfg.url=$("cfgUrl").value.trim(); cfg.interval=+$("cfgInterval").value;
+  localStorage.setItem(LS_KEY, JSON.stringify(cfg)); $("overlay").classList.remove("show"); startTimer(); refresh(); };
+
+/* ---------- Inicio ---------- */
+render(null);
+refresh();
+startTimer();
+</script>
+</body>
+</html>
