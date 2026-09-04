@@ -76,20 +76,20 @@ echo.
 echo Sincronizando a produccion:
 echo   %PROD%
 echo.
-if not exist "%PROD%\" (
-    echo [ADVERTENCIA] No se alcanza la ruta de produccion. Verifica red/permisos ^(c$^).
-    goto :abrir
-)
-
+echo (Si Windows pide credenciales para la ruta de red, autorizalas.)
+echo.
 robocopy "%LOCAL%" "%PROD%" /E ^
   /XD ".git" ".memory" ".claude" ^
   /XF "*.pptx" "*.potx" "*.docx" "*.dotx" "*.xlsx" "*.xlsm" "*.xltx" "*.xls" "*.pdf" "*.jpg" "*.jpeg" "*.png" "*.gif" "~$*" "*.log" "commit-metricas.bat" ^
-  /R:1 /W:2 /NFL /NDL /NJH /NJS /NP
-
-if %errorlevel% geq 8 (
-    echo [ADVERTENCIA] robocopy reporto errores al copiar a produccion.
+  /R:2 /W:3 /NFL /NDL /NP
+set RC=%errorlevel%
+echo.
+if %RC% geq 8 (
+    echo [ERROR] robocopy no pudo copiar todo a produccion ^(codigo %RC%^).
+    echo         Verifica el acceso a: %PROD%
+    echo         El recurso c$ requiere permisos de administrador sobre 192.168.1.70.
 ) else (
-    echo [OK] Archivos sincronizados a produccion.
+    echo [OK] Produccion sincronizada ^(codigo robocopy %RC%^).
 )
 
 :abrir
