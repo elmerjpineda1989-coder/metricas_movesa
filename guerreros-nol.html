@@ -182,7 +182,7 @@ footer{text-align:center;color:var(--soft);font-size:12px;margin:26px 0 8px}
   <div class="modal">
     <h2>Configuración</h2>
     <p class="hint">El portal ya viene conectado al endpoint <code>guerreros_nol_datos.php</code> de tu app metricas. Ajusta la URL o el refresco si lo necesitas.</p>
-    <div class="fld"><label>URL del endpoint JSON</label><input id="cfgUrl" type="text" placeholder="http://localhost/metricas/guerreros_nol_datos.php"></div>
+    <div class="fld"><label>URL del endpoint JSON</label><input id="cfgUrl" type="text" placeholder="guerreros_nol_datos.php"></div>
     <div class="fld"><label>Refresco automático</label>
       <select id="cfgInterval">
         <option value="0">Sin auto-refresco</option>
@@ -209,7 +209,7 @@ const TMAP = Object.fromEntries(TIENDAS.map(t=>[t.suc,t]));
 const META_ASESOR = 2, PREMIO = 500;
 const FECHA_INI = "2026-09-03", FECHA_FIN = "2026-09-19";
 
-const DEFAULTS = { url:"http://localhost/metricas/guerreros_nol_datos.php", interval:300 };
+const DEFAULTS = { url:"guerreros_nol_datos.php", interval:300 };
 const LS_KEY = "guerreros_nol_cfg";
 let cfg = (()=>{ try{ return Object.assign({},DEFAULTS,JSON.parse(localStorage.getItem(LS_KEY)||"{}")); }catch(e){ return Object.assign({},DEFAULTS); } })();
 let timer = null;

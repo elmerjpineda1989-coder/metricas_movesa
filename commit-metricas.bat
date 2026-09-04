@@ -2,17 +2,18 @@
 :: ============================================================
 :: commit-metricas.bat
 :: Git add + commit con timestamp + push origin main
-:: y despliegue de los archivos con cambios a PRODUCCION.
+:: y SINCRONIZACION de archivos a PRODUCCION (robocopy).
 :: Proyecto: C:\xampp\htdocs\metricas
 :: ============================================================
 
-:: ---- Configuracion de produccion (editar aqui si cambia) ----
+:: ---- Configuracion (editar aqui si cambia) ----
+set "LOCAL=C:\xampp\htdocs\metricas"
 set "PROD=\\192.168.1.70\c$\xampp\htdocs\metricas"
 set "PRODURL=https://www.web.grupomovesa.com/metricas"
 
-cd /d C:\xampp\htdocs\metricas
+cd /d %LOCAL%
 
-:: Verificar que hay cambios
+:: Verificar acceso al repositorio
 git status --short > nul 2>&1
 if %errorlevel% neq 0 (
     echo [ERROR] No se pudo acceder al repositorio git.
@@ -23,16 +24,15 @@ if %errorlevel% neq 0 (
 :: Verificar si hay algo que commitear
 git status --short | findstr /r "." > nul 2>&1
 if %errorlevel% neq 0 (
-    echo [INFO] No hay cambios pendientes para commitear.
-    pause
-    exit /b 0
+    echo [INFO] No hay cambios en git. Se sincroniza produccion de todos modos.
+    goto :deploy
 )
 
-:: Generar timestamp
+:: Timestamp
 for /f "tokens=1-5 delims=/ " %%a in ('date /t') do set FECHA=%%c-%%b-%%a
 for /f "tokens=1-2 delims=: " %%a in ('time /t') do set HORA=%%a:%%b
 
-:: Stage todo
+:: Stage
 git add .
 if %errorlevel% neq 0 (
     echo [ERROR] Fallo en git add .
@@ -40,10 +40,10 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-:: Contar archivos modificados
+:: Contar archivos
 for /f %%c in ('git diff --name-only --cached ^| find /c /v ""') do set NFILES=%%c
 
-:: Commit con mensaje automatico
+:: Commit
 set MSG=update: %FECHA% %HORA% - %NFILES% archivo(s) modificado(s)
 echo.
 echo Commiteando: %MSG%
@@ -55,7 +55,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-:: Push (si falla, avisa pero continua con el despliegue a produccion)
+:: Push (si falla, avisa pero continua con el despliegue)
 echo.
 echo Haciendo push a origin main...
 git push origin main
@@ -65,25 +65,37 @@ if %errorlevel% neq 0 (
     echo [OK] Push a origin main completado.
 )
 
+:deploy
 :: ============================================================
-:: Despliegue a PRODUCCION: copiar solo los archivos con cambios
-:: del ultimo commit, manteniendo la estructura de carpetas.
+:: Sincronizar a PRODUCCION con robocopy.
+::  - Copia solo lo que cambio (robocopy omite lo identico)
+::  - /E incluye subcarpetas (app, public, sql)
+::  - Excluye .git / memoria / documentos e imagenes pesados
 :: ============================================================
 echo.
-echo Copiando archivos con cambios a produccion:
+echo Sincronizando a produccion:
 echo   %PROD%
 echo.
 if not exist "%PROD%\" (
-    echo [ADVERTENCIA] No se alcanza la ruta de produccion. Verifica la red/permisos.
+    echo [ADVERTENCIA] No se alcanza la ruta de produccion. Verifica red/permisos ^(c$^).
     goto :abrir
 )
 
-for /f "tokens=1,* delims=	 " %%a in ('git diff-tree --no-commit-id --name-status -r HEAD') do call :copyfile "%%a" "%%b"
+robocopy "%LOCAL%" "%PROD%" /E ^
+  /XD ".git" ".memory" ".claude" ^
+  /XF "*.pptx" "*.potx" "*.docx" "*.dotx" "*.xlsx" "*.xlsm" "*.xltx" "*.xls" "*.pdf" "*.jpg" "*.jpeg" "*.png" "*.gif" "~$*" "*.log" "commit-metricas.bat" ^
+  /R:1 /W:2 /NFL /NDL /NJH /NJS /NP
+
+if %errorlevel% geq 8 (
+    echo [ADVERTENCIA] robocopy reporto errores al copiar a produccion.
+) else (
+    echo [OK] Archivos sincronizados a produccion.
+)
 
 :abrir
-:: Abrir la URL de produccion para verificar lo subido
+:: Abrir produccion para verificar
 echo.
-echo Abriendo produccion para verificar: %PRODURL%
+echo Abriendo produccion: %PRODURL%
 start "" "%PRODURL%"
 
 echo.
@@ -93,25 +105,3 @@ git log --oneline -3
 echo.
 pause
 exit /b 0
-
-:: ------------------------------------------------------------
-:: Subrutina: copia/borra un archivo en produccion
-::   %1 = estado git (A/M/D...)   %2 = ruta relativa
-:: ------------------------------------------------------------
-:copyfile
-setlocal enabledelayedexpansion
-set "ST=%~1"
-set "REL=%~2"
-set "REL=!REL:/=\!"
-set "DEST=%PROD%\!REL!"
-if /I "!ST:~0,1!"=="D" (
-    if exist "!DEST!" del /f /q "!DEST!"
-    echo   [DEL] !REL!
-    endlocal & goto :eof
-)
-:: Crear carpeta destino si no existe
-for %%D in ("!DEST!") do set "DDIR=%%~dpD"
-if not exist "!DDIR!" mkdir "!DDIR!" 2>nul
-copy /Y "!REL!" "!DEST!" >nul
-if errorlevel 1 (echo   [ERR] !REL!) else (echo   [OK ] !REL!)
-endlocal & goto :eof
