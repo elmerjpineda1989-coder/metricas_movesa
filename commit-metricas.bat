@@ -81,7 +81,7 @@ echo.
 robocopy "%LOCAL%" "%PROD%" /E ^
   /XD ".git" ".memory" ".claude" ^
   /XF "*.pptx" "*.potx" "*.docx" "*.dotx" "*.xlsx" "*.xlsm" "*.xltx" "*.xls" "*.pdf" "*.jpg" "*.jpeg" "*.png" "*.gif" "~$*" "*.log" "commit-metricas.bat" ^
-  /R:2 /W:3 /NFL /NDL /NP
+  /R:1 /W:2 /NP /TEE
 set RC=%errorlevel%
 echo.
 if %RC% geq 8 (

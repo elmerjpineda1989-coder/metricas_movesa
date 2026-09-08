@@ -1,0 +1,943 @@
+{
+"track": [
+"TODOTERRENO",
+"TRABAJO",
+"SPORT",
+"SPORT PLUS",
+"CUATRIMOTO",
+"MOTOCARGO",
+"AUTOMATICA"
+],
+"labels": {
+"TODOTERRENO": "Todo Terreno",
+"TRABAJO": "Trabajo",
+"SPORT": "Sport",
+"SPORT PLUS": "Sport Plus",
+"CUATRIMOTO": "Cuatrimoto",
+"MOTOCARGO": "Motocargo",
+"AUTOMATICA": "Automática"
+},
+"meta_mes": "2026-09",
+"meta": {
+"SUC18": {
+"TODOTERRENO": 11,
+"TRABAJO": 7,
+"SPORT": 8,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 3,
+"AUTOMATICA": 3
+},
+"SUC35": {
+"TODOTERRENO": 9,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC52": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC42": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC22": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC34": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC53": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC01": {
+"TODOTERRENO": 25,
+"TRABAJO": 15,
+"SPORT": 19,
+"SPORT PLUS": 3,
+"CUATRIMOTO": 12,
+"MOTOCARGO": 6,
+"AUTOMATICA": 8
+},
+"RSPS01": {
+"TODOTERRENO": 21,
+"TRABAJO": 14,
+"SPORT": 16,
+"SPORT PLUS": 3,
+"CUATRIMOTO": 11,
+"MOTOCARGO": 5,
+"AUTOMATICA": 7
+},
+"SUC55": {
+"TODOTERRENO": 6,
+"TRABAJO": 4,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC13": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC51": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC26": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC56": {
+"TODOTERRENO": 0,
+"TRABAJO": 0,
+"SPORT": 10,
+"SPORT PLUS": 5,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 0,
+"AUTOMATICA": 0
+},
+"SUC50": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC20": {
+"TODOTERRENO": 0,
+"TRABAJO": 0,
+"SPORT": 0,
+"SPORT PLUS": 5,
+"CUATRIMOTO": 0,
+"MOTOCARGO": 0,
+"AUTOMATICA": 0
+},
+"RLCB01": {
+"TODOTERRENO": 11,
+"TRABAJO": 7,
+"SPORT": 8,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 3,
+"AUTOMATICA": 4
+},
+"SUC17": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC09": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC23": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC31": {
+"TODOTERRENO": 9,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC16": {
+"TODOTERRENO": 5,
+"TRABAJO": 4,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC24": {
+"TODOTERRENO": 3,
+"TRABAJO": 2,
+"SPORT": 2,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 1,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC14": {
+"TODOTERRENO": 9,
+"TRABAJO": 5,
+"SPORT": 7,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC36": {
+"TODOTERRENO": 9,
+"TRABAJO": 5,
+"SPORT": 7,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC21": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC10": {
+"TODOTERRENO": 6,
+"TRABAJO": 4,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC41": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC33": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC02": {
+"TODOTERRENO": 21,
+"TRABAJO": 13,
+"SPORT": 16,
+"SPORT PLUS": 3,
+"CUATRIMOTO": 10,
+"MOTOCARGO": 5,
+"AUTOMATICA": 7
+},
+"SUC19": {
+"TODOTERRENO": 9,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC11": {
+"TODOTERRENO": 9,
+"TRABAJO": 6,
+"SPORT": 7,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC25": {
+"TODOTERRENO": 9,
+"TRABAJO": 6,
+"SPORT": 7,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 2,
+"AUTOMATICA": 3
+},
+"SUC30": {
+"TODOTERRENO": 8,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC32": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC54": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC57": {
+"TODOTERRENO": 2,
+"TRABAJO": 2,
+"SPORT": 2,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 1,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC12": {
+"TODOTERRENO": 11,
+"TRABAJO": 7,
+"SPORT": 8,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 6,
+"MOTOCARGO": 3,
+"AUTOMATICA": 4
+},
+"SUC15": {
+"TODOTERRENO": 15,
+"TRABAJO": 9,
+"SPORT": 13,
+"SPORT PLUS": 2,
+"CUATRIMOTO": 7,
+"MOTOCARGO": 3,
+"AUTOMATICA": 4
+},
+"SUC40": {
+"TODOTERRENO": 11,
+"TRABAJO": 7,
+"SPORT": 8,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 3,
+"AUTOMATICA": 3
+},
+"SUC39": {
+"TODOTERRENO": 8,
+"TRABAJO": 5,
+"SPORT": 6,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC44": {
+"TODOTERRENO": 6,
+"TRABAJO": 4,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC38": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC04": {
+"TODOTERRENO": 7,
+"TRABAJO": 5,
+"SPORT": 5,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 4,
+"MOTOCARGO": 2,
+"AUTOMATICA": 2
+},
+"SUC37": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC43": {
+"TODOTERRENO": 4,
+"TRABAJO": 3,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC07": {
+"TODOTERRENO": 11,
+"TRABAJO": 8,
+"SPORT": 8,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 5,
+"MOTOCARGO": 3,
+"AUTOMATICA": 4
+},
+"SUC49": {
+"TODOTERRENO": 5,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC08": {
+"TODOTERRENO": 6,
+"TRABAJO": 3,
+"SPORT": 4,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 3,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC48": {
+"TODOTERRENO": 5,
+"TRABAJO": 4,
+"SPORT": 4,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 2
+},
+"SUC45": {
+"TODOTERRENO": 4,
+"TRABAJO": 4,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC46": {
+"TODOTERRENO": 4,
+"TRABAJO": 2,
+"SPORT": 2,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+},
+"SUC47": {
+"TODOTERRENO": 4,
+"TRABAJO": 3,
+"SPORT": 3,
+"SPORT PLUS": 0,
+"CUATRIMOTO": 2,
+"MOTOCARGO": 1,
+"AUTOMATICA": 1
+}
+},
+"tiendas": {
+"SUC18": {
+"nombre": "Progreso",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC35": {
+"nombre": "Yoro",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC52": {
+"nombre": "Santa Cruz Yojoa",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC42": {
+"nombre": "Morazan Yoro",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC22": {
+"nombre": "Peña Blanca",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC34": {
+"nombre": "El Negrito",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC53": {
+"nombre": "Progreso #2",
+"zona": "NORTE1",
+"region": "NOL"
+},
+"SUC01": {
+"nombre": "Sps Las Acacias",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"RSPS01": {
+"nombre": "3Era Avenida",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC55": {
+"nombre": "Megamall, Sps",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC13": {
+"nombre": "Choloma",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC51": {
+"nombre": "Omoa Cortes",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC26": {
+"nombre": "Villanueva",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC56": {
+"nombre": "Towncenter",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC50": {
+"nombre": "Cuyamel Cortes",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"SUC20": {
+"nombre": "Ktm",
+"zona": "NORTE2",
+"region": "NOL"
+},
+"RLCB01": {
+"nombre": "La Ceiba",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC17": {
+"nombre": "Tocoa",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC09": {
+"nombre": "Sucursal Tela Altantida",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC23": {
+"nombre": "Olanchito",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC31": {
+"nombre": "Roatan",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC16": {
+"nombre": "San Juan",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC24": {
+"nombre": "Saba",
+"zona": "LITORAL",
+"region": "NOL"
+},
+"SUC14": {
+"nombre": "Gracias",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC36": {
+"nombre": "San Marcos Ocotepeque",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC21": {
+"nombre": "Santa Barbara",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC10": {
+"nombre": "La Entrada",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC41": {
+"nombre": "Cucuyagua",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC33": {
+"nombre": "Santa Rosa De Copan",
+"zona": "OCCIDENTE",
+"region": "NOL"
+},
+"SUC02": {
+"nombre": "Comayagua",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC19": {
+"nombre": "Siguatepeque",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC11": {
+"nombre": "Juticalpa",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC25": {
+"nombre": "Catacamas",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC30": {
+"nombre": "Talanga",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC32": {
+"nombre": "La Esperanza",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC54": {
+"nombre": "Comayagua #2",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC57": {
+"nombre": "Siguatepeque Hero",
+"zona": "CSO1",
+"region": "CSO"
+},
+"SUC12": {
+"nombre": "Danli",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC15": {
+"nombre": "Tgu Miramontes",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC40": {
+"nombre": "Suyapa",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC39": {
+"nombre": "Trojes, El Paraiso",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC44": {
+"nombre": "Danli Hero",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC38": {
+"nombre": "El Paraiso, El Paraiso",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC04": {
+"nombre": "Tgu Santa Fe",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC37": {
+"nombre": "Metromall",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC43": {
+"nombre": "Kennedy Tga",
+"zona": "CSO2",
+"region": "CSO"
+},
+"SUC07": {
+"nombre": "Choluteca",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC49": {
+"nombre": "Marcala",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC08": {
+"nombre": "San Lorenzo",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC48": {
+"nombre": "La Paz, La Paz",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC45": {
+"nombre": "Monjaras Choluteca",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC46": {
+"nombre": "San Marcos De Colon Cholut",
+"zona": "SUR",
+"region": "CSO"
+},
+"SUC47": {
+"nombre": "El Triunfo Choluteca",
+"zona": "SUR",
+"region": "CSO"
+}
+},
+"tax": {
+"125 SX": "KTM AUSTRIA",
+"200 DUKE": "SPORT",
+"200 DUKE GEN2": "SPORT",
+"230DUAL": "TODOTERRENO",
+"250 ADVENTURE GRIS": "SPORT",
+"250 DUAL": "TODOTERRENO",
+"250 DUKE": "SPORT",
+"250 DUKE GEN2": "SPORT PLUS",
+"250 EXC CHAMPION EDITION": "KTM AUSTRIA",
+"250 EXC TPI": "KTM AUSTRIA",
+"250 EXC-F": "KTM AUSTRIA",
+"250 SX-F": "KTM AUSTRIA",
+"250 XC-W": "KTM AUSTRIA",
+"300 EXC CHAMPION EDITION": "KTM AUSTRIA",
+"300 EXC SIX DAYS TPI": "KTM AUSTRIA",
+"300 EXC TPI": "KTM AUSTRIA",
+"300 PRO": "TODOTERRENO",
+"350 EXC-F": "KTM AUSTRIA",
+"390 ADVENTURE X": "SPORT",
+"390 DUKE": "SPORT PLUS",
+"390 SMC R": "SPORT",
+"450 EXC-F SIX DAYS": "KTM AUSTRIA",
+"450SR": "SPORT PLUS",
+"50 SX MINI": "KTM AUSTRIA",
+"65 SX": "KTM AUSTRIA",
+"85 SX": "KTM AUSTRIA",
+"AKTIVA": "AUTOMATICA",
+"CF1000SU-E": "CUATRIMOTO",
+"CF1000SZ-3L": "CUATRIMOTO",
+"CF1000UU-2": "CUATRIMOTO",
+"CF1000UU-8L": "CUATRIMOTO",
+"CF250-11": "SPORT",
+"CF250-13": "SPORT",
+"CF250-6": "SPORT",
+"CF250-B": "SPORT",
+"CF300-B": "SPORT PLUS",
+"CF400-7": "SPORT PLUS",
+"CF400-8": "SPORT PLUS",
+"CF400AZ-3S": "CUATRIMOTO",
+"CF500AU-9L": "CUATRIMOTO",
+"CF500AZ-9S": "CUATRIMOTO",
+"CF600AU-3SA": "CUATRIMOTO",
+"CF600UU": "CUATRIMOTO",
+"CF650-11H": "SPORT PLUS",
+"CF800-11": "SPORT PLUS",
+"CF800UU-4": "CUATRIMOTO",
+"CFORCE 450": "CUATRIMOTO",
+"CFORCE 520": "CUATRIMOTO",
+"COMMANDER": "CUATRIMOTO",
+"CR1N": "TRABAJO",
+"CR1S": "SPORT",
+"CR5": "SPORT",
+"CR5 REVO": "SPORT",
+"CRUISER": "CHOPPER",
+"CRX150": "TRABAJO",
+"CRX180": "SPORT",
+"CRX200": "SPORT",
+"CRX300": "SPORT",
+"CRZ150R": "SPORT",
+"CRZ250": "SPORT",
+"CRZ250R": "SPORT",
+"DASH": "AUTOMATICA",
+"DS1": "TODOTERRENO",
+"ECO 150": "TRABAJO",
+"ECO DELUXE": "TRABAJO",
+"GY9": "TODOTERRENO",
+"HUNK 150": "TRABAJO",
+"HUNK 160R": "SPORT",
+"HUNK 190R": "SPORT",
+"HUNK125R": "SPORT",
+"HUNK150 XTEC": "SPORT",
+"HUNK160 4V": "SPORT",
+"IGNITOR": "TRABAJO",
+"MAX110": "AUTOMATICA",
+"MAXX125": "AUTOMATICA",
+"MD150T": "AUTOMATICA",
+"MG150-7S 2021": "TRABAJO",
+"MT150": "TRABAJO",
+"NITRO": "TRABAJO",
+"NITRO150S": "TRABAJO",
+"RAPID": "AUTOMATICA",
+"RIK": "MOTOTAXI",
+"ROBINSON": "TODOTERRENO",
+"RS150": "AUTOMATICA",
+"RTZ150": "TODOTERRENO",
+"RUNGA": "MOTOCARGO",
+"RUNGA 320": "MOTOCARGO",
+"SCRAMBLER 250": "SPORT",
+"SCRAMBLER62": "SPORT",
+"SX1": "TODOTERRENO",
+"SX2": "TODOTERRENO",
+"SX4": "TODOTERRENO",
+"SX6": "TODOTERRENO",
+"TANK": "CUATRIMOTO",
+"TERRA 125": "CUATRIMOTO",
+"TERRA 200": "CUATRIMOTO",
+"TERRA 250": "CUATRIMOTO",
+"TERRA 300": "CUATRIMOTO",
+"TERRA180": "CUATRIMOTO",
+"TERRA250R": "CUATRIMOTO",
+"XPULSE 200T": "TODOTERRENO",
+"XPULSE200": "TODOTERRENO",
+"XY150-IV": "TRABAJO",
+"XY200GY-8": "TODOTERRENO",
+"XY200ST-6": "CUATRIMOTO",
+"ZIGO": "AUTOMATICA",
+"ZM150": "AUTOMATICA",
+"ZMAX200": "MOTOCARGO",
+"ZN150": "TRABAJO"
+},
+"base2025": {
+"NORTE1": {
+"TODOTERRENO": 37,
+"TRABAJO": 18,
+"SPORT": 13,
+"SPORT PLUS": 3,
+"CUATRIMOTO": 13,
+"MOTOCARGO": 7,
+"AUTOMATICA": 7
+},
+"NORTE2": {
+"TODOTERRENO": 46,
+"TRABAJO": 34,
+"SPORT": 55,
+"SPORT PLUS": 21,
+"CUATRIMOTO": 30,
+"MOTOCARGO": 20,
+"AUTOMATICA": 13
+},
+"LITORAL": {
+"TODOTERRENO": 25,
+"TRABAJO": 16,
+"SPORT": 18,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 12,
+"MOTOCARGO": 16,
+"AUTOMATICA": 22
+},
+"OCCIDENTE": {
+"TODOTERRENO": 27,
+"TRABAJO": 22,
+"SPORT": 13,
+"SPORT PLUS": 2,
+"CUATRIMOTO": 33,
+"MOTOCARGO": 12,
+"AUTOMATICA": 3
+},
+"CSO1": {
+"TODOTERRENO": 60,
+"TRABAJO": 35,
+"SPORT": 26,
+"SPORT PLUS": 7,
+"CUATRIMOTO": 35,
+"MOTOCARGO": 13,
+"AUTOMATICA": 6
+},
+"CSO2": {
+"TODOTERRENO": 46,
+"TRABAJO": 49,
+"SPORT": 59,
+"SPORT PLUS": 15,
+"CUATRIMOTO": 9,
+"MOTOCARGO": 11,
+"AUTOMATICA": 6
+},
+"SUR": {
+"TODOTERRENO": 25,
+"TRABAJO": 22,
+"SPORT": 19,
+"SPORT PLUS": 1,
+"CUATRIMOTO": 10,
+"MOTOCARGO": 7,
+"AUTOMATICA": 4
+}
+}
+}
